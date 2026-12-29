@@ -57,10 +57,16 @@ ${code}</section>
 const tabs=['explorer','images','code'].map((id,i)=>'<button class="tab-btn" role="tab" data-tab="'+id+'" aria-selected="false">'+['Models','Images','Code'][i]+'</button>').join('');
 const js='(()=>{const matrix='+JSON.stringify(matrix)+',images='+JSON.stringify(images)+',metrics='+JSON.stringify(metrics)+';\n'+read('src/explorer.js')+'\n})();';
 const page=read('benchmark/research.html')
- .replace('</style>',()=>read('src/explorer.css')+'</style>')
+ .replace('</style>',()=>read('src/explorer.css')+read('src/portfolio.css')+'</style>')
  .replace(/(<button class="tab-btn".+?data-tab="verdict".+?<\/button>)/,'$1'+tabs)
+ .replace(/<header class="topbar">[\s\S]*?<nav class="tabs"([^>]*)>([\s\S]*?)<\/nav>\s*<\/div>/,(_,attributes,buttons)=>
+   '<header class="topbar"><div class="tb-in">'+
+   '<strong class="tb-title">André de Lima · Applied AI engineering</strong>'+
+   '<nav class="tabs"'+attributes+'>'+buttons+'</nav>'+
+   '<button id="theme" class="tb-btn" aria-label="Toggle theme">Theme</button>'+
+   '</div></header>')
  .replace('<main>',()=>'<main>'+explorer)
  .replace('<div class="readouts">',()=>strip+'<div class="readouts">')
  .replace('var _ht=',"window.addEventListener('hashchange',function(){const n=location.hash.slice(1);if(tabBtns.some(b=>b.dataset.tab===n)){activateTab(n);window.scrollTo(0,0);}});var _ht=")
  .replace("activateTab(tabBtns.some","if(_ht==='ranking')_ht='explorer';activateTab(tabBtns.some");
-module.exports='<!doctype html>\n<html lang="en" data-lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ad Layout Vision Benchmark · July 2026 · André de Lima</title></head><body>'+page+'<script>'+js+'</script></body></html>';
+module.exports='<!doctype html>\n<html lang="en" data-lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ad Layout Vision Benchmark · July 2026 · André de Lima</title></head><body>'+page+'<script>'+js+'</script></body></html>';
