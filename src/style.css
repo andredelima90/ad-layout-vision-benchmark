@@ -1,0 +1,105 @@
+*{box-sizing:border-box}
+:root{--ink:#172a28;--muted:#536663;--line:#d4ddd7;--green:#046953;--soft:#e5f2eb;--rust:#a73e1c;--paper:#f8f9f5}
+body{margin:0;font:16px/1.5 "Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums}
+.wrap{width:min(1160px,92%);margin:auto}
+header{border-bottom:1px solid var(--line)}
+.bar,.brand,nav,.row,.heading,.legend,.controls,.arrows,.filters,.choice,.reading{display:flex;align-items:center;gap:16px}
+.bar,.heading,.row,.choice,.reading{justify-content:space-between}
+.bar{min-height:68px}
+.brand{font-weight:700;gap:10px}
+.brand svg{width:25px;color:var(--green)}
+.brand span{margin-left:6px;padding-left:15px;border-left:1px solid var(--line);font-weight:400;color:var(--muted)}
+nav{gap:30px;font-size:14px}
+a,button,select,summary,input{cursor:pointer;color:inherit}
+a{text-decoration:none}a:hover,.link:hover{text-decoration:underline}
+button,select{font:600 14px "Segoe UI",Arial,sans-serif;padding:9px 13px;background:white;border:1px solid #bac9c2;border-radius:7px}
+button:hover,select:hover{border-color:var(--green);color:var(--green)}
+:focus-visible{outline:3px solid #3362cd;outline-offset:3px}
+.intro{padding:44px 0 32px}
+.eyebrow,caption,.micro{font:600 12px/1.45 Consolas,monospace;letter-spacing:1.25px;text-transform:uppercase;color:var(--green)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(36px,5vw,64px);line-height:1.09;letter-spacing:-.052em;margin:10px 0 14px}
+h2{font-size:clamp(25px,3vw,34px);letter-spacing:-.035em;line-height:1.15}
+h3{font-size:21px;letter-spacing:-.02em}
+p{max-width:810px;color:var(--muted);line-height:1.55}
+.intro p{font-size:18px;max-width:880px}
+aside{margin-top:20px;padding:12px 16px;background:var(--soft);color:#285042;border-left:3px solid var(--green);font-size:14px}
+aside strong{margin-right:10px}
+.heading{margin:10px 0 16px;flex-wrap:wrap}
+.controls,label,.legend,.note,.filters,footer{font-size:14px;color:var(--muted)}
+select{margin-left:6px;color:var(--ink)}
+.workbench{display:grid;grid-template-columns:45% 55%;border:1px solid var(--line);border-radius:14px;background:white;overflow:hidden}
+.artside{padding:20px 28px;background:#edf0eb;border-right:1px solid var(--line)}
+.arrows{gap:6px}.arrows button{padding:4px 11px;font-size:19px}
+#artTitle{font-size:14px}#artTitle b{margin-right:10px}
+#art{max-width:410px;margin:16px auto}
+#art > svg,#gallery button > svg{width:100%;height:auto;display:block}
+.legend,.legend label{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.legend{gap:14px}
+input{margin:0;accent-color:var(--green)}
+i{display:inline-block;width:18px;border-top:3px solid #007887}
+.legend label+label i{border-top:3px dashed #ce3c5c}
+.link{border:0;padding:3px;background:none;color:var(--green);font-size:14px;margin-left:auto}
+.analysis{padding:30px 36px;min-width:0}
+.analysis h3{font-size:25px;line-height:1.2;margin:7px 0 8px}
+.analysis p{font-size:15px}
+.ruler{margin:18px 0}
+.track{height:9px;position:relative;background:#edf1ef;border-radius:3px;grid-column:2}
+.track span{display:block;height:100%;background:#158276;border-radius:3px}
+.track:after{content:"";position:absolute;left:72%;top:-4px;height:17px;border-left:2px solid #152f2a}
+.reading{display:grid;grid-template-columns:85px 1fr 84px;gap:12px;margin:8px 0;font-size:14px}
+.reading b{text-align:right}.reading+.reading span{background:#db7556}
+.choice{border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.choice b{margin-left:auto}
+.bad,.good,.na{font:600 13px "Segoe UI",Arial,sans-serif;padding:4px 9px;display:inline-block;border-radius:5px}
+.bad{color:var(--rust);background:#fff0e9}.good{color:var(--green);background:var(--soft)}.na{color:var(--muted);background:#eef1ef}
+.diagnosis{padding:13px 15px;margin:9px 0 17px;border-radius:6px;background:#f4f5ee;font-size:14px}
+.diagnosis b{display:block;margin-bottom:4px}
+details{border-top:1px solid var(--line);padding:12px 0}
+summary{font-weight:600;font-size:14px;color:var(--green)}
+details p,pre{margin-top:10px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}
+#gallery{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:9px;margin:18px 0}
+#gallery button{padding:4px;border-color:transparent;background:transparent;font-size:12px}
+#gallery svg{border-radius:3px;margin-bottom:4px}
+#gallery [aria-pressed=true],#gallery button:hover{border-color:var(--green);background:var(--soft)}
+#results,#method{border-top:1px solid var(--line);padding:36px 0;margin-top:28px}
+#method h2{margin:10px 0 24px}
+.filters{flex-wrap:wrap;margin:20px 0 15px;gap:8px}
+[aria-pressed=true],#export{background:var(--green);border-color:var(--green);color:white}
+#gallery [aria-pressed=true]{color:var(--green)}
+.scroll{overflow:auto;border:1px solid var(--line);border-radius:9px;background:white}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px;text-align:right}
+th,td,caption{padding:12px 14px}
+th:first-child,td:first-child,caption{text-align:left}
+td,th{border-top:1px solid #e1e6e2}
+th{color:#475d57;background:#f1f4f0;font-size:13px}
+.note{margin-top:12px}
+.sub{margin-top:28px}
+.trials{max-height:390px}
+.trials th{position:sticky;top:0}
+.trials td{padding-block:8px}
+.methodgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:20px 0 28px}
+article p{margin-top:8px;font-size:15px}
+footer{padding:22px 0 36px;border-top:1px solid var(--line)}
+@media(max-width:960px){
+  .workbench{grid-template-columns:1fr 1fr}
+  .analysis,.artside{padding:20px}
+  #gallery{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .reading{grid-template-columns:75px 1fr 77px;gap:6px}
+  .legend{gap:9px}.legend label{font-size:12px}
+}
+@media(max-width:760px){
+  .brand span{display:none}.bar{flex-wrap:wrap;padding:13px 0;gap:10px}
+  nav{gap:13px;font-size:13px}.intro{padding:26px 0 18px}.intro p{font-size:16px}
+  .workbench,.methodgrid{grid-template-columns:1fr}
+  .artside{border-bottom:1px solid var(--line);border-right:none}
+  .controls{gap:12px;flex-wrap:wrap}.controls label{font-size:13px}
+  .controls select{padding:7px;margin-left:2px}
+  .analysis,.artside{padding:16px}
+  .choice{font-size:14px;gap:8px}
+  #gallery{gap:3px}
+  .heading{align-items:flex-start}
+  #results,#method{padding:24px 0}
+  .legend .link{font-size:12px}
+}

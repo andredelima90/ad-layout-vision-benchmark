@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img" aria-label="Northline fictional campaign" font-family="Arial, sans-serif">
+    <rect width="1000" height="1000" fill="#122f48"/><circle cx="770" cy="405" r="170" fill="#ff9863"/>
+      <path fill="#659baf" d="M0 668L182 575L296 635L500 475L550 499L722 324L1000 583V1000H0Z"/>
+      <path fill="#f7f3db" d="M565 484L722 324L869 461L763 408L777 465L698 392L679 445L649 431Z"/>
+      <path fill="#286177" d="M0 580L299 765L507 604L578 645L740 507L1000 684V1000H0Z"/>
+      <path fill="#133a50" d="M0 784L410 649L616 817L1000 556V1000H0Z"/>
+      <path fill="#081f32" d="M0 713L480 884L1000 745V1000H0Z"/>
+      <path d="M758 1000Q453 925 680 883T644 790L606 761" stroke="#f3c979" stroke-width="7" fill="none"/>
+      <g fill="#f9f9ed"><path d="M78 108L102 63L126 108H113L102 87L91 108Z"/>
+      <text x="140" y="106" font-size="33" font-weight="700" letter-spacing="5">NORTHLINE</text><text x="71" y="261" font-size="122" font-weight="800" letter-spacing="-6">Trail days</text>
+      <text x="78" y="317" font-size="32" font-weight="600" letter-spacing="4">ALL HIKING GEAR</text><text x="78" y="562" font-size="34" font-weight="700" letter-spacing="4">OFF</text>
+      <text x="78" y="929" font-size="31" font-weight="600" letter-spacing="0">Shop the collection  ↗</text></g>
+    <svg data-role="offer" x="78" y="372" width="240" height="80" viewBox="0 0 300 100" color="#daff76" fill="#daff76"><title>25%</title><path fill-rule="evenodd" d="M0 34Q1 0 39 0Q76 0 76 31Q76 47 56 62L32 80H76V100H0V82L40 50Q53 40 53 31Q53 20 38 20Q24 20 23 34Z"/><path transform="translate(86)" fill-rule="evenodd" d="M6 0H72V20H25L23 38Q32 32 44 32Q76 32 76 65Q76 100 38 100Q4 100 0 71H23Q26 81 38 81Q53 81 53 66Q53 51 38 51Q27 51 22 58H1Z"/>
+    <path d="M185 100L265 0H286L206 100Z"/>
+    <g stroke="currentColor" stroke-width="13" fill="none"><circle cx="195" cy="24" r="16.5"/><circle cx="277" cy="76" r="16.5"/></g></svg>
+</svg>

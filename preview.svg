@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="548" viewBox="0 0 1200 548" font-family="Arial, sans-serif" fill="#172a28">
+  <rect width="1200" height="548" fill="#eff3ee"/>
+  <text x="28" y="51" font-size="25" font-weight="700">Ad Layout Vision Benchmark</text>
+  <text x="1169" y="50" font-size="18" text-anchor="end">July 2026 study  /  Synthetic examples  /  36 px minimum</text>
+  <svg x="28" y="88" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="364" height="364" role="img" aria-label="Northline fictional campaign" font-family="Arial, sans-serif">
+    <rect width="1000" height="1000" fill="#122f48"/><circle cx="770" cy="405" r="170" fill="#ff9863"/>
+      <path fill="#659baf" d="M0 668L182 575L296 635L500 475L550 499L722 324L1000 583V1000H0Z"/>
+      <path fill="#f7f3db" d="M565 484L722 324L869 461L763 408L777 465L698 392L679 445L649 431Z"/>
+      <path fill="#286177" d="M0 580L299 765L507 604L578 645L740 507L1000 684V1000H0Z"/>
+      <path fill="#133a50" d="M0 784L410 649L616 817L1000 556V1000H0Z"/>
+      <path fill="#081f32" d="M0 713L480 884L1000 745V1000H0Z"/>
+      <path d="M758 1000Q453 925 680 883T644 790L606 761" stroke="#f3c979" stroke-width="7" fill="none"/>
+      <g fill="#f9f9ed"><path d="M78 108L102 63L126 108H113L102 87L91 108Z"/>
+      <text x="140" y="106" font-size="33" font-weight="700" letter-spacing="5">NORTHLINE</text><text x="71" y="261" font-size="122" font-weight="800" letter-spacing="-6">Trail days</text>
+      <text x="78" y="317" font-size="32" font-weight="600" letter-spacing="4">ALL HIKING GEAR</text><text x="78" y="562" font-size="34" font-weight="700" letter-spacing="4">OFF</text>
+      <text x="78" y="929" font-size="31" font-weight="600" letter-spacing="0">Shop the collection  ↗</text></g>
+    <svg data-role="offer" x="78" y="372" width="294" height="98" viewBox="0 0 300 100" color="#daff76" fill="#daff76"><title>25%</title><path fill-rule="evenodd" d="M0 34Q1 0 39 0Q76 0 76 31Q76 47 56 62L32 80H76V100H0V82L40 50Q53 40 53 31Q53 20 38 20Q24 20 23 34Z"/><path transform="translate(86)" fill-rule="evenodd" d="M6 0H72V20H25L23 38Q32 32 44 32Q76 32 76 65Q76 100 38 100Q4 100 0 71H23Q26 81 38 81Q53 81 53 66Q53 51 38 51Q27 51 22 58H1Z"/>
+    <path d="M185 100L265 0H286L206 100Z"/>
+    <g stroke="currentColor" stroke-width="13" fill="none"><circle cx="195" cy="24" r="16.5"/><circle cx="277" cy="76" r="16.5"/></g></svg>
+</svg><text x="28" y="489" font-size="19" font-weight="700">A2  /  Northline</text>
+    <text x="28" y="517" font-size="17">35.28 px  ·  Enlarge</text>
+<svg x="418" y="88" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="364" height="364" role="img" aria-label="Arco fictional campaign" font-family="Arial, sans-serif">
+    <rect width="1000" height="1000" fill="#ffdfb9"/><path fill="#f6b57d" d="M480 815V367a228 228 0 0 1 456 0V815Z"/>
+      <path fill="#eaa064" d="M0 801H1000V1000H0Z"/><ellipse cx="759" cy="820" rx="206" ry="26" fill="#c87444"/>
+      <path fill="#b73f25" d="M618 304H785L758 471C940 555 900 742 818 820H588C489 696 499 552 645 471Z"/>
+      <path fill="#e65a32" d="M618 304H708L700 478Q536 613 675 820H588C489 696 499 552 645 471Z"/>
+      <ellipse cx="702" cy="304" rx="84" ry="12" fill="#6e2e1e"/>
+      <path d="M552 580Q693 636 853 580M538 628Q693 681 867 628" fill="none" stroke="#ffce91" stroke-width="12"/>
+      <g fill="#442115"><text x="69" y="141" font-size="104" font-weight="800" letter-spacing="-4">arco.</text><text x="75" y="252" font-size="34" font-weight="700" letter-spacing="4">STUDIO SALE</text>
+      <text x="75" y="313" font-size="37" font-weight="500" letter-spacing="0">Handmade</text><text x="75" y="359" font-size="37" font-weight="500" letter-spacing="0">ceramics</text>
+      <text x="75" y="608" font-size="33" font-weight="700" letter-spacing="5">OFF</text><text x="75" y="930" font-size="32" font-weight="700" letter-spacing="0">Explore the series  ↗</text></g>
+    <svg data-role="offer" x="75" y="418" width="300" height="100" viewBox="0 0 300 100" color="#442115" fill="#442115"><title>30%</title><path fill-rule="evenodd" d="M0 29Q4 0 39 0Q74 0 74 27Q74 42 60 48Q76 52 76 71Q76 100 38 100Q3 100 0 69H23Q25 81 39 81Q53 81 53 70Q53 58 35 58H27V40H36Q51 40 51 29Q51 19 38 19Q25 19 23 29Z"/><path transform="translate(86)" fill-rule="evenodd" d="M38 0Q76 0 76 50T38 100Q0 100 0 50T38 0Z M38 20Q23 20 23 50T38 80Q53 80 53 50T38 20Z"/>
+    <path d="M185 100L265 0H286L206 100Z"/>
+    <g stroke="currentColor" stroke-width="13" fill="none"><circle cx="195" cy="24" r="16.5"/><circle cx="277" cy="76" r="16.5"/></g></svg>
+</svg><text x="418" y="489" font-size="19" font-weight="700">B3  /  Arco</text>
+    <text x="418" y="517" font-size="17">36.00 px  ·  Keep</text>
+<svg x="808" y="88" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="364" height="364" role="img" aria-label="Side B fictional campaign" font-family="Arial, sans-serif">
+    <rect width="1000" height="1000" fill="#c4eab5"/><g transform="translate(40 594)"><circle r="379" fill="#182e27"/><circle r="144" fill="none" stroke="#405847" stroke-width="2"/><circle r="154" fill="none" stroke="#405847" stroke-width="2"/><circle r="164" fill="none" stroke="#405847" stroke-width="2"/><circle r="174" fill="none" stroke="#405847" stroke-width="2"/><circle r="184" fill="none" stroke="#405847" stroke-width="2"/><circle r="194" fill="none" stroke="#405847" stroke-width="2"/><circle r="204" fill="none" stroke="#405847" stroke-width="2"/><circle r="214" fill="none" stroke="#405847" stroke-width="2"/><circle r="224" fill="none" stroke="#405847" stroke-width="2"/><circle r="234" fill="none" stroke="#405847" stroke-width="2"/><circle r="244" fill="none" stroke="#405847" stroke-width="2"/><circle r="254" fill="none" stroke="#405847" stroke-width="2"/><circle r="264" fill="none" stroke="#405847" stroke-width="2"/><circle r="274" fill="none" stroke="#405847" stroke-width="2"/><circle r="284" fill="none" stroke="#405847" stroke-width="2"/><circle r="294" fill="none" stroke="#405847" stroke-width="2"/><circle r="304" fill="none" stroke="#405847" stroke-width="2"/><circle r="314" fill="none" stroke="#405847" stroke-width="2"/><circle r="324" fill="none" stroke="#405847" stroke-width="2"/><circle r="334" fill="none" stroke="#405847" stroke-width="2"/><circle r="344" fill="none" stroke="#405847" stroke-width="2"/><circle r="354" fill="none" stroke="#405847" stroke-width="2"/>
+      <circle r="130" fill="#f591b6"/><circle r="13" fill="#c4eab5"/></g>
+      <g fill="#192c22"><text x="65" y="150" font-size="129" font-weight="800" letter-spacing="-8">Side B</text><text x="523" y="261" font-size="36" font-weight="700" letter-spacing="5">VINYL WEEK</text>
+      <text x="523" y="536" font-size="35" font-weight="700" letter-spacing="5">OFF</text><text x="523" y="675" font-size="35" font-weight="500" letter-spacing="0">Selected records</text>
+      <text x="523" y="720" font-size="35" font-weight="500" letter-spacing="0">and box sets</text></g>
+      <path fill="#192c22" d="M511 811H926V921H511Z"/><g fill="#c4eab5"><text x="552" y="881" font-size="34" font-weight="700" letter-spacing="0">Dig the crates  ↗</text></g>
+      <circle cx="867" cy="108" r="42" fill="#f591b6"/><circle cx="867" cy="108" r="11" fill="#192c22"/>
+    <svg data-role="offer" x="520" y="335" width="360" height="120" viewBox="0 0 300 100" color="#192c22" fill="#192c22"><title>50%</title><path fill-rule="evenodd" d="M6 0H72V20H25L23 38Q32 32 44 32Q76 32 76 65Q76 100 38 100Q4 100 0 71H23Q26 81 38 81Q53 81 53 66Q53 51 38 51Q27 51 22 58H1Z"/><path transform="translate(86)" fill-rule="evenodd" d="M38 0Q76 0 76 50T38 100Q0 100 0 50T38 0Z M38 20Q23 20 23 50T38 80Q53 80 53 50T38 20Z"/>
+    <path d="M185 100L265 0H286L206 100Z"/>
+    <g stroke="currentColor" stroke-width="13" fill="none"><circle cx="195" cy="24" r="16.5"/><circle cx="277" cy="76" r="16.5"/></g></svg>
+</svg><text x="808" y="489" font-size="19" font-weight="700">C4  /  Side B</text>
+    <text x="808" y="517" font-size="17">43.20 px  ·  Keep</text>
+</svg>

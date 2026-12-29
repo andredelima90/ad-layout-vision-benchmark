@@ -1,0 +1,146 @@
+[
+  {
+    "id": "A1",
+    "family": "Northline",
+    "layout": "Alpine landscape",
+    "text": "25%",
+    "box": [
+      78,
+      372,
+      240,
+      80
+    ]
+  },
+  {
+    "id": "A2",
+    "family": "Northline",
+    "layout": "Alpine landscape",
+    "text": "25%",
+    "box": [
+      78,
+      372,
+      294,
+      98
+    ]
+  },
+  {
+    "id": "A3",
+    "family": "Northline",
+    "layout": "Alpine landscape",
+    "text": "25%",
+    "box": [
+      78,
+      372,
+      300,
+      100
+    ]
+  },
+  {
+    "id": "A4",
+    "family": "Northline",
+    "layout": "Alpine landscape",
+    "text": "25%",
+    "box": [
+      78,
+      372,
+      360,
+      120
+    ]
+  },
+  {
+    "id": "B1",
+    "family": "Arco",
+    "layout": "Product still life",
+    "text": "30%",
+    "box": [
+      75,
+      418,
+      240,
+      80
+    ]
+  },
+  {
+    "id": "B2",
+    "family": "Arco",
+    "layout": "Product still life",
+    "text": "30%",
+    "box": [
+      75,
+      418,
+      294,
+      98
+    ]
+  },
+  {
+    "id": "B3",
+    "family": "Arco",
+    "layout": "Product still life",
+    "text": "30%",
+    "box": [
+      75,
+      418,
+      300,
+      100
+    ]
+  },
+  {
+    "id": "B4",
+    "family": "Arco",
+    "layout": "Product still life",
+    "text": "30%",
+    "box": [
+      75,
+      418,
+      360,
+      120
+    ]
+  },
+  {
+    "id": "C1",
+    "family": "Side B",
+    "layout": "Record sleeve",
+    "text": "50%",
+    "box": [
+      520,
+      335,
+      240,
+      80
+    ]
+  },
+  {
+    "id": "C2",
+    "family": "Side B",
+    "layout": "Record sleeve",
+    "text": "50%",
+    "box": [
+      520,
+      335,
+      294,
+      98
+    ]
+  },
+  {
+    "id": "C3",
+    "family": "Side B",
+    "layout": "Record sleeve",
+    "text": "50%",
+    "box": [
+      520,
+      335,
+      300,
+      100
+    ]
+  },
+  {
+    "id": "C4",
+    "family": "Side B",
+    "layout": "Record sleeve",
+    "text": "50%",
+    "box": [
+      520,
+      335,
+      360,
+      120
+    ]
+  }
+]

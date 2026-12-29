@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: blob:; base-uri 'none'; form-action 'none'">
+<title>Ad Layout Vision Benchmark · July 2026 | André de Lima</title>
+<style>*{box-sizing:border-box}
+:root{--ink:#172a28;--muted:#536663;--line:#d4ddd7;--green:#046953;--soft:#e5f2eb;--rust:#a73e1c;--paper:#f8f9f5}
+body{margin:0;font:16px/1.5 "Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums}
+.wrap{width:min(1160px,92%);margin:auto}
+header{border-bottom:1px solid var(--line)}
+.bar,.brand,nav,.row,.heading,.legend,.controls,.arrows,.filters,.choice,.reading{display:flex;align-items:center;gap:16px}
+.bar,.heading,.row,.choice,.reading{justify-content:space-between}
+.bar{min-height:68px}
+.brand{font-weight:700;gap:10px}
+.brand svg{width:25px;color:var(--green)}
+.brand span{margin-left:6px;padding-left:15px;border-left:1px solid var(--line);font-weight:400;color:var(--muted)}
+nav{gap:30px;font-size:14px}
+a,button,select,summary,input{cursor:pointer;color:inherit}
+a{text-decoration:none}a:hover,.link:hover{text-decoration:underline}
+button,select{font:600 14px "Segoe UI",Arial,sans-serif;padding:9px 13px;background:white;border:1px solid #bac9c2;border-radius:7px}
+button:hover,select:hover{border-color:var(--green);color:var(--green)}
+:focus-visible{outline:3px solid #3362cd;outline-offset:3px}
+.intro{padding:44px 0 32px}
+.eyebrow,caption,.micro{font:600 12px/1.45 Consolas,monospace;letter-spacing:1.25px;text-transform:uppercase;color:var(--green)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(36px,5vw,64px);line-height:1.09;letter-spacing:-.052em;margin:10px 0 14px}
+h2{font-size:clamp(25px,3vw,34px);letter-spacing:-.035em;line-height:1.15}
+h3{font-size:21px;letter-spacing:-.02em}
+p{max-width:810px;color:var(--muted);line-height:1.55}
+.intro p{font-size:18px;max-width:880px}
+aside{margin-top:20px;padding:12px 16px;background:var(--soft);color:#285042;border-left:3px solid var(--green);font-size:14px}
+aside strong{margin-right:10px}
+.heading{margin:10px 0 16px;flex-wrap:wrap}
+.controls,label,.legend,.note,.filters,footer{font-size:14px;color:var(--muted)}
+select{margin-left:6px;color:var(--ink)}
+.workbench{display:grid;grid-template-columns:45% 55%;border:1px solid var(--line);border-radius:14px;background:white;overflow:hidden}
+.artside{padding:20px 28px;background:#edf0eb;border-right:1px solid var(--line)}
+.arrows{gap:6px}.arrows button{padding:4px 11px;font-size:19px}
+#artTitle{font-size:14px}#artTitle b{margin-right:10px}
+#art{max-width:410px;margin:16px auto}
+#art > svg,#gallery button > svg{width:100%;height:auto;display:block}
+.legend,.legend label{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.legend{gap:14px}
+input{margin:0;accent-color:var(--green)}
+i{display:inline-block;width:18px;border-top:3px solid #007887}
+.legend label+label i{border-top:3px dashed #ce3c5c}
+.link{border:0;padding:3px;background:none;color:var(--green);font-size:14px;margin-left:auto}
+.analysis{padding:30px 36px;min-width:0}
+.analysis h3{font-size:25px;line-height:1.2;margin:7px 0 8px}
+.analysis p{font-size:15px}
+.ruler{margin:18px 0}
+.track{height:9px;position:relative;background:#edf1ef;border-radius:3px;grid-column:2}
+.track span{display:block;height:100%;background:#158276;border-radius:3px}
+.track:after{content:"";position:absolute;left:72%;top:-4px;height:17px;border-left:2px solid #152f2a}
+.reading{display:grid;grid-template-columns:85px 1fr 84px;gap:12px;margin:8px 0;font-size:14px}
+.reading b{text-align:right}.reading+.reading span{background:#db7556}
+.choice{border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.choice b{margin-left:auto}
+.bad,.good,.na{font:600 13px "Segoe UI",Arial,sans-serif;padding:4px 9px;display:inline-block;border-radius:5px}
+.bad{color:var(--rust);background:#fff0e9}.good{color:var(--green);background:var(--soft)}.na{color:var(--muted);background:#eef1ef}
+.diagnosis{padding:13px 15px;margin:9px 0 17px;border-radius:6px;background:#f4f5ee;font-size:14px}
+.diagnosis b{display:block;margin-bottom:4px}
+details{border-top:1px solid var(--line);padding:12px 0}
+summary{font-weight:600;font-size:14px;color:var(--green)}
+details p,pre{margin-top:10px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}
+#gallery{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:9px;margin:18px 0}
+#gallery button{padding:4px;border-color:transparent;background:transparent;font-size:12px}
+#gallery svg{border-radius:3px;margin-bottom:4px}
+#gallery [aria-pressed=true],#gallery button:hover{border-color:var(--green);background:var(--soft)}
+#results,#method{border-top:1px solid var(--line);padding:36px 0;margin-top:28px}
+#method h2{margin:10px 0 24px}
+.filters{flex-wrap:wrap;margin:20px 0 15px;gap:8px}
+[aria-pressed=true],#export{background:var(--green);border-color:var(--green);color:white}
+#gallery [aria-pressed=true]{color:var(--green)}
+.scroll{overflow:auto;border:1px solid var(--line);border-radius:9px;background:white}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px;text-align:right}
+th,td,caption{padding:12px 14px}
+th:first-child,td:first-child,caption{text-align:left}
+td,th{border-top:1px solid #e1e6e2}
+th{color:#475d57;background:#f1f4f0;font-size:13px}
+.note{margin-top:12px}
+.sub{margin-top:28px}
+.trials{max-height:390px}
+.trials th{position:sticky;top:0}
+.trials td{padding-block:8px}
+.methodgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:20px 0 28px}
+article p{margin-top:8px;font-size:15px}
+footer{padding:22px 0 36px;border-top:1px solid var(--line)}
+@media(max-width:960px){
+  .workbench{grid-template-columns:1fr 1fr}
+  .analysis,.artside{padding:20px}
+  #gallery{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .reading{grid-template-columns:75px 1fr 77px;gap:6px}
+  .legend{gap:9px}.legend label{font-size:12px}
+}
+@media(max-width:760px){
+  .brand span{display:none}.bar{flex-wrap:wrap;padding:13px 0;gap:10px}
+  nav{gap:13px;font-size:13px}.intro{padding:26px 0 18px}.intro p{font-size:16px}
+  .workbench,.methodgrid{grid-template-columns:1fr}
+  .artside{border-bottom:1px solid var(--line);border-right:none}
+  .controls{gap:12px;flex-wrap:wrap}.controls label{font-size:13px}
+  .controls select{padding:7px;margin-left:2px}
+  .analysis,.artside{padding:16px}
+  .choice{font-size:14px;gap:8px}
+  #gallery{gap:3px}
+  .heading{align-items:flex-start}
+  #results,#method{padding:24px 0}
+  .legend .link{font-size:12px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M0 0h15v10H0zm17 0h15v21H17zM0 12h15v20H0zm17 11h15v9H17z"/></svg>André de Lima <span>Applied AI</span></div>
+  <nav><a href="#explorer">Explorer</a><a href="#results">Results</a><a href="#method">Method</a></nav>
+</div></header>
+<main class="wrap">
+  <section class="intro">
+    <div class="eyebrow">Historical benchmark &nbsp; / &nbsp; July 2026</div>
+    <h1>Ad Layout Vision Benchmark</h1>
+    <p>The original study evaluated how vision models interpreted ads and made typography decisions. Its findings apply only to the versions and settings tested in July 2026.</p>
+    <aside><strong>Independent demo</strong> All ads, responses, costs and timings below are synthetic. No historical rankings are reproduced.</aside>
+  </section>
+  <noscript>Enable JavaScript to use the local evaluator.</noscript>
+  <section id="explorer" aria-labelledby="exploreTitle">
+    <div class="heading"><h2 id="exploreTitle">Inspect a decision</h2><div class="controls">
+      <label>Simulated profile <select id="profile"><option>Atlas</option><option>Lumen</option></select></label>
+      <label>Run <select id="run"><option value="1">1 of 3</option><option value="2">2 of 3</option><option value="3">3 of 3</option></select></label>
+    </div></div>
+    <div class="workbench">
+      <div class="artside">
+        <div class="row"><div id="artTitle"></div><div class="arrows">
+          <button id="prev" aria-label="Previous ad">←</button><button id="next" aria-label="Next ad">→</button>
+        </div></div>
+        <div id="art"></div>
+        <div class="legend"><label><input type="checkbox" id="truth" checked><i></i>Reference</label>
+          <label><input type="checkbox" id="guess" checked><i></i>Prediction</label>
+          <button class="link" id="png">Save PNG ↓</button>
+        </div>
+      </div>
+      <div class="analysis"><div id="detail" aria-live="polite"></div>
+        <details><summary>Inspect the simulated response</summary><pre id="raw"></pre></details>
+      </div>
+    </div>
+    <div id="gallery" aria-label="Select one of twelve synthetic ads"></div>
+  </section>
+  <section id="results">
+    <div class="eyebrow">Synthetic results &nbsp; / &nbsp; July 2026 study companion</div>
+    <div class="heading"><h2>Where do the errors come from?</h2><button id="export">Export all 72 trials ↓</button></div>
+    <p>Compare the direct answer with a fixed rule applied to the predicted offer height. Both use the same paired trials. Select a layout to isolate its results.</p>
+    <div class="filters" id="filters"></div>
+    <div class="scroll"><table>
+      <caption id="caption"></caption>
+      <thead><tr><th>Profile</th><th>Complete</th><th>OCR exact</th><th>Height MAE</th><th>Box IoU</th><th>Paired</th><th>Direct</th><th>Rule</th><th>Cost</th><th>P50</th></tr></thead>
+      <tbody id="metrics"></tbody>
+    </table></div>
+    <p class="note">Direct and rule columns show decision accuracy. Cost includes failed attempts. N/A indicates missing evidence. The untested row illustrates how to report a coverage gap.</p>
+    <div class="heading sub"><h3>Trial log</h3><label>Show <select id="filter"><option value="all">All trials</option><option value="wrong">Decision errors</option><option value="diff">Disagreements</option><option value="invalid">Response issues</option><option value="ocr">Reading errors</option></select></label></div>
+    <div class="scroll trials"><table><caption id="count"></caption>
+      <thead><tr><th>Inspect</th><th>Profile</th><th>Run</th><th>Reference</th><th>Direct</th><th>Rule</th><th>Height error</th><th>Reading</th><th>Response</th></tr></thead>
+      <tbody id="log"></tbody>
+    </table></div>
+  </section>
+  <section id="method">
+    <div class="eyebrow">Evaluation design &nbsp; / &nbsp; Independent demo v1</div>
+    <h2>One decision, two ways to get there</h2>
+    <div class="methodgrid">
+      <article><b>01 &nbsp; Set the reference</b><p>Read the offer bounds from each original square SVG. Fit the square to the full width of a 360 × 640 slot with no crop. The fictional brand requires an offer at least 36 px high. Keep it at equality.</p></article>
+      <article><b>02 &nbsp; Compare the routes</b><p>Score the direct recommendation and the decision from the predicted box against the reference. The direct answer never enters the calculation. A small height error matters when it crosses the threshold.</p></article>
+      <article><b>03 &nbsp; Check the evidence</b><p>Measure exact offer text, mean absolute height error (MAE) and box intersection over union (IoU). Exclude missing fields only from the affected metrics. A failed trial still counts toward coverage and spend.</p></article>
+    </div>
+    <details><summary>Example task for a future model run</summary><p>Using only the supplied square image, read the large percentage offer, excluding the word OFF. Return its tight box as [left, top, width, height] in a 1000 × 1000 frame. At 360 px wide the digits must be at least 36 px tall. Recommend Keep or Enlarge. Respond with a JSON object containing text, box and direct.</p></details>
+    <details><summary>Limits of this demonstration</summary><p>The July 2026 study and this synthetic exercise have different samples and protocols. Atlas and Lumen are fictional. Three scripted repeats illustrate variation and failure handling. They cannot establish the performance of any provider. The threshold is a design choice for this exercise. The test does not evaluate the quality of a rendered vertical ad.</p></details>
+  </section>
+</main>
+<footer class="wrap">André de Lima &nbsp; / &nbsp; Applied AI &nbsp; · &nbsp; Historical study, July 2026 &nbsp; · &nbsp; Synthetic companion v1</footer>
+<script>// Original vector fixtures. One design unit is 1/1000 of the source width.
+const Art = (() => {
+  const families = [
+    { name: 'Northline', layout: 'Alpine landscape', offer: '25%', x: 78, y: 372, ink: '#daff76', bg: '#122f48' },
+    { name: 'Arco', layout: 'Product still life', offer: '30%', x: 75, y: 418, ink: '#442115', bg: '#ffdfb9' },
+    { name: 'Side B', layout: 'Record sleeve', offer: '50%', x: 520, y: 335, ink: '#192c22', bg: '#c4eab5' }
+  ];
+  const heights = [80, 98, 100, 120];
+
+  // The outlined digits have a known ink height. System font metrics cannot
+  // change the tested region. The percent sign ends at x = 300.
+  const paths = {
+    0: 'M38 0Q76 0 76 50T38 100Q0 100 0 50T38 0Z M38 20Q23 20 23 50T38 80Q53 80 53 50T38 20Z',
+    2: 'M0 34Q1 0 39 0Q76 0 76 31Q76 47 56 62L32 80H76V100H0V82L40 50Q53 40 53 31Q53 20 38 20Q24 20 23 34Z',
+    3: 'M0 29Q4 0 39 0Q74 0 74 27Q74 42 60 48Q76 52 76 71Q76 100 38 100Q3 100 0 69H23Q25 81 39 81Q53 81 53 70Q53 58 35 58H27V40H36Q51 40 51 29Q51 19 38 19Q25 19 23 29Z',
+    5: 'M6 0H72V20H25L23 38Q32 32 44 32Q76 32 76 65Q76 100 38 100Q4 100 0 71H23Q26 81 38 81Q53 81 53 66Q53 51 38 51Q27 51 22 58H1Z'
+  };
+  function lettering(text) {
+    return `<path fill-rule="evenodd" d="${paths[text[0]]}"/><path transform="translate(86)" fill-rule="evenodd" d="${paths[text[1]]}"/>
+    <path d="M185 100L265 0H286L206 100Z"/>
+    <g stroke="currentColor" stroke-width="13" fill="none"><circle cx="195" cy="24" r="16.5"/><circle cx="277" cy="76" r="16.5"/></g>`;
+  }
+  function poster(f, h) {
+    const { name, x, y, offer, ink, bg } = f;
+    const label = (x,y,size,str,weight=700,space=0) =>
+      `<text x="${x}" y="${y}" font-size="${size}" font-weight="${weight}" letter-spacing="${space}">${str}</text>`;
+    let scene;
+    if (name === 'Northline') {
+      scene = `<circle cx="770" cy="405" r="170" fill="#ff9863"/>
+      <path fill="#659baf" d="M0 668L182 575L296 635L500 475L550 499L722 324L1000 583V1000H0Z"/>
+      <path fill="#f7f3db" d="M565 484L722 324L869 461L763 408L777 465L698 392L679 445L649 431Z"/>
+      <path fill="#286177" d="M0 580L299 765L507 604L578 645L740 507L1000 684V1000H0Z"/>
+      <path fill="#133a50" d="M0 784L410 649L616 817L1000 556V1000H0Z"/>
+      <path fill="#081f32" d="M0 713L480 884L1000 745V1000H0Z"/>
+      <path d="M758 1000Q453 925 680 883T644 790L606 761" stroke="#f3c979" stroke-width="7" fill="none"/>
+      <g fill="#f9f9ed"><path d="M78 108L102 63L126 108H113L102 87L91 108Z"/>
+      ${label(140,106,33,'NORTHLINE',700,5)}${label(71,261,122,'Trail days',800,-6)}
+      ${label(78,317,32,'ALL HIKING GEAR',600,4)}${label(78,562,34,'OFF',700,4)}
+      ${label(78,929,31,'Shop the collection  ↗',600)}</g>`;
+    } else if (name === 'Arco') {
+      scene = `<path fill="#f6b57d" d="M480 815V367a228 228 0 0 1 456 0V815Z"/>
+      <path fill="#eaa064" d="M0 801H1000V1000H0Z"/><ellipse cx="759" cy="820" rx="206" ry="26" fill="#c87444"/>
+      <path fill="#b73f25" d="M618 304H785L758 471C940 555 900 742 818 820H588C489 696 499 552 645 471Z"/>
+      <path fill="#e65a32" d="M618 304H708L700 478Q536 613 675 820H588C489 696 499 552 645 471Z"/>
+      <ellipse cx="702" cy="304" rx="84" ry="12" fill="#6e2e1e"/>
+      <path d="M552 580Q693 636 853 580M538 628Q693 681 867 628" fill="none" stroke="#ffce91" stroke-width="12"/>
+      <g fill="${ink}">${label(69,141,104,'arco.',800,-4)}${label(75,252,34,'STUDIO SALE',700,4)}
+      ${label(75,313,37,'Handmade',500)}${label(75,359,37,'ceramics',500)}
+      ${label(75,608,33,'OFF',700,5)}${label(75,930,32,'Explore the series  ↗')}</g>`;
+    } else {
+      const grooves = Array.from({length:22},(_,i)=>`<circle r="${144+i*10}" fill="none" stroke="#405847" stroke-width="2"/>`).join('');
+      scene = `<g transform="translate(40 594)"><circle r="379" fill="#182e27"/>${grooves}
+      <circle r="130" fill="#f591b6"/><circle r="13" fill="${bg}"/></g>
+      <g fill="${ink}">${label(65,150,129,'Side B',800,-8)}${label(523,261,36,'VINYL WEEK',700,5)}
+      ${label(523,536,35,'OFF',700,5)}${label(523,675,35,'Selected records',500)}
+      ${label(523,720,35,'and box sets',500)}</g>
+      <path fill="${ink}" d="M511 811H926V921H511Z"/><g fill="${bg}">${label(552,881,34,'Dig the crates  ↗')}</g>
+      <circle cx="867" cy="108" r="42" fill="#f591b6"/><circle cx="867" cy="108" r="11" fill="${ink}"/>`;
+    }
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img" aria-label="${name} fictional campaign" font-family="Arial, sans-serif">
+    <rect width="1000" height="1000" fill="${bg}"/>${scene}
+    <svg data-role="offer" x="${x}" y="${y}" width="${3*h}" height="${h}" viewBox="0 0 300 100" color="${ink}" fill="${ink}"><title>${offer}</title>${lettering(offer)}</svg>
+</svg>`;
+  }
+  // Only for the fixed, trusted template above. Never parse arbitrary user XML.
+  function read(svg) {
+    const m = svg.match(/<svg data-role="offer" x="(\d+)" y="(\d+)" width="(\d+)" height="(\d+)" [^>]*><title>(\d{2}%)<\/title>/);
+    if (!m) throw Error('Missing offer geometry');
+    const [x,y,w,h] = m.slice(1,5).map(Number);
+    if (w !== h*3 || h <= 0 || x+w > 1000 || y+h > 1000) throw Error('Invalid offer bounds');
+    return {text:m[5], box:[x,y,w,h]};
+  }
+  const cases = families.flatMap((f,i)=>heights.map((h,j)=>{
+    const svg = poster(f,h);
+    return {id:'ABC'[i]+(j+1), family:f.name, layout:f.layout, svg, truth:read(svg)};
+  }));
+  return {cases, read};
+})();
+if (typeof module !== 'undefined') module.exports = Art;
+
+// All outputs, costs and durations are deterministic teaching examples.
+const Bench = (() => {
+  const width = 360, minimum = 36;
+  const profiles = ['Atlas', 'Lumen'];
+  const repeats = [1,2,3];
+  const fixtures = [
+    // Independent direct answers (E = enlarge, K = keep) and height estimates.
+    { direct:['EKKKEEKKKEKK','EEKKEEKEEKKK','EKEKEKKKEEKK'],
+      heights:[84,103,105,121,77,96,99,117,88,102,104,123] },
+    { direct:['EEKKEKEKEEKK','EKKKEEKKEEKK','EEKKKEKKEKEK'],
+      heights:[77,96,97,118,80,94,101,119,75,95,96,114] }
+  ];
+  function simulate(index, profile, run, truth) {
+    const p = profiles.indexOf(profile);
+    const f = fixtures[p], key = index + 3*run + p;
+    const ms = 460 + p*510 + (key*117)%390;
+    const usd = (p ? 0.007 : 0.003) + (key%3)*0.0002;
+    if (index === 10 && run === 3 && p === 0) return {raw:'{invalid',usd,ms};
+    const h = f.heights[index] + [0,2,-3][run-1];
+    const [x,y,w] = truth.box;
+    const body = {
+      text:key%11===0 ? truth.text.replace('0','O').replace('5','S') : truth.text,
+      direct:f.direct[run-1][index]==='E' ? 'Enlarge' : 'Keep',
+      box:[x+(key%5-2)*5, y+(key%4-2)*6, w+(key%7-3)*6, h]
+    };
+    if (index === 4 && p === 1 && run === 2) delete body.box;
+    return {raw:JSON.stringify(body),usd,ms};
+  }
+  function validBox(b) {
+    return Array.isArray(b) && b.length===4 && b.every(Number.isFinite)
+      && b[0]>=0 && b[1]>=0 && b[2]>0 && b[3]>0 && b[0]+b[2]<=1000 && b[1]+b[3]<=1000;
+  }
+  function decide(h) {
+    return Number.isFinite(h) && h>0 && h<=1000 ? (h*width < minimum*1000 ? 'Enlarge':'Keep') : null;
+  }
+  function overlap([x,y,w,h],[a,b,c,d]) {
+    const common=Math.max(0,Math.min(x+w,a+c)-Math.max(x,a))*Math.max(0,Math.min(y+h,b+d)-Math.max(y,b));
+    return common/(w*h+c*d-common);
+  }
+  function score(truth,raw) {
+    let r;
+    try { r=JSON.parse(raw); } catch { r=null; }
+    const valid=r && !Array.isArray(r) && typeof r==='object';
+    const direct=valid && ['Enlarge','Keep'].includes(r.direct) ? r.direct:null;
+    const box=valid && validBox(r.box) ? r.box:null;
+    const text=valid && typeof r.text==='string' && r.text.trim() ? r.text.trim():null;
+    const actual=truth.box[3], predicted=box?.[3] ?? null;
+    const expected=decide(actual), rule=decide(predicted);
+    const issue=!valid ? 'Invalid response' : !box ? 'Missing or invalid box' :
+      !direct || !text ? 'Incomplete response' : null;
+    return {direct,expected,rule,box,text,actual,predicted,issue,
+      directOK: direct ? direct===expected : null, ruleOK: rule ? rule===expected : null,
+      ocrOK: text===null ? null : text===truth.text,
+      error:box ? Math.abs(predicted-actual)*width/1000 : null,
+      iou:box ? overlap(truth.box,box) : null};
+  }
+  function evaluate(cases) {
+    return profiles.flatMap(profile=>repeats.flatMap(run=>cases.map((c,i)=>{
+      const sample=simulate(i,profile,run,c.truth);
+      return {id:c.id,profile,run,...sample,...score(c.truth,sample.raw)};
+    })));
+  }
+  const mean=a=>a.length ? a.reduce((x,y)=>x+Number(y),0)/a.length:null;
+  function summarize(rows) {
+    const values=k=>rows.map(r=>r[k]).filter(v=>v!=null);
+    const paired=rows.filter(r=>r.directOK!=null && r.ruleOK!=null);
+    const times=values('ms').sort((a,b)=>a-b), mid=Math.floor(times.length/2);
+    return {n:rows.length, complete:rows.filter(r=>!r.issue).length, paired:paired.length,
+      ocr:mean(values('ocrOK')), ocrN:values('ocrOK').length,
+      mae:mean(values('error')), boxN:values('error').length, iou:mean(values('iou')),
+      direct:mean(paired.map(r=>r.directOK)), rule:mean(paired.map(r=>r.ruleOK)),
+      cost:rows.length ? rows.reduce((s,r)=>s+r.usd,0):null,
+      p50:times.length ? (times[mid]+times[Math.floor((times.length-1)/2)])/2:null};
+  }
+  function csv(rows) {
+    const fields=['id','profile','run','expected','direct','rule','actual','predicted','text','ocrOK',
+      'directOK','ruleOK','error','iou','issue','usd','ms','raw'];
+    const quote=v=>'"'+String(v??'N/A').replaceAll('"','""')+'"';
+    return ['source,version,'+fields.join(','),...rows.map(r=>
+      'synthetic-demo,v1,'+fields.map(k=>quote(k==='usd'?r.usd.toFixed(4):r[k])).join(','))].join('\r\n');
+  }
+  return {width,minimum,profiles,repeats,decide,score,evaluate,summarize,csv};
+})();
+if (typeof module !== 'undefined') module.exports = Bench;
+
+(() => {
+  'use strict';
+  const $=id=>document.getElementById(id);
+  const {cases}=Art, rows=Bench.evaluate(cases);
+  const names=['All layouts', ...new Set(cases.map(c=>c.family))];
+  let position=1, family=names[0];
+  const format=(n,d=1,unit='')=>n==null?'N/A':n.toFixed(d)+unit;
+  const percent=n=>n==null?'N/A':format(n*100,1,'%');
+  const px=h=>h==null?'N/A':format(h*Bench.width/1000,2,' px');
+  const verdict=(ok,value)=>`<span class="${ok==null?'na':ok?'good':'bad'}">${value??'N/A'}</span>`;
+  const box=([x,y,w,h],guess)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="#142d2b" stroke-width="10" opacity=".7" />
+    <rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="${guess?'#ff6085':'#66fcf7'}" stroke-width="6" ${guess?'stroke-dasharray="19 10"':''}/>`;
+  function explain(r) {
+    if (r.issue) return [r.issue,'This trial is excluded from paired decisions. Valid individual fields still count toward their own metrics.'];
+    const reading=r.ocrOK ? '' : ' The offer text is also incorrect.';
+    if (!r.ruleOK) return ['The measurement crosses the cutoff',
+      `The predicted height is ${format(r.error,2)} px ${r.predicted>r.actual?'above':'below'} the reference. That changes the rule’s answer from ${r.expected} to ${r.rule}.`+reading];
+    if (!r.directOK) return ['Only the direct answer misses',
+      'The predicted height stays on the correct side of 36 px. Applying the rule recovers the reference decision.'+reading];
+    return [r.ocrOK?'Both decisions match':'The reading is wrong',
+      'Both routes agree with the reference. The box and the offer text are scored independently.'+reading];
+  }
+  function render() {
+    const c=cases[position], r=rows.find(t=>t.id===c.id && t.profile===$('profile').value && t.run===Number($('run').value));
+    const overlay=($('truth').checked?box(c.truth.box,false):'')+($('guess').checked&&r.box?box(r.box,true):'');
+    $('artTitle').innerHTML=`<b>${c.id} · ${c.family}</b> ${position+1} / 12`;
+    $('art').innerHTML=c.svg.slice(0,-6)+overlay+'</svg>';
+    $('raw').textContent=r.raw;
+    const [title,why]=explain(r);
+    const bar=(name,h)=>`<div class="reading">${name}<div class="track"><span style="width:${h==null?0:h*Bench.width/500}%"></span></div><b>${px(h)}</b></div>`;
+    const line=(label,decision,status)=>`<div class="choice">${label}<b>${decision??'N/A'}</b>${status}</div>`;
+    $('detail').innerHTML=`<div class="micro">Synthetic · ${c.id} / ${r.profile} / Run ${r.run}</div>
+      <h3>Should the offer be enlarged?</h3>
+      <p>Fit the square to a 360 × 640 slot. Keep the offer if its height reaches the 36 px mark.</p>
+      <div class="ruler">${bar('Reference',r.actual)}${bar('Prediction',r.predicted)}</div>
+      ${line('Reference rule',r.expected,'<span class="na">Control</span>')}
+      ${line('Direct answer',r.direct,verdict(r.directOK,r.directOK==null?'N/A':r.directOK?'Correct':'Wrong'))}
+      ${line('Measured + rule',r.rule,verdict(r.ruleOK,r.ruleOK==null?'N/A':r.ruleOK?'Correct':'Wrong'))}
+      <div class="diagnosis"><b>${title}</b>${why}</div>
+      <div class="note">Offer <b>${c.truth.text}</b> &nbsp; / &nbsp; Read <b>${r.text??'N/A'}</b> &nbsp; / &nbsp; Box IoU <b>${format(r.iou,2)}</b></div>`;
+    for(const btn of $('gallery').querySelectorAll('button')) btn.setAttribute('aria-pressed',String(Number(btn.dataset.case)===position));
+  }
+  function table() {
+    const ids=cases.filter(c=>family===names[0]||c.family===family).map(c=>c.id);
+    const data=rows.filter(r=>ids.includes(r.id));
+    $('caption').textContent=`Synthetic · ${family} · ${ids.length} ads × 3 runs per tested profile`;
+    $('metrics').innerHTML=[...Bench.profiles,'Untested'].map(p=>{
+      const m=Bench.summarize(data.filter(t=>t.profile===p));
+      const cells=m.n?[m.complete+'/'+m.n,percent(m.ocr)+' ('+m.ocrN+')',format(m.mae,2,' px'),format(m.iou,2),m.paired,percent(m.direct),percent(m.rule),'$'+format(m.cost,4),format(m.p50,1,' ms')]:Array(9).fill('N/A');
+      return `<tr><td><b>${p}</b></td>${cells.map(v=>'<td>'+v+'</td>').join('')}</tr>`;
+    }).join('');
+    const tests={all:()=>true, wrong:r=>r.directOK===false||r.ruleOK===false,
+      diff:r=>r.direct&&r.rule&&r.direct!==r.rule, invalid:r=>r.issue, ocr:r=>r.ocrOK===false};
+    const filtered=data.filter(tests[$('filter').value]);
+    $('count').textContent=`Synthetic · ${family} · ${filtered.length} of ${data.length} trials`;
+    $('log').innerHTML=filtered.map(r=>`<tr><td><button class="link" data-id="${r.id}" data-run="${r.run}" data-profile="${r.profile}" aria-label="Inspect ${r.id} ${r.profile} run ${r.run}">${r.id} ↗</button></td>
+      <td>${r.profile}</td><td>${r.run}</td><td>${r.expected}</td><td>${verdict(r.directOK,r.direct)}</td><td>${verdict(r.ruleOK,r.rule)}</td>
+      <td>${format(r.error,2,' px')}</td><td>${verdict(r.ocrOK,r.text)}</td><td>${r.issue??'Complete'}</td></tr>`).join('') ||
+      '<tr><td colspan="9">No trials match these filters.</td></tr>';
+    for(const b of $('filters').querySelectorAll('button')) b.setAttribute('aria-pressed',String(b.dataset.family===family));
+  }
+  function save(blob,name) {
+    const a=document.createElement('a');
+    a.href=URL.createObjectURL(blob); a.download=name;
+    document.body.append(a); a.click(); a.remove();
+    setTimeout(()=>URL.revokeObjectURL(a.href),3000);
+  }
+  $('gallery').innerHTML=cases.map((c,i)=>`<button data-case="${i}" aria-label="${c.id} ${c.family}">${c.svg}${c.id}</button>`).join('');
+  $('filters').innerHTML=names.map(n=>`<button data-family="${n}">${n}</button>`).join('');
+  $('gallery').onclick=e=>{const b=e.target.closest('button'); if(b){position=Number(b.dataset.case);render();}};
+  $('filters').onclick=e=>{const b=e.target.closest('button'); if(b){family=b.dataset.family;table();}};
+  $('filter').onchange=table;
+  $('log').onclick=e=>{
+    const b=e.target.closest('button'); if(!b)return;
+    position=cases.findIndex(c=>c.id===b.dataset.id);
+    $('profile').value=b.dataset.profile; $('run').value=b.dataset.run;
+    render(); $('profile').focus({preventScroll:true}); $('explorer').scrollIntoView();
+  };
+  for(const id of ['profile','run','truth','guess']) $(id).onchange=render;
+  $('prev').onclick=()=>{position=(position+cases.length-1)%cases.length;render();};
+  $('next').onclick=()=>{position=(position+1)%cases.length;render();};
+  $('export').onclick=()=>save(new Blob([Bench.csv(rows)],{type:'text/csv;charset=utf-8'}),'synthetic-trials-v1.csv');
+  $('png').onclick=async()=>{
+    const c=cases[position], button=$('png');
+    button.disabled=true;
+    const url=URL.createObjectURL(new Blob([c.svg],{type:'image/svg+xml'}));
+    try {
+      const img=new Image(); img.src=url; await img.decode();
+      const canvas=document.createElement('canvas');
+      canvas.width=canvas.height=1000;
+      canvas.getContext('2d').drawImage(img,0,0);
+      const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
+      if(!blob) throw Error('Empty export');
+      save(blob,'synthetic-'+c.id+'.png'); button.textContent='Save PNG ↓';
+    } catch {button.textContent='Retry PNG ↓';}
+    finally {URL.revokeObjectURL(url);button.disabled=false;}
+  };
+  render(); table();
+})();
+</script>
+</body>
+</html>

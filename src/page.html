@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: blob:; base-uri 'none'; form-action 'none'">
+<title>Ad Layout Vision Benchmark · July 2026 | André de Lima</title>
+<style>/* STYLE */</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M0 0h15v10H0zm17 0h15v21H17zM0 12h15v20H0zm17 11h15v9H17z"/></svg>André de Lima <span>Applied AI</span></div>
+  <nav><a href="#explorer">Explorer</a><a href="#results">Results</a><a href="#method">Method</a></nav>
+</div></header>
+<main class="wrap">
+  <section class="intro">
+    <div class="eyebrow">Historical benchmark &nbsp; / &nbsp; July 2026</div>
+    <h1>Ad Layout Vision Benchmark</h1>
+    <p>The original study evaluated how vision models interpreted ads and made typography decisions. Its findings apply only to the versions and settings tested in July 2026.</p>
+    <aside><strong>Independent demo</strong> All ads, responses, costs and timings below are synthetic. No historical rankings are reproduced.</aside>
+  </section>
+  <noscript>Enable JavaScript to use the local evaluator.</noscript>
+  <section id="explorer" aria-labelledby="exploreTitle">
+    <div class="heading"><h2 id="exploreTitle">Inspect a decision</h2><div class="controls">
+      <label>Simulated profile <select id="profile"><option>Atlas</option><option>Lumen</option></select></label>
+      <label>Run <select id="run"><option value="1">1 of 3</option><option value="2">2 of 3</option><option value="3">3 of 3</option></select></label>
+    </div></div>
+    <div class="workbench">
+      <div class="artside">
+        <div class="row"><div id="artTitle"></div><div class="arrows">
+          <button id="prev" aria-label="Previous ad">←</button><button id="next" aria-label="Next ad">→</button>
+        </div></div>
+        <div id="art"></div>
+        <div class="legend"><label><input type="checkbox" id="truth" checked><i></i>Reference</label>
+          <label><input type="checkbox" id="guess" checked><i></i>Prediction</label>
+          <button class="link" id="png">Save PNG ↓</button>
+        </div>
+      </div>
+      <div class="analysis"><div id="detail" aria-live="polite"></div>
+        <details><summary>Inspect the simulated response</summary><pre id="raw"></pre></details>
+      </div>
+    </div>
+    <div id="gallery" aria-label="Select one of twelve synthetic ads"></div>
+  </section>
+  <section id="results">
+    <div class="eyebrow">Synthetic results &nbsp; / &nbsp; July 2026 study companion</div>
+    <div class="heading"><h2>Where do the errors come from?</h2><button id="export">Export all 72 trials ↓</button></div>
+    <p>Compare the direct answer with a fixed rule applied to the predicted offer height. Both use the same paired trials. Select a layout to isolate its results.</p>
+    <div class="filters" id="filters"></div>
+    <div class="scroll"><table>
+      <caption id="caption"></caption>
+      <thead><tr><th>Profile</th><th>Complete</th><th>OCR exact</th><th>Height MAE</th><th>Box IoU</th><th>Paired</th><th>Direct</th><th>Rule</th><th>Cost</th><th>P50</th></tr></thead>
+      <tbody id="metrics"></tbody>
+    </table></div>
+    <p class="note">Direct and rule columns show decision accuracy. Cost includes failed attempts. N/A indicates missing evidence. The untested row illustrates how to report a coverage gap.</p>
+    <div class="heading sub"><h3>Trial log</h3><label>Show <select id="filter"><option value="all">All trials</option><option value="wrong">Decision errors</option><option value="diff">Disagreements</option><option value="invalid">Response issues</option><option value="ocr">Reading errors</option></select></label></div>
+    <div class="scroll trials"><table><caption id="count"></caption>
+      <thead><tr><th>Inspect</th><th>Profile</th><th>Run</th><th>Reference</th><th>Direct</th><th>Rule</th><th>Height error</th><th>Reading</th><th>Response</th></tr></thead>
+      <tbody id="log"></tbody>
+    </table></div>
+  </section>
+  <section id="method">
+    <div class="eyebrow">Evaluation design &nbsp; / &nbsp; Independent demo v1</div>
+    <h2>One decision, two ways to get there</h2>
+    <div class="methodgrid">
+      <article><b>01 &nbsp; Set the reference</b><p>Read the offer bounds from each original square SVG. Fit the square to the full width of a 360 × 640 slot with no crop. The fictional brand requires an offer at least 36 px high. Keep it at equality.</p></article>
+      <article><b>02 &nbsp; Compare the routes</b><p>Score the direct recommendation and the decision from the predicted box against the reference. The direct answer never enters the calculation. A small height error matters when it crosses the threshold.</p></article>
+      <article><b>03 &nbsp; Check the evidence</b><p>Measure exact offer text, mean absolute height error (MAE) and box intersection over union (IoU). Exclude missing fields only from the affected metrics. A failed trial still counts toward coverage and spend.</p></article>
+    </div>
+    <details><summary>Example task for a future model run</summary><p>Using only the supplied square image, read the large percentage offer, excluding the word OFF. Return its tight box as [left, top, width, height] in a 1000 × 1000 frame. At 360 px wide the digits must be at least 36 px tall. Recommend Keep or Enlarge. Respond with a JSON object containing text, box and direct.</p></details>
+    <details><summary>Limits of this demonstration</summary><p>The July 2026 study and this synthetic exercise have different samples and protocols. Atlas and Lumen are fictional. Three scripted repeats illustrate variation and failure handling. They cannot establish the performance of any provider. The threshold is a design choice for this exercise. The test does not evaluate the quality of a rendered vertical ad.</p></details>
+  </section>
+</main>
+<footer class="wrap">André de Lima &nbsp; / &nbsp; Applied AI &nbsp; · &nbsp; Historical study, July 2026 &nbsp; · &nbsp; Synthetic companion v1</footer>
+<script>/* SCRIPT */</script>
+</body>
+</html>
