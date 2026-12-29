@@ -1,5 +1,7 @@
 # Ad Layout Vision Benchmark
 
+[Open the interactive report](https://andredelima90.github.io/ad-layout-vision-benchmark/)
+
 **Historical study · July 2026 · 34 configurations · 24 ads · 5 repeats per ad**
 
 **Claude Opus 4.7 led overall (86.8/100).** Gemini 3.6 Flash had the highest mean perception score (88.1) at 39% lower cost per valid analysis than Opus 4.7. Claude Opus 5 with high reasoning ranked seventh overall but led typography decisions (84.5%).
