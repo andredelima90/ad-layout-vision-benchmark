@@ -12,7 +12,7 @@
 | 4 | Claude Sonnet 5 | 84.0 | 79.0 | 81.8% | 13.0 s | $0.0179 |
 | 5 | Claude Fable 5 | 84.0 | 86.1 | 78.2% | 24.4 s | $0.1211 |
 
-[Full ranking and confidence intervals](results.md) · [Aggregate data](july-2026.json) · [Run a new experiment](#run-a-new-model-comparison)
+[Full ranking and confidence intervals](results.md) · [Aggregate data](july-2026.json) · [Run a new experiment](#reproduce-the-original-study)
 
 ## What changed the decision?
 
@@ -22,98 +22,65 @@ Only 16 configurations completed the eight-ad typography test. The other 18 appe
 
 Perception had no clear single winner. At 95% confidence, the image-level bootstrap could not distinguish Gemini 3.6 Flash without a reasoning flag from Opus 4.7, Fable 5 or Gemini 3.6 Flash with high reasoning. The study closed July 18 with an addendum July 27. Results and costs apply to those runs only.
 
-## Recompute the July ranking
+## Reproduce the original study
 
-With Node.js 24, run `node ranking.cjs` offline. It recomputes the weighted score from each aggregate row and checks the published totals. The weights are 36% perception, 22.5% compliance, 31.5% typography and 10% speed. The original images, prompts and individual responses are excluded, so the raw July calls and bootstrap cannot be reproduced here.
+[Open the report](https://andredelima90.github.io/ad-layout-vision-benchmark/) · [Compare models](https://andredelima90.github.io/ad-layout-vision-benchmark/#explorer) · [Browse all 24 ads](https://andredelima90.github.io/ad-layout-vision-benchmark/#images) · [Source index](https://andredelima90.github.io/ad-layout-vision-benchmark/#code)
 
-## Independent experiment · 12 original ads
+The July inputs are [original ads](inputs/), with [bounding boxes](benchmark/overlays/), [cap-height overlays](benchmark/capheight-overlays/) and [reference labels](benchmark/truth/). Each column below shows the same ad at three stages.
 
-![Three original synthetic ads with reference heights and actions for a fictional 36 px minimum](preview.svg)
+| View | Ad 1 | Ad 6 | Ad 18 | Ad 20 |
+| --- | --- | --- | --- | --- |
+| Original | ![](inputs/1.jpeg) | ![](inputs/6.png) | ![](inputs/18.png) | ![](inputs/20.png) |
+| Boxes | ![](benchmark/overlays/1_overlay.png) | ![](benchmark/overlays/6_overlay.png) | ![](benchmark/overlays/18_overlay.png) | ![](benchmark/overlays/20_overlay.png) |
+| Letter height | ![](benchmark/capheight-overlays/1_cap.png) | ![](benchmark/capheight-overlays/6_cap.png) | ![](benchmark/capheight-overlays/18_cap.png) | ![](benchmark/capheight-overlays/20_cap.png) |
 
-The interactive explorer uses fictional Atlas and Lumen responses to show how the evaluator works. The runner below accepts real vision endpoints. Its task and scores are separate from July's ranking.
+### Offline verification
 
-## Try the example
-
-Download [index.html](index.html) and open it locally in a modern browser. The single file contains the application and fixtures. It runs offline with no API key, install or server.
-
-1. Start with **A2 · Atlas · Run 1**. At 360 px wide, the real offer height is 35.28 px. The simulated prediction is 37.08 px. An error of just 1.80 px crosses the 36 px threshold and changes the action.
-2. Switch to **B3**. The offer is exactly 36 px tall. The direct recommendation correctly keeps it, while a prediction of 35.64 px triggers an unnecessary enlargement.
-3. Toggle each box, try another run, then select **Response issues** in the trial log. Inspect the missing measurement and malformed response. Export all 72 rows or inspect the [included CSV](synthetic-trials.csv).
-
-## What I wanted to learn
-
-When an assistant recommends the wrong edit, did it misread the offer, mismeasure its size, or choose the wrong action? As a contributor to the original evaluation, I worked on criteria for assessing model outputs and reviewing failure cases. In this independent implementation I separate the reference, the reported measurement and the direct recommendation so each decision can be inspected.
-
-A direct answer and a measured answer can disagree. Agreement alone cannot prove the model's reasoning or identify a causal mechanism.
-
-## Experimental design
-
-Three fictional campaigns cover an outdoor landscape, a ceramic product and a record sleeve. Within each family only the outlined offer changes size. The [source generator](src/art.js) reads the text and bounds from the nested offer SVG. The glyph outlines make the reference height independent of installed fonts.
-
-| Case suffix | Source height at 1000 px | Height at 360 px | Reference action |
-| --- | ---: | ---: | --- |
-| 1 | 80 | 28.80 px | Enlarge |
-| 2 | 98 | 35.28 px | Enlarge |
-| 3 | 100 | 36.00 px | Keep |
-| 4 | 120 | 43.20 px | Keep |
-
-The square fits the width of a 360 × 640 slot without cropping. This fictional brief sets a 36 px minimum for the offer. The rule compares unrounded heights. The experiment isolates typography and does not render or score a final vertical layout.
-
-```mermaid
-flowchart TD
-  A[Original SVG] --> B[Offer bounds and text]
-  B --> C[Reference action]
-  D[Simulated response] --> E[Direct answer]
-  D --> F[Predicted box]
-  F --> G[Height rule]
-  C --> H[Paired decisions]
-  E --> H
-  G --> H
-  B --> I[Reading and geometry errors]
-  F --> I
-  D --> I
-```
-
-## Synthetic results · Demo v1
-
-Twelve ads × two fictional profiles × three scripted runs produce 72 trials. Each profile has 35 paired decisions. The table describes fixture behavior only.
-
-| Simulated profile | Direct correct | Measured correct | Exact offer | Height MAE | Mean box IoU | Simulated spend | Simulated P50 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Atlas | 28/35 | 28/35 | 32/35 | 1.34 px | 0.838 | $0.1152 | 635.5 ms |
-| Lumen | 29/35 | 28/35 | 33/36 | 1.23 px | 0.822 | $0.2592 | 1126 ms |
-
-- **Coverage.** One malformed response and one missing box leave 70 paired decisions. A valid reading still counts when the measurement is missing. Untested configurations display N/A.
-- **Reading and geometry.** Exact match trims surrounding whitespace. Height MAE averages absolute pixel errors at target width. Box IoU divides intersection area by union area in the source frame. Each uses available valid fields.
-- **Decisions.** Both routes are evaluated on the same rows with usable direct answers and boxes. The deterministic rule sees only the reported height. The reference uses the original height.
-- **Cost and timing.** Spend sums all attempts, including failures. P50 is median response time. The CSV stores source heights in 1000-unit coordinates, absolute errors in target pixels, duration in milliseconds and spend in USD.
-
-## Reproduce or extend
-
-Use Node.js 24 LTS in this directory. Only built-in modules are required.
+Download the repository and open `index.html` alongside its folders. With Node.js 24, the following commands recompute aggregate scores and check the assembled site without API access.
 
 ```sh
-node test.cjs
+node ranking.cjs
 node build.cjs --check
+node site.test.cjs
 ```
 
-The tests check the [reference data](reference.json), single-variable controls, boundary decisions, malformed outputs, paired denominators, timing and spend. The second command compares the generated files with their sources. After editing the sources, run `node build.cjs` to regenerate the local HTML, SVGs, CSV and reference file.
+Scores weight perception at 36%, compliance at 22.5%, typography at 31.5% and speed at 10%. The original report shows zero contribution for missing typography. The model explorer displays N/A for those composites. The separate Kimi K2.6 pilot collected only 22 observations and is excluded from the 34-configuration ranking.
 
-A minimal scoring example for [A2](samples/A2.svg) follows.
+### Run the original evaluation
 
-```js
-const { cases } = require('./src/art.js');
-const { score } = require('./src/benchmark.js');
-const ad = cases.find(c => c.id === 'A2');
-const response = '{"text":"25%","box":[88,360,300,103],"direct":"Keep"}';
-console.log(score(ad.truth, response));
+The public edition includes the [perception prompt](benchmark/lib/section1.ts), [generation and decision prompts](prompts/), [runner](benchmark/run-benchmark.ts), [scoring logic](benchmark/score.ts) and [exact configuration IDs](benchmark/results/probe-matrix.json). It omits the unused rendering branch and private request headers. The client can retry calls. Recorded unit prices reflect the historical study.
+
+**Live runs cost money.** Use a fresh checkout, install dependencies with `npm ci` and set `OPENROUTER_API_KEY` in the environment. Confirm endpoint availability and pricing first. Historical model IDs may be unavailable. Test one image and one configuration before expanding coverage.
+
+```sh
+npx --no-install tsx benchmark/run-benchmark.ts --smoke --tasks s1
 ```
+
+For the full first pass, omit the smoke flag. Run decision tests only for the 16 configurations with non-null v2 scores in [the July data](july-2026.json). The example below uses one configuration. Pass comma-separated provider/model__level IDs to expand it. Use the same set for the direct and v2 runs.
+
+```sh
+npx --no-install tsx benchmark/run-benchmark.ts --tasks s1,s2a --samples 5
+npx --no-install tsx benchmark/calibrate-latency.ts
+npx --no-install tsx benchmark/run-decision.ts --configs google/gemini-3.6-flash__none
+npx --no-install tsx benchmark/score-decision.ts
+npx --no-install tsx benchmark/run-decision.ts --configs google/gemini-3.6-flash__none --prompt prompts/agent_gpt/prompt-generator-1080x1920_Stories.precompose.measure-variant.v2.md --out decision-measure-v2
+npx --no-install tsx benchmark/score-decision-measure.ts --dir decision-measure-v2 --out decision-measure-v2-scores.json
+npx --no-install tsx benchmark/run-decision.ts --configs google/gemini-3.6-flash__none --prompt prompts/agent_gpt/prompt-generator-1080x1920_Stories.precompose.measure-variant.v2.1.md --out decision-measure-v2.1
+npx --no-install tsx benchmark/score-decision-measure.ts --dir decision-measure-v2.1 --out decision-measure-v2.1-scores.json
+npx --no-install tsx benchmark/score.ts
+```
+
+Use v2.1 only for the four Gemini configurations with v2.1 results. New reports go to `benchmark/results/REPORT.md`. The July report remains a fixed snapshot. Individual historical API responses are excluded, so new calls may differ and historical confidence intervals cannot be independently recomputed from the aggregates.
+
+## Separate teaching example
+
+[Open the synthetic demo](demo.html) for a smaller, offline exercise using fictional offers. The [independent runner](run.cjs) accepts the demo image bundle only. It does not produce July scores.
 
 ## Run a new model comparison
 
 This independent test isolates one decision on 12 original ads. It cannot reconstruct July's broader layout scores. The offline explorer uses scripted responses. The [runner](run.cjs) sends clean pixels to a vision model and records its answers separately.
 
-1. Open [index.html](index.html), go to **Method**, click **Download images.json** and place it beside the runner. Keep this same file for every comparison.
+1. Open [demo.html](demo.html), go to **Method**, click **Download images.json** and place it beside the runner. Keep this same file for every comparison.
 2. Start a vision server that accepts Chat Completions with PNG data URLs at `http://127.0.0.1:1234/v1/chat/completions`. Replace the two example names below with exact model IDs. For another server, set `VISION_URL` to its full HTTPS endpoint and optionally set `VISION_KEY` in your environment. A remote run sends the ads and prompts to that provider and may incur charges.
 3. Use Node.js 24. The plan validates image dimensions and counts requests offline. Only **run** calls the endpoint.
 

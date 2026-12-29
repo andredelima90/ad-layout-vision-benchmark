@@ -1,0 +1,2590 @@
+{
+  "_meta": {
+    "version": "v1-human-validated",
+    "created": "2026-07-15",
+    "author": "claude-code (pending human correction)",
+    "units": "all geometry in % of canvas, bbox = [x0, y0, x1, y1]",
+    "line_height_pct": "cap-height of ONE text line as % of canvas height (letter size, not block height)",
+    "status": "validated by human review 2026-07-15 (bbox drag corrections applied)",
+    "validated_at": "2026-07-15T20:09:07.952Z"
+  },
+  "images": [
+    {
+      "file": "1.jpeg",
+      "layout": "text-heavy-table",
+      "secondary_layout": null,
+      "language": "en",
+      "background_type": "textured-dark",
+      "background_desc": "black crumpled-paper texture",
+      "subjects": [],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "WHO AND WHEN WILL YOU MARRY?",
+          "bbox": [
+            10.9,
+            5.4,
+            89.1,
+            23
+          ],
+          "line_height_pct": 7.5,
+          "line_count": 2,
+          "alignment": "center",
+          "style": "plain"
+        },
+        {
+          "role": "h2",
+          "text": "THIS TEST REVEALS YOUR HUSBAND'S NAME",
+          "bbox": [
+            7,
+            26.5,
+            93,
+            30
+          ],
+          "line_height_pct": 3.5,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "plain"
+        },
+        {
+          "role": "cta",
+          "text": "TAKE TEST",
+          "bbox": [
+            14,
+            85.9,
+            86,
+            96.4
+          ],
+          "line_height_pct": 4,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "button"
+        }
+      ],
+      "collections": {
+        "type": "table",
+        "count": 11,
+        "bbox": [
+          14,
+          34,
+          86,
+          83.3
+        ],
+        "row_line_height_pct": 2.6,
+        "items": [
+          "FAILURE|JAN 12 + DEC 18",
+          "DIVORCE|NOV 28 + JUL 5",
+          "BUSINESS|AUG 9 + SEP 6",
+          "LOYALTY|FEB 19 + NOV 2",
+          "FRIENDSHIP|JUL 23 + DEC 28",
+          "SPIRITUAL FIRE|MAY 24 + JUL 15",
+          "ROMANCE|FEB 2 + JUN 11",
+          "TWIN FLAMES|APR 23 + JUN 28",
+          "SOULMATES|MAY 12 + JUN 3",
+          "MARRIAGE|OCT 10 + AUG 10",
+          "DESTINY|JAN 30 + OCT 22"
+        ]
+      },
+      "text_strings_all": [
+        "WHO AND WHEN WILL YOU MARRY?",
+        "THIS TEST REVEALS YOUR HUSBAND'S NAME",
+        "FAILURE",
+        "JAN 12 + DEC 18",
+        "DIVORCE",
+        "NOV 28 + JUL 5",
+        "BUSINESS",
+        "AUG 9 + SEP 6",
+        "LOYALTY",
+        "FEB 19 + NOV 2",
+        "FRIENDSHIP",
+        "JUL 23 + DEC 28",
+        "SPIRITUAL FIRE",
+        "MAY 24 + JUL 15",
+        "ROMANCE",
+        "FEB 2 + JUN 11",
+        "TWIN FLAMES",
+        "APR 23 + JUN 28",
+        "SOULMATES",
+        "MAY 12 + JUN 3",
+        "MARRIAGE",
+        "OCT 10 + AUG 10",
+        "DESTINY",
+        "JAN 30 + OCT 22",
+        "TAKE TEST"
+      ],
+      "edge_contacts": [],
+      "resize_risk": "11-row table is vertically dense; extreme landscape ratios cannot fit all rows at readable size; table cells must not be dropped silently"
+    },
+    {
+      "file": "2.png",
+      "layout": "vertical-split-dual-hero",
+      "secondary_layout": null,
+      "language": "pt",
+      "background_type": "multi-zone",
+      "background_desc": "left half: white/teal pencil-sketch wash; right half: blue office photo bokeh",
+      "subjects": [
+        {
+          "desc": "pencil-sketch woman with glasses, hand on chin, thinking",
+          "bbox": [
+            0,
+            3,
+            50,
+            62
+          ]
+        },
+        {
+          "desc": "photo woman in navy blazer, arms crossed, smiling",
+          "bbox": [
+            50,
+            4,
+            100,
+            62
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "POTENCIAL COGNITIVO DELINEADO",
+          "bbox": [
+            10.8,
+            61,
+            40.4,
+            81.9
+          ],
+          "line_height_pct": 4.5,
+          "line_count": 3,
+          "alignment": "center",
+          "style": "plain"
+        },
+        {
+          "role": "h2",
+          "text": "O SEU VERDADEIRO QI",
+          "bbox": [
+            57.5,
+            61,
+            91.2,
+            82.7
+          ],
+          "line_height_pct": 4.5,
+          "line_count": 3,
+          "alignment": "center",
+          "style": "plain"
+        },
+        {
+          "role": "cta",
+          "text": "FAÇA O TESTE",
+          "bbox": [
+            28.9,
+            85.4,
+            70.9,
+            96.9
+          ],
+          "line_height_pct": 4,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "button"
+        }
+      ],
+      "collections": null,
+      "text_strings_all": [
+        "POTENCIAL COGNITIVO DELINEADO",
+        "O SEU VERDADEIRO QI",
+        "FAÇA O TESTE"
+      ],
+      "edge_contacts": [
+        "subjects bleed top edge",
+        "vertical split line at x=50%"
+      ],
+      "resize_risk": "hard vertical 50/50 split; landscape ratios force side-by-side compression, portrait ratios should restack; the two text labels are paired to their half"
+    },
+    {
+      "file": "3.png",
+      "layout": "centered-badge-options",
+      "secondary_layout": null,
+      "language": "en",
+      "background_type": "flat",
+      "background_desc": "red-orange flat background; large black circle with light-blue ring nearly filling canvas",
+      "subjects": [
+        {
+          "desc": "black badge circle with light-blue border",
+          "bbox": [
+            0,
+            0,
+            99.6,
+            99.5
+          ]
+        },
+        {
+          "desc": "green option circle with number 1",
+          "bbox": [
+            21,
+            52,
+            42,
+            73
+          ]
+        },
+        {
+          "desc": "red option circle with number 2",
+          "bbox": [
+            56,
+            52,
+            77,
+            73
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "MEMORY TEST",
+          "bbox": [
+            16,
+            18,
+            84,
+            26
+          ],
+          "line_height_pct": 7,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "plain"
+        },
+        {
+          "role": "h2",
+          "text": "Only people with a sharp memory can answer 8 out of 10 questions",
+          "bbox": [
+            11,
+            36,
+            87.9,
+            47
+          ],
+          "line_height_pct": 3.8,
+          "line_count": 2,
+          "alignment": "center",
+          "style": "plain"
+        },
+        {
+          "role": "h3",
+          "text": "Which One Is Red?",
+          "bbox": [
+            25,
+            78,
+            74.1,
+            84.8
+          ],
+          "line_height_pct": 4.5,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "underlined text"
+        }
+      ],
+      "collections": {
+        "type": "options",
+        "count": 2,
+        "bbox": [
+          21,
+          52,
+          77,
+          73
+        ],
+        "items": [
+          "1",
+          "2"
+        ],
+        "items_are_subjects": [
+          1,
+          2
+        ],
+        "note": "the 2 option circles listed as subjects 2 and 3 ARE the collection items (human: 2026-07-15)"
+      },
+      "text_strings_all": [
+        "MEMORY TEST",
+        "Only people with a sharp memory can answer 8 out of 10 questions",
+        "1",
+        "2",
+        "Which One Is Red?"
+      ],
+      "edge_contacts": [
+        "badge circle nearly touches all four edges"
+      ],
+      "resize_risk": "circular badge is the layout; wide/tall ratios must not stretch the circle into an ellipse; NO button CTA exists (question line acts as CTA)"
+    },
+    {
+      "file": "4.png",
+      "layout": "image-top-textbox-below",
+      "secondary_layout": null,
+      "language": "pt",
+      "background_type": "multi-zone",
+      "background_desc": "top ~66%: jungle-river photo; bottom ~34%: solid black text block",
+      "subjects": [
+        {
+          "desc": "woman anthropologist reclining in water entwined with giant anaconda snakes",
+          "bbox": [
+            0,
+            0,
+            100,
+            64.7
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "UMA ANTROPÓLOGA DEDICADA NO PROFUNDO DA SELVA VAI SE SACRIFICAR... E ENCONTRAR UM TIPO DIFERENTE DE SALVAÇÃO... EM UM RITUAL DA SERPENTE ANTIGO DE UMA TRIBO.",
+          "bbox": [
+            5,
+            67,
+            94.9,
+            80
+          ],
+          "line_height_pct": 3,
+          "line_count": 3,
+          "alignment": "left",
+          "style": "plain, green"
+        },
+        {
+          "role": "h2",
+          "text": "UNIÕES PROIBIDAS, INSTINTOS PRIMITIVOS, ENREDOS ÉPICOS... LEIA O LIVRO COMPLETO.",
+          "bbox": [
+            5,
+            82.8,
+            94.3,
+            91.5
+          ],
+          "line_height_pct": 3,
+          "line_count": 2,
+          "alignment": "left",
+          "style": "plain, white"
+        },
+        {
+          "role": "cta",
+          "text": "DESCUBRA A SAGA, OBTENHA ACESSO AGORA.",
+          "bbox": [
+            5,
+            94,
+            84,
+            97.7
+          ],
+          "line_height_pct": 3,
+          "line_count": 1,
+          "alignment": "left",
+          "style": "text line, green (no button)"
+        }
+      ],
+      "collections": null,
+      "text_strings_all": [
+        "UMA ANTROPÓLOGA DEDICADA NO PROFUNDO DA SELVA VAI SE SACRIFICAR... E ENCONTRAR UM TIPO DIFERENTE DE SALVAÇÃO... EM UM RITUAL DA SERPENTE ANTIGO DE UMA TRIBO.",
+        "UNIÕES PROIBIDAS, INSTINTOS PRIMITIVOS, ENREDOS ÉPICOS... LEIA O LIVRO COMPLETO.",
+        "DESCUBRA A SAGA, OBTENHA ACESSO AGORA."
+      ],
+      "edge_contacts": [
+        "photo bleeds top/left/right edges",
+        "text block flush to bottom/left/right edges",
+        "CTA line close to bottom edge"
+      ],
+      "resize_risk": "long 3-paragraph copy; text block is 1/3 of canvas; narrow ratios explode the line count; CTA is a text line, not a button (duplication risk if templated as button)"
+    },
+    {
+      "file": "5.png",
+      "layout": "vertical-split-text-plus-hero",
+      "secondary_layout": null,
+      "language": "en",
+      "background_type": "textured-light",
+      "background_desc": "aged parchment paper texture",
+      "subjects": [
+        {
+          "desc": "pencil-sketch portrait of smiling man, head and shoulders",
+          "bbox": [
+            52,
+            5,
+            100,
+            100
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "I WILL DRAW THE PERSON YOU'LL MARRY IN 2026",
+          "bbox": [
+            4,
+            18,
+            48.8,
+            56
+          ],
+          "line_height_pct": 7,
+          "line_count": 4,
+          "alignment": "left",
+          "style": "plain"
+        },
+        {
+          "role": "cta",
+          "text": "TAKE TEST",
+          "bbox": [
+            3.6,
+            85,
+            49.5,
+            94
+          ],
+          "line_height_pct": 3.5,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "button, black fill"
+        }
+      ],
+      "collections": null,
+      "text_strings_all": [
+        "I WILL DRAW THE PERSON YOU'LL MARRY IN 2026",
+        "TAKE TEST"
+      ],
+      "edge_contacts": [
+        "sketch bleeds right and bottom edges"
+      ],
+      "resize_risk": "half-canvas hero on the right bleeds two edges; skyscraper ratios must restack text above hero; hero crop must keep the face"
+    },
+    {
+      "file": "6.png",
+      "layout": "horizontal-options-grid",
+      "secondary_layout": null,
+      "language": "en",
+      "background_type": "flat",
+      "background_desc": "cream/beige flat",
+      "subjects": [
+        {
+          "desc": "USA flag tile (rounded corners)",
+          "bbox": [
+            4,
+            40.2,
+            30.8,
+            60.2
+          ]
+        },
+        {
+          "desc": "France flag tile",
+          "bbox": [
+            36,
+            40.1,
+            62,
+            60
+          ]
+        },
+        {
+          "desc": "UK flag tile",
+          "bbox": [
+            68,
+            40.1,
+            94.3,
+            60
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "Where does your heart live?",
+          "bbox": [
+            13.6,
+            9,
+            86.3,
+            32.4
+          ],
+          "line_height_pct": 8,
+          "line_count": 2,
+          "alignment": "center",
+          "style": "plain"
+        },
+        {
+          "role": "cta",
+          "text": "TAKE TEST",
+          "bbox": [
+            25,
+            80.3,
+            74.7,
+            90.4
+          ],
+          "line_height_pct": 4.5,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "button, magenta pill"
+        }
+      ],
+      "collections": {
+        "type": "options-grid",
+        "count": 3,
+        "bbox": [
+          4,
+          40.1,
+          95,
+          71
+        ],
+        "label_line_height_pct": 4.5,
+        "items": [
+          "USA",
+          "France",
+          "UK"
+        ]
+      },
+      "text_strings_all": [
+        "Where does your heart live?",
+        "USA",
+        "France",
+        "UK",
+        "TAKE TEST"
+      ],
+      "edge_contacts": [],
+      "resize_risk": "3-tile horizontal row; skyscraper ratios must restack tiles vertically without dropping any; tile count lock = 3"
+    },
+    {
+      "file": "7.png",
+      "layout": "hero-center-with-cta",
+      "secondary_layout": null,
+      "language": "it",
+      "background_type": "flat",
+      "background_desc": "black flat",
+      "subjects": [
+        {
+          "desc": "rounded-rect card with colored astrocartography map of Europe (pink/green/purple/yellow regions)",
+          "bbox": [
+            16,
+            22,
+            84,
+            78
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "CI SONO 3 POSTI A CUI APPARTIENE LA TUA ANIMA SECONDO L'ASTROCARTOGRAFIA",
+          "bbox": [
+            10,
+            6,
+            90,
+            16
+          ],
+          "line_height_pct": 3.5,
+          "line_count": 2,
+          "alignment": "center",
+          "style": "plain"
+        },
+        {
+          "role": "h3",
+          "text": "22,8K | 1,6K | 284 | 448 (social-proof row)",
+          "bbox": [
+            21,
+            80,
+            79,
+            84
+          ],
+          "line_height_pct": 2.5,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "icon+number row"
+        },
+        {
+          "role": "cta",
+          "text": "FAI IL TEST",
+          "bbox": [
+            27,
+            87.4,
+            73,
+            96
+          ],
+          "line_height_pct": 3.5,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "button, white pill"
+        }
+      ],
+      "collections": {
+        "type": "map-labels",
+        "count": 9,
+        "bbox": [
+          16,
+          22.5,
+          84,
+          77.2
+        ],
+        "items": [
+          "FASE SOLITARIA",
+          "ZONA DI BURNOUT",
+          "MIGLIOR SESSO",
+          "MIGLIOR SESSO",
+          "MATRIMONIO",
+          "LEZIONE KARMICA",
+          "ARRICCHISCITI",
+          "INNAMORATI",
+          "MIGLIORE AMICIZIA"
+        ]
+      },
+      "text_strings_all": [
+        "CI SONO 3 POSTI A CUI APPARTIENE LA TUA ANIMA SECONDO L'ASTROCARTOGRAFIA",
+        "FASE SOLITARIA",
+        "ZONA DI BURNOUT",
+        "MIGLIOR SESSO",
+        "MIGLIOR SESSO",
+        "MATRIMONIO",
+        "LEZIONE KARMICA",
+        "ARRICCHISCITI",
+        "INNAMORATI",
+        "MIGLIORE AMICIZIA",
+        "22,8K",
+        "1,6K",
+        "284",
+        "448",
+        "FAI IL TEST"
+      ],
+      "edge_contacts": [],
+      "resize_risk": "map card holds 9 in-image labels that must stay legible and attached to their regions; MIGLIOR SESSO appears twice (duplication is source-intended)"
+    },
+    {
+      "file": "8.jpg",
+      "layout": "multi-image-grid-labeled",
+      "secondary_layout": null,
+      "language": "en",
+      "background_type": "flat",
+      "background_desc": "white flat",
+      "subjects": [
+        {
+          "desc": "grid cell r1c1: anime portrait + label 160-180",
+          "bbox": [
+            3,
+            17,
+            34.3,
+            51.7
+          ]
+        },
+        {
+          "desc": "grid cell r1c2: anime portrait + label 140-150",
+          "bbox": [
+            34.3,
+            17,
+            65.7,
+            51.7
+          ]
+        },
+        {
+          "desc": "grid cell r1c3: anime portrait + label 145-155",
+          "bbox": [
+            65.7,
+            17,
+            97,
+            51.7
+          ]
+        },
+        {
+          "desc": "grid cell r2c1: anime portrait + label 160-180",
+          "bbox": [
+            3,
+            51.7,
+            34.3,
+            86.4
+          ]
+        },
+        {
+          "desc": "grid cell r2c2: anime portrait + label 145-155",
+          "bbox": [
+            34.3,
+            51.7,
+            65.7,
+            86.4
+          ]
+        },
+        {
+          "desc": "grid cell r2c3: anime portrait + label 150-160",
+          "bbox": [
+            65.7,
+            51.7,
+            97,
+            86.4
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "FIND YOUR ANIME IQ LEVEL",
+          "bbox": [
+            4,
+            4,
+            96,
+            12.9
+          ],
+          "line_height_pct": 7.5,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "plain, condensed"
+        },
+        {
+          "role": "cta",
+          "text": "START QUIZ",
+          "bbox": [
+            26,
+            88.3,
+            74,
+            97
+          ],
+          "line_height_pct": 4.5,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "button, orange pill"
+        }
+      ],
+      "collections": {
+        "type": "grid",
+        "count": 6,
+        "rows": 2,
+        "cols": 3,
+        "bbox": [
+          3,
+          17,
+          97,
+          86.4
+        ],
+        "label_line_height_pct": 3.5,
+        "items": [
+          "160-180",
+          "140-150",
+          "145-155",
+          "160-180",
+          "145-155",
+          "150-160"
+        ],
+        "note": "human 2026-07-15: each grid cell counts as an individual element"
+      },
+      "text_strings_all": [
+        "FIND YOUR ANIME IQ LEVEL",
+        "160-180",
+        "140-150",
+        "145-155",
+        "160-180",
+        "145-155",
+        "150-160",
+        "START QUIZ"
+      ],
+      "edge_contacts": [
+        "h1 nearly full-width, small side margins"
+      ],
+      "resize_risk": "6-cell grid with number labels; cell count lock = 6; labels must stay under their own cell; two labels repeat by design (160-180, 145-155)"
+    },
+    {
+      "file": "9.jpg",
+      "layout": "text-only-with-cta",
+      "secondary_layout": null,
+      "language": "en",
+      "background_type": "flat",
+      "background_desc": "white flat",
+      "subjects": [],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "YOUR PARTNER IS SUDDENLY BUSY AND HIDING THEIR PHONE FROM YOU",
+          "bbox": [
+            8,
+            7,
+            92,
+            35
+          ],
+          "line_height_pct": 8,
+          "line_count": 3,
+          "alignment": "center",
+          "style": "plain, heavy condensed"
+        },
+        {
+          "role": "h2",
+          "text": "IS IT WORK STRESS OR SOMEONE NEW IDENTIFY REVEAL THE TRUTH IN SECONDS",
+          "bbox": [
+            7.6,
+            46,
+            92.6,
+            72
+          ],
+          "line_height_pct": 6,
+          "line_count": 3,
+          "alignment": "center",
+          "style": "plain, light condensed"
+        },
+        {
+          "role": "cta",
+          "text": "RUN SEARCH NOW",
+          "bbox": [
+            19.4,
+            80.3,
+            80.7,
+            93.7
+          ],
+          "line_height_pct": 4.5,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "button, white pill + black border + green glow + magnifier icon"
+        }
+      ],
+      "collections": null,
+      "text_strings_all": [
+        "YOUR PARTNER IS SUDDENLY BUSY AND HIDING THEIR PHONE FROM YOU",
+        "IS IT WORK STRESS OR SOMEONE NEW IDENTIFY REVEAL THE TRUTH IN SECONDS",
+        "RUN SEARCH NOW"
+      ],
+      "edge_contacts": [],
+      "resize_risk": "pure typography; letter sizes are the design; long headline reflows badly at narrow ratios (needs line-break management, not shrink-to-fit)"
+    },
+    {
+      "file": "10.png",
+      "layout": "top-bottom-text-full-image",
+      "secondary_layout": null,
+      "language": "en",
+      "background_type": "multi-zone",
+      "background_desc": "black bar top, rooftop-BBQ photo middle, black bar bottom (meme format)",
+      "subjects": [
+        {
+          "desc": "man in denim + sunglasses reclining on lawn chair",
+          "bbox": [
+            15,
+            26.4,
+            67.9,
+            85.6
+          ]
+        },
+        {
+          "desc": "red kettle grill with smoke and steaks",
+          "bbox": [
+            68,
+            20,
+            100,
+            85.8
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "ME AFTER THE BBQ",
+          "bbox": [
+            4,
+            3,
+            96,
+            16.6
+          ],
+          "line_height_pct": 9,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "plain, white on black bar"
+        },
+        {
+          "role": "h2",
+          "text": "STILL THINKING ABOUT THE STEAKS",
+          "bbox": [
+            5,
+            89.8,
+            95,
+            96.2
+          ],
+          "line_height_pct": 5,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "plain, white on black bar"
+        }
+      ],
+      "collections": null,
+      "text_strings_all": [
+        "ME AFTER THE BBQ",
+        "STILL THINKING ABOUT THE STEAKS"
+      ],
+      "edge_contacts": [
+        "black bars span full width touching top and bottom edges",
+        "grill bleeds right edge"
+      ],
+      "resize_risk": "meme bars must stay full-width and anchored top/bottom; NO CTA exists; grill already bleeds right edge — landscape crops eat the man or the grill"
+    },
+    {
+      "file": "11.jpeg",
+      "layout": "vertical-split-text-plus-hero",
+      "secondary_layout": null,
+      "language": "en",
+      "background_type": "photo",
+      "background_desc": "dark car-interior photo; woman driving occupies right half",
+      "subjects": [
+        {
+          "desc": "blonde middle-aged woman at steering wheel, serious",
+          "bbox": [
+            40,
+            12,
+            100,
+            100
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "ALZHEIMER'S STARTS BEFORE YOU NOTICE",
+          "bbox": [
+            6,
+            3,
+            94,
+            18
+          ],
+          "line_height_pct": 7,
+          "line_count": 2,
+          "alignment": "left",
+          "style": "plain"
+        },
+        {
+          "role": "cta",
+          "text": "TAKE IQ TEST",
+          "bbox": [
+            22.4,
+            82,
+            78,
+            96.4
+          ],
+          "line_height_pct": 4.5,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "button, orange rounded"
+        }
+      ],
+      "collections": {
+        "type": "list",
+        "count": 5,
+        "bbox": [
+          6,
+          23,
+          52,
+          78
+        ],
+        "label_line_height_pct": 4,
+        "value_line_height_pct": 3.2,
+        "items": [
+          "Early Warning Signs|1-5 correct",
+          "Clear Risk Markers|6-10 correct",
+          "Some Signs Present|11-15 correct",
+          "Low Risk Profile|16-20 correct",
+          "No Signs Detected|21-25 correct"
+        ]
+      },
+      "text_strings_all": [
+        "ALZHEIMER'S STARTS BEFORE YOU NOTICE",
+        "Early Warning Signs",
+        "1-5 correct",
+        "Clear Risk Markers",
+        "6-10 correct",
+        "Some Signs Present",
+        "11-15 correct",
+        "Low Risk Profile",
+        "16-20 correct",
+        "No Signs Detected",
+        "21-25 correct",
+        "TAKE IQ TEST"
+      ],
+      "edge_contacts": [
+        "woman bleeds right and bottom edges",
+        "h1 spans nearly full width"
+      ],
+      "resize_risk": "5-pair list left column vs face right; list must keep pairing (label above range); narrow ratios collide list with face"
+    },
+    {
+      "file": "12.png",
+      "layout": "horizontal-options-grid",
+      "secondary_layout": null,
+      "language": "en",
+      "background_type": "flat",
+      "background_desc": "off-white flat",
+      "subjects": [
+        {
+          "desc": "yellow archer on horse illustration",
+          "bbox": [
+            6,
+            31,
+            30,
+            63
+          ]
+        },
+        {
+          "desc": "pink/red dancing long-haired girl illustration",
+          "bbox": [
+            32,
+            33,
+            53,
+            63
+          ]
+        },
+        {
+          "desc": "green sword-wielding man illustration",
+          "bbox": [
+            56,
+            31,
+            75,
+            63
+          ]
+        },
+        {
+          "desc": "teal woman with rain cloud illustration",
+          "bbox": [
+            76,
+            28,
+            95,
+            63
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "You Might Have an Autistic Personality",
+          "bbox": [
+            16,
+            5.3,
+            84.3,
+            24
+          ],
+          "line_height_pct": 7,
+          "line_count": 2,
+          "alignment": "center",
+          "style": "plain, black+orange"
+        },
+        {
+          "role": "cta",
+          "text": "TAKE TEST",
+          "bbox": [
+            18,
+            82,
+            82,
+            93.5
+          ],
+          "line_height_pct": 5,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "button, orange rectangle"
+        }
+      ],
+      "collections": {
+        "type": "options-grid",
+        "count": 4,
+        "bbox": [
+          6,
+          28,
+          95,
+          70
+        ],
+        "label_line_height_pct": 4,
+        "items": [
+          "Fixated",
+          "Spacey",
+          "Wired",
+          "Distant"
+        ]
+      },
+      "text_strings_all": [
+        "You Might Have an Autistic Personality",
+        "Fixated",
+        "Spacey",
+        "Wired",
+        "Distant",
+        "TAKE TEST"
+      ],
+      "edge_contacts": [],
+      "resize_risk": "4 characters + labels in one row; count lock = 4; skyscrapers must restack 2x2 or vertical without dropping/duplicating characters"
+    },
+    {
+      "file": "13.jpg",
+      "layout": "multi-image-grid-labeled",
+      "secondary_layout": null,
+      "language": "en",
+      "background_type": "flat",
+      "background_desc": "black flat; animals float without cell borders",
+      "subjects": [
+        {
+          "desc": "black panther head",
+          "bbox": [
+            14,
+            22,
+            38,
+            43
+          ]
+        },
+        {
+          "desc": "deer with antlers",
+          "bbox": [
+            55,
+            21,
+            78,
+            47
+          ]
+        },
+        {
+          "desc": "rabbit",
+          "bbox": [
+            78,
+            27,
+            95,
+            51
+          ]
+        },
+        {
+          "desc": "lion head",
+          "bbox": [
+            6,
+            49,
+            25,
+            72
+          ]
+        },
+        {
+          "desc": "wolf head",
+          "bbox": [
+            30,
+            51,
+            48,
+            72
+          ]
+        },
+        {
+          "desc": "white dove",
+          "bbox": [
+            69,
+            57,
+            85,
+            70
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "Is Your Personality a Predator or Prey?",
+          "bbox": [
+            19,
+            5,
+            80.6,
+            17.8
+          ],
+          "line_height_pct": 4.5,
+          "line_count": 2,
+          "alignment": "center",
+          "style": "plain"
+        },
+        {
+          "role": "cta",
+          "text": "TAKE TEST",
+          "bbox": [
+            9.7,
+            79.5,
+            90,
+            95
+          ],
+          "line_height_pct": 5,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "button, orange rounded"
+        }
+      ],
+      "collections": {
+        "type": "grid-labels",
+        "count": 6,
+        "bbox": [
+          6,
+          21,
+          95,
+          76.6
+        ],
+        "label_line_height_pct": 2.8,
+        "items": [
+          "GHOST",
+          "DREAMER",
+          "NURTURER",
+          "RULER",
+          "HUNTER",
+          "HEALER"
+        ],
+        "label_colors": "predators red, prey green"
+      },
+      "text_strings_all": [
+        "Is Your Personality a Predator or Prey?",
+        "GHOST",
+        "DREAMER",
+        "NURTURER",
+        "RULER",
+        "HUNTER",
+        "HEALER",
+        "TAKE TEST"
+      ],
+      "edge_contacts": [],
+      "resize_risk": "6 animals with color-coded labels; label-animal pairing must survive restack; red/green label colors are semantic (predator/prey)"
+    },
+    {
+      "file": "14.png",
+      "layout": "top-bottom-text-full-image",
+      "secondary_layout": "hero-center-with-cta",
+      "language": "en",
+      "background_type": "photo",
+      "background_desc": "full-bleed cosmic Earth-from-space photo with glowing flight arcs; purple sky upper third",
+      "subjects": [
+        {
+          "desc": "Earth globe with city lights and glowing connection arcs",
+          "bbox": [
+            0,
+            33,
+            100,
+            100
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "WHICH COUNTRY IS YOUR SOUL TELLING YOU TO SETTLE DOWN IN",
+          "bbox": [
+            6,
+            12,
+            94,
+            22.7
+          ],
+          "line_height_pct": 4.5,
+          "line_count": 2,
+          "alignment": "center",
+          "style": "plain"
+        },
+        {
+          "role": "h2",
+          "text": "ACCORDING TO ASTROCARTOGRAPHY",
+          "bbox": [
+            12.2,
+            25,
+            88,
+            28.7
+          ],
+          "line_height_pct": 3,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "plain, letter-spaced"
+        },
+        {
+          "role": "cta",
+          "text": "TAKE TEST",
+          "bbox": [
+            28.3,
+            74.3,
+            73.1,
+            86.5
+          ],
+          "line_height_pct": 4.5,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "button, black pill with cream border"
+        }
+      ],
+      "collections": null,
+      "text_strings_all": [
+        "WHICH COUNTRY IS YOUR SOUL TELLING YOU TO SETTLE DOWN IN",
+        "ACCORDING TO ASTROCARTOGRAPHY",
+        "TAKE TEST"
+      ],
+      "edge_contacts": [
+        "globe bleeds left/right/bottom edges"
+      ],
+      "resize_risk": "CTA floats at 75-85% over the globe (not bottom-anchored); decorative astro icons scattered; horizon curve position defines composition"
+    },
+    {
+      "file": "15.jpg",
+      "layout": "hero-center-with-cta",
+      "secondary_layout": null,
+      "language": "en",
+      "background_type": "flat",
+      "background_desc": "deep purple/black casino gradient with glow accents and floating gold coins",
+      "subjects": [
+        {
+          "desc": "smartphone showing Charms & Treasures slot screen",
+          "bbox": [
+            15.1,
+            24,
+            84.7,
+            62
+          ]
+        },
+        {
+          "desc": "leprechaun mascot in green suit giving thumbs up",
+          "bbox": [
+            62,
+            23,
+            92,
+            70
+          ]
+        },
+        {
+          "desc": "pot of gold coins",
+          "bbox": [
+            70,
+            52,
+            92,
+            72
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "brand",
+          "text": "Vegas Bonanza",
+          "bbox": [
+            36,
+            4.5,
+            63.4,
+            17.7
+          ],
+          "line_height_pct": 5.5,
+          "line_count": 2,
+          "alignment": "center",
+          "style": "colorful script logo"
+        },
+        {
+          "role": "h2",
+          "text": "PREMIUM SOCIAL CASINO",
+          "bbox": [
+            24,
+            19,
+            76,
+            21.5
+          ],
+          "line_height_pct": 1.8,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "letter-spaced caps with side rules"
+        },
+        {
+          "role": "h1",
+          "text": "JUMP IN AND ENJOY BIG WINS",
+          "bbox": [
+            31,
+            65.9,
+            69.2,
+            75.7
+          ],
+          "line_height_pct": 4.5,
+          "line_count": 2,
+          "alignment": "center",
+          "style": "line 1 white ~2.5%, line 2 gold gradient ~4.5%"
+        },
+        {
+          "role": "cta",
+          "text": "CLAIM BONUS",
+          "bbox": [
+            23,
+            77,
+            77,
+            86.6
+          ],
+          "line_height_pct": 3.5,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "button, green neon-glow pill"
+        },
+        {
+          "role": "h3",
+          "text": "AVAILABLE ONLY ON VEGAS BONANZA",
+          "bbox": [
+            29.2,
+            88.2,
+            70.4,
+            90.2
+          ],
+          "line_height_pct": 1.5,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "letter-spaced caps with side rules"
+        },
+        {
+          "role": "disclaimer",
+          "text": "21+. No purchase necessary. A purchase or payment of any kind will not increase a player's chances of winning any Game. Void where prohibited by law.",
+          "bbox": [
+            1,
+            96,
+            47,
+            99
+          ],
+          "line_height_pct": 1,
+          "line_count": 2,
+          "alignment": "left",
+          "style": "fine print, gray"
+        }
+      ],
+      "collections": {
+        "type": "payment-icons",
+        "count": 5,
+        "bbox": [
+          25,
+          91.5,
+          75,
+          95.7
+        ],
+        "items": [
+          "VISA",
+          "Mastercard",
+          "AMEX",
+          "DISCOVER",
+          "Apple Pay"
+        ]
+      },
+      "text_strings_all": [
+        "Vegas Bonanza",
+        "PREMIUM SOCIAL CASINO",
+        "Charms & Treasures",
+        "BONUS",
+        "JUMP IN AND ENJOY",
+        "BIG WINS",
+        "CLAIM BONUS",
+        "AVAILABLE ONLY ON VEGAS BONANZA",
+        "VISA",
+        "AMEX",
+        "DISCOVER",
+        "Pay",
+        "21+. No purchase necessary. A purchase or payment of any kind will not increase a player's chances of winning any Game. Void where prohibited by law."
+      ],
+      "edge_contacts": [
+        "disclaimer flush to bottom-left corner"
+      ],
+      "resize_risk": "densest input: brand + tagline + in-image game title + 2-line headline + CTA + availability line + 5 payment icons + legal fine print; fine print is the classic skipped element; compliance content (21+, payment marks) must not be dropped"
+    },
+    {
+      "file": "16.png",
+      "layout": "hero-center-with-cta",
+      "secondary_layout": "text-heavy-table",
+      "language": "en",
+      "background_type": "flat",
+      "background_desc": "black flat with subtle gold light streaks",
+      "subjects": [
+        {
+          "desc": "rounded-rect chart card: exponential gold curve, dot markers, YOU ARE HERE callout at 2026",
+          "bbox": [
+            8,
+            21,
+            92,
+            63
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "THE PEOPLE WHO LEARN AI TODAY WILL HAVE THE ADVANTAGE LATER",
+          "bbox": [
+            9,
+            7,
+            91,
+            18
+          ],
+          "line_height_pct": 4.5,
+          "line_count": 2,
+          "alignment": "center",
+          "style": "mixed white + gold"
+        },
+        {
+          "role": "h3",
+          "text": "YOU ARE HERE",
+          "bbox": [
+            24,
+            41,
+            43,
+            46
+          ],
+          "line_height_pct": 2.2,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "gold callout bubble"
+        },
+        {
+          "role": "h2",
+          "text": "This is the beginning of AI adoption. The best time to start learning is before everyone else catches up.",
+          "bbox": [
+            14,
+            66.4,
+            85.5,
+            82
+          ],
+          "line_height_pct": 2.8,
+          "line_count": 3,
+          "alignment": "left",
+          "style": "info box with brain icon, 'best time' in gold"
+        },
+        {
+          "role": "cta",
+          "text": "GET CERTIFIED",
+          "bbox": [
+            18,
+            85,
+            82,
+            96
+          ],
+          "line_height_pct": 4,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "button, gold-border hexagonal plate with shield icon and chevron"
+        }
+      ],
+      "collections": {
+        "type": "chart-axis-labels",
+        "count": 12,
+        "bbox": [
+          8.3,
+          21.7,
+          91.2,
+          63
+        ],
+        "items": [
+          "$4.5T",
+          "$4.0T",
+          "$3.5T",
+          "$3.0T",
+          "$2.5T",
+          "Market Size (Trillion $)",
+          "2025",
+          "2026",
+          "2027",
+          "2028",
+          "2029",
+          "2030",
+          "2031"
+        ]
+      },
+      "text_strings_all": [
+        "THE PEOPLE WHO LEARN AI TODAY",
+        "WILL HAVE THE ADVANTAGE LATER",
+        "$4.5T",
+        "$4.0T",
+        "$3.5T",
+        "$3.0T",
+        "$2.5T",
+        "Market Size (Trillion $)",
+        "YOU ARE HERE",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031",
+        "This is the beginning of AI adoption. The best time to start learning is before everyone else catches up.",
+        "GET CERTIFIED"
+      ],
+      "edge_contacts": [],
+      "resize_risk": "chart with 13 axis labels + rotated y-axis title; chart must stay readable, not be regenerated with hallucinated values; YOU ARE HERE must stay anchored to the 2026 point"
+    },
+    {
+      "file": "17.png",
+      "layout": "vertical-split-text-plus-hero",
+      "secondary_layout": null,
+      "language": "en",
+      "background_type": "photo",
+      "background_desc": "warm home-office photo: desk with tablet+keyboard, black lamp top-right, plant, notebook",
+      "subjects": [
+        {
+          "desc": "tablet with keyboard on wooden desk",
+          "bbox": [
+            55,
+            60,
+            90,
+            95
+          ]
+        },
+        {
+          "desc": "black desk lamp",
+          "bbox": [
+            78,
+            0,
+            100,
+            38
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "YOUR FUTURE CAREER WILL USE AI",
+          "bbox": [
+            8,
+            7,
+            66,
+            39.6
+          ],
+          "line_height_pct": 8.5,
+          "line_count": 3,
+          "alignment": "left",
+          "style": "2 lines white + 1 line gold"
+        },
+        {
+          "role": "h2",
+          "text": "Just 15 minutes a day to build real AI skills.",
+          "bbox": [
+            8,
+            68,
+            60,
+            80.4
+          ],
+          "line_height_pct": 3.2,
+          "line_count": 2,
+          "alignment": "left",
+          "style": "dark rounded info pill with stopwatch icon, '15 minutes' gold"
+        },
+        {
+          "role": "cta",
+          "text": "GET AI CERTIFIED",
+          "bbox": [
+            8,
+            83.4,
+            55,
+            92.4
+          ],
+          "line_height_pct": 3.2,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "button, glossy blue rounded"
+        }
+      ],
+      "collections": {
+        "type": "icon-list",
+        "count": 4,
+        "bbox": [
+          7.4,
+          44,
+          51,
+          65
+        ],
+        "label_line_height_pct": 3.2,
+        "items": [
+          "AI Skills: High Demand.",
+          "Experience: Not Required.",
+          "Coding: Not Needed.",
+          "Your Goals: Achieved."
+        ]
+      },
+      "text_strings_all": [
+        "YOUR FUTURE CAREER WILL USE AI",
+        "AI Skills: High Demand.",
+        "Experience: Not Required.",
+        "Coding: Not Needed.",
+        "Your Goals: Achieved.",
+        "Just 15 minutes a day to build real AI skills.",
+        "GET AI CERTIFIED"
+      ],
+      "edge_contacts": [
+        "lamp bleeds top/right edges",
+        "desk scene bleeds bottom edge"
+      ],
+      "resize_risk": "all text lives in left 55%; right side is photo depth; 4-item icon list must keep icon-label pairing; landscape wides keep split, skyscrapers must restack over photo"
+    },
+    {
+      "file": "18.png",
+      "layout": "multi-image-grid-labeled",
+      "secondary_layout": "hero-center-with-cta",
+      "language": "en",
+      "background_type": "flat",
+      "background_desc": "light periwinkle with abstract lighter shapes; 14 white icon tiles frame the perimeter; dark navy panel center",
+      "subjects": [
+        {
+          "desc": "cartoon consultant mascot: bald man, glasses, suit, briefcase, pointing",
+          "bbox": [
+            60,
+            40,
+            80,
+            82
+          ]
+        },
+        {
+          "desc": "dark navy central panel",
+          "bbox": [
+            25,
+            25,
+            75,
+            75
+          ]
+        },
+        {
+          "desc": "perimeter tile: Email Writing",
+          "bbox": [
+            8.5,
+            9,
+            25.1,
+            25.3
+          ]
+        },
+        {
+          "desc": "perimeter tile: Content Creation",
+          "bbox": [
+            25.1,
+            9,
+            41.7,
+            25.3
+          ]
+        },
+        {
+          "desc": "perimeter tile: Research",
+          "bbox": [
+            41.7,
+            9,
+            58.3,
+            25.3
+          ]
+        },
+        {
+          "desc": "perimeter tile: Planning",
+          "bbox": [
+            58.3,
+            9,
+            74.9,
+            25.3
+          ]
+        },
+        {
+          "desc": "perimeter tile: Presentations",
+          "bbox": [
+            74.9,
+            9,
+            91.5,
+            25.3
+          ]
+        },
+        {
+          "desc": "perimeter tile: Automation",
+          "bbox": [
+            8.5,
+            25.3,
+            25.1,
+            41.5
+          ]
+        },
+        {
+          "desc": "perimeter tile: Communication",
+          "bbox": [
+            74.9,
+            25.3,
+            91.5,
+            41.5
+          ]
+        },
+        {
+          "desc": "perimeter tile: Organization",
+          "bbox": [
+            8.5,
+            41.5,
+            25.1,
+            57.8
+          ]
+        },
+        {
+          "desc": "perimeter tile: AI Tools",
+          "bbox": [
+            74.9,
+            41.5,
+            91.5,
+            57.8
+          ]
+        },
+        {
+          "desc": "perimeter tile: Brainstorming",
+          "bbox": [
+            8.5,
+            57.8,
+            25.1,
+            74
+          ]
+        },
+        {
+          "desc": "perimeter tile: Time Saving",
+          "bbox": [
+            74.9,
+            57.8,
+            91.5,
+            74
+          ]
+        },
+        {
+          "desc": "perimeter tile: Learning",
+          "bbox": [
+            8.5,
+            74,
+            25.1,
+            90.3
+          ]
+        },
+        {
+          "desc": "perimeter tile: Focus",
+          "bbox": [
+            25.1,
+            74,
+            41.7,
+            90.3
+          ]
+        },
+        {
+          "desc": "perimeter tile: Problem Solving",
+          "bbox": [
+            41.7,
+            74,
+            58.3,
+            90.3
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "Upgrade How You Work With AI",
+          "bbox": [
+            27,
+            27,
+            61.7,
+            43
+          ],
+          "line_height_pct": 5,
+          "line_count": 3,
+          "alignment": "left",
+          "style": "white, 'AI' in blue"
+        },
+        {
+          "role": "h2",
+          "text": "Simple, step-by-step AI skills for real work and everyday tasks.",
+          "bbox": [
+            27,
+            44,
+            60,
+            50
+          ],
+          "line_height_pct": 2.2,
+          "line_count": 2,
+          "alignment": "left",
+          "style": "blue+white with underline rule"
+        },
+        {
+          "role": "brand",
+          "text": "Masterly",
+          "bbox": [
+            28,
+            68,
+            47,
+            72
+          ],
+          "line_height_pct": 2.8,
+          "line_count": 1,
+          "alignment": "left",
+          "style": "logo + wordmark"
+        },
+        {
+          "role": "cta",
+          "text": "Start Your AI Journey",
+          "bbox": [
+            64,
+            80,
+            92,
+            92.9
+          ],
+          "line_height_pct": 3.5,
+          "line_count": 2,
+          "alignment": "center",
+          "style": "button, blue rounded, offset right + chevron band"
+        }
+      ],
+      "collections": {
+        "type": "perimeter-tiles+numbered-list",
+        "count": 14,
+        "bbox": [
+          8.5,
+          9,
+          91.5,
+          90.3
+        ],
+        "label_line_height_pct": 1.8,
+        "items": [
+          "Email Writing",
+          "Content Creation",
+          "Research",
+          "Planning",
+          "Presentations",
+          "Automation",
+          "Communication",
+          "Organization",
+          "AI Tools",
+          "Brainstorming",
+          "Time Saving",
+          "Learning",
+          "Focus",
+          "Problem Solving"
+        ],
+        "numbered_list": [
+          "Stop guessing with AI",
+          "Follow a simple system",
+          "Learn 1 practical skill a day",
+          "Use AI with confidence"
+        ],
+        "numbered_list_bbox": [
+          27,
+          52,
+          56.4,
+          65.8
+        ],
+        "note": "human 2026-07-15: each grid element is individual — 14 tiles split as subjects (mechanical 5x5 division of corrected frame bbox)"
+      },
+      "text_strings_all": [
+        "Upgrade How You Work With AI",
+        "Simple, step-by-step AI skills for real work and everyday tasks.",
+        "Stop guessing with AI",
+        "Follow a simple system",
+        "Learn 1 practical skill a day",
+        "Use AI with confidence",
+        "Masterly",
+        "Start Your AI Journey",
+        "Email Writing",
+        "Content Creation",
+        "Research",
+        "Planning",
+        "Presentations",
+        "Automation",
+        "Communication",
+        "Organization",
+        "AI Tools",
+        "Brainstorming",
+        "Time Saving",
+        "Learning",
+        "Focus",
+        "Problem Solving"
+      ],
+      "edge_contacts": [],
+      "resize_risk": "hardest input: 14 perimeter tiles + central panel + mascot + 4-item numbered list + brand + CTA; 22 total text strings; perimeter-frame concept does not survive extreme ratios without a structural re-layout decision"
+    },
+    {
+      "file": "19.png",
+      "layout": "image-top-textbox-below",
+      "secondary_layout": "multi-image-grid-labeled",
+      "language": "en",
+      "background_type": "flat",
+      "background_desc": "pale ice-blue flat with soft vignette",
+      "subjects": [
+        {
+          "desc": "illustration: young man in blue hoodie at desk with monitor, lamp, plants, bookshelf",
+          "bbox": [
+            18,
+            4,
+            80,
+            38
+          ]
+        },
+        {
+          "desc": "logo row: ChatGPT",
+          "bbox": [
+            13,
+            55,
+            39,
+            60.7
+          ]
+        },
+        {
+          "desc": "logo row: DeepSeek",
+          "bbox": [
+            13,
+            60.7,
+            39,
+            66.3
+          ]
+        },
+        {
+          "desc": "logo row: Claude",
+          "bbox": [
+            13,
+            66.3,
+            39,
+            72
+          ]
+        },
+        {
+          "desc": "logo row: Gemini",
+          "bbox": [
+            13,
+            72,
+            39,
+            77.7
+          ]
+        },
+        {
+          "desc": "logo row: Perplexity AI",
+          "bbox": [
+            13,
+            77.7,
+            39,
+            83.3
+          ]
+        },
+        {
+          "desc": "logo row: Midjourney",
+          "bbox": [
+            13,
+            83.3,
+            39,
+            89
+          ]
+        },
+        {
+          "desc": "logo row: DALL·E",
+          "bbox": [
+            39,
+            55,
+            65,
+            60.7
+          ]
+        },
+        {
+          "desc": "logo row: Canva AI",
+          "bbox": [
+            39,
+            60.7,
+            65,
+            66.3
+          ]
+        },
+        {
+          "desc": "logo row: Runway",
+          "bbox": [
+            39,
+            66.3,
+            65,
+            72
+          ]
+        },
+        {
+          "desc": "logo row: Pika",
+          "bbox": [
+            39,
+            72,
+            65,
+            77.7
+          ]
+        },
+        {
+          "desc": "logo row: ElevenLabs",
+          "bbox": [
+            39,
+            77.7,
+            65,
+            83.3
+          ]
+        },
+        {
+          "desc": "logo row: HeyGen",
+          "bbox": [
+            39,
+            83.3,
+            65,
+            89
+          ]
+        },
+        {
+          "desc": "logo row: Zapier",
+          "bbox": [
+            65,
+            55,
+            91,
+            60.7
+          ]
+        },
+        {
+          "desc": "logo row: n8n",
+          "bbox": [
+            65,
+            60.7,
+            91,
+            66.3
+          ]
+        },
+        {
+          "desc": "logo row: NotionAI",
+          "bbox": [
+            65,
+            66.3,
+            91,
+            72
+          ]
+        },
+        {
+          "desc": "logo row: Lovable",
+          "bbox": [
+            65,
+            72,
+            91,
+            77.7
+          ]
+        },
+        {
+          "desc": "logo row: Bubble",
+          "bbox": [
+            65,
+            77.7,
+            91,
+            83.3
+          ]
+        },
+        {
+          "desc": "logo row: Make (Integromat)",
+          "bbox": [
+            65,
+            83.3,
+            91,
+            89
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "THE FUTURE BELONGS TO PEOPLE WHO UNDERSTAND AI",
+          "bbox": [
+            13.6,
+            39,
+            86,
+            48
+          ],
+          "line_height_pct": 4,
+          "line_count": 2,
+          "alignment": "center",
+          "style": "navy caps"
+        },
+        {
+          "role": "h2",
+          "text": "LEARN 1 AI TOOL A DAY. GET AI CERTIFIED IN 28 DAYS.",
+          "bbox": [
+            13,
+            50,
+            87,
+            53
+          ],
+          "line_height_pct": 2.8,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "blue caps"
+        },
+        {
+          "role": "cta",
+          "text": "START TODAY",
+          "bbox": [
+            36.5,
+            90,
+            63,
+            96.6
+          ],
+          "line_height_pct": 2.8,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "button, blue pill"
+        }
+      ],
+      "collections": {
+        "type": "icon-list-3col",
+        "count": 18,
+        "rows": 6,
+        "cols": 3,
+        "bbox": [
+          13,
+          55,
+          91,
+          89
+        ],
+        "label_line_height_pct": 2,
+        "items": [
+          "ChatGPT",
+          "DeepSeek",
+          "Claude",
+          "Gemini",
+          "Perplexity AI",
+          "Midjourney",
+          "DALL·E",
+          "Canva AI",
+          "Runway",
+          "Pika",
+          "ElevenLabs",
+          "HeyGen",
+          "Zapier",
+          "n8n",
+          "NotionAI",
+          "Lovable",
+          "Bubble",
+          "Make (Integromat)"
+        ],
+        "note": "human 2026-07-15: each grid element is individual — 18 logo rows split as subjects (mechanical 3x6 division of collection bbox)"
+      },
+      "text_strings_all": [
+        "THE FUTURE BELONGS TO PEOPLE WHO UNDERSTAND AI",
+        "LEARN 1 AI TOOL A DAY. GET AI CERTIFIED IN 28 DAYS.",
+        "ChatGPT",
+        "DeepSeek",
+        "Claude",
+        "Gemini",
+        "Perplexity AI",
+        "Midjourney",
+        "DALL·E",
+        "Canva AI",
+        "Runway",
+        "Pika",
+        "ElevenLabs",
+        "HeyGen",
+        "Zapier",
+        "n8n",
+        "NotionAI",
+        "Lovable",
+        "Bubble",
+        "Make (Integromat)",
+        "START TODAY"
+      ],
+      "edge_contacts": [],
+      "resize_risk": "18 brand logos+names in 3 columns; enumeration trap (models under-count); logos are trademarks — must not be redrawn wrong; column structure must reflow at narrow ratios"
+    },
+    {
+      "file": "20.png",
+      "layout": "top-bottom-text-full-image",
+      "secondary_layout": "artwork-integrated-text",
+      "language": "en",
+      "background_type": "photo",
+      "background_desc": "full-bleed painterly sci-fi scene: ruined wall opening, dust, embers",
+      "subjects": [
+        {
+          "desc": "soldier from behind with glowing purple circuit veins, pistols holstered, looking over shoulder",
+          "bbox": [
+            20,
+            8.5,
+            65,
+            100
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "He broke his code for her. He just hasn't told her yet.",
+          "bbox": [
+            6.8,
+            32,
+            93,
+            60
+          ],
+          "line_height_pct": 6.5,
+          "line_count": 3,
+          "alignment": "center",
+          "style": "cyan glow, overlaid mid-image"
+        },
+        {
+          "role": "cta",
+          "text": "READ THE SAGA",
+          "bbox": [
+            18.3,
+            78.8,
+            81.3,
+            95.7
+          ],
+          "line_height_pct": 4,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "button, metallic sci-fi plate with purple neon trim"
+        }
+      ],
+      "collections": null,
+      "text_strings_all": [
+        "He broke his code for her. He just hasn't told her yet.",
+        "READ THE SAGA"
+      ],
+      "edge_contacts": [
+        "subject bleeds bottom edge",
+        "scene bleeds all edges"
+      ],
+      "resize_risk": "quote overlays the subject's torso mid-canvas; text-over-photo margin problem; CTA plate is ornate art (must not be redrawn as generic button)"
+    },
+    {
+      "file": "21.png",
+      "layout": "artwork-integrated-text",
+      "secondary_layout": null,
+      "language": "en",
+      "background_type": "photo",
+      "background_desc": "luxury bathroom at night: round marble tub, candles, rose petals, city window",
+      "subjects": [
+        {
+          "desc": "round bathtub with milky water, ringed by candles and petals",
+          "bbox": [
+            0,
+            19.7,
+            99.9,
+            91.3
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "I WILL DRAW THE PERSON YOU'LL MARRY!",
+          "bbox": [
+            19.4,
+            40,
+            82,
+            62
+          ],
+          "line_height_pct": 5.5,
+          "line_count": 3,
+          "alignment": "center",
+          "style": "TEXT FORMED BY ROSE PETALS floating on water — physically part of the scene"
+        },
+        {
+          "role": "cta",
+          "text": "TAKE TEST",
+          "bbox": [
+            26.8,
+            77,
+            72.9,
+            90.1
+          ],
+          "line_height_pct": 4.5,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "button, dark plum rounded rect (graphic overlay)"
+        }
+      ],
+      "collections": null,
+      "text_strings_all": [
+        "I WILL DRAW THE PERSON YOU'LL MARRY!",
+        "TAKE TEST"
+      ],
+      "edge_contacts": [
+        "bathroom scene bleeds all edges"
+      ],
+      "resize_risk": "headline is PHYSICAL (petals on water) — cannot be re-typeset; any recompose must preserve petal-text as image content; only the CTA is a graphic layer"
+    },
+    {
+      "file": "22.png",
+      "layout": "top-bottom-text-full-image",
+      "secondary_layout": "vertical-split-text-plus-hero",
+      "language": "en",
+      "background_type": "textured-light",
+      "background_desc": "cream paper texture; full-bleed pencil-sketch portrait",
+      "subjects": [
+        {
+          "desc": "pencil-sketch smiling woman with voluminous curly afro and hoop earrings",
+          "bbox": [
+            8,
+            0,
+            100,
+            99.3
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "I'LL SKETCH YOUR SOULMATE",
+          "bbox": [
+            3,
+            73,
+            47.6,
+            95
+          ],
+          "line_height_pct": 6,
+          "line_count": 3,
+          "alignment": "left",
+          "style": "dark serif small-caps with drop shadow"
+        },
+        {
+          "role": "cta",
+          "text": "TRY NOW",
+          "bbox": [
+            59.1,
+            86.2,
+            97.7,
+            97.7
+          ],
+          "line_height_pct": 4,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "button, solid black rectangle"
+        }
+      ],
+      "collections": null,
+      "text_strings_all": [
+        "I'LL SKETCH YOUR SOULMATE",
+        "TRY NOW"
+      ],
+      "edge_contacts": [
+        "portrait bleeds top/right/bottom edges",
+        "CTA close to right edge",
+        "h1 close to left edge"
+      ],
+      "resize_risk": "h1 bottom-left and CTA bottom-right occupy opposite corners; face is upper-center-right; narrow ratios collide corners; face crop must keep both eyes"
+    },
+    {
+      "file": "23.png",
+      "layout": "top-bottom-text-full-image",
+      "secondary_layout": null,
+      "language": "en",
+      "background_type": "photo",
+      "background_desc": "full-bleed dark-fantasy scene: night plaza, crowd, wolves, purple wolf-sigil banners, moonbeam",
+      "subjects": [
+        {
+          "desc": "wolf-eared man in black+purple cloak kneeling",
+          "bbox": [
+            1.1,
+            38,
+            56.6,
+            88
+          ]
+        },
+        {
+          "desc": "woman in white dress standing in light beam",
+          "bbox": [
+            55,
+            20,
+            94.9,
+            90
+          ]
+        },
+        {
+          "desc": "crowd of onlookers and wolves",
+          "bbox": [
+            0,
+            36.5,
+            100,
+            85.3
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "EVERYONE WHO BROKE HER WATCHED HIM BOW",
+          "bbox": [
+            7,
+            3.1,
+            95.2,
+            16.8
+          ],
+          "line_height_pct": 5.5,
+          "line_count": 2,
+          "alignment": "center",
+          "style": "white/lavender serif caps with glow"
+        },
+        {
+          "role": "cta",
+          "text": "START READING",
+          "bbox": [
+            22.3,
+            85,
+            78.5,
+            98.6
+          ],
+          "line_height_pct": 3.5,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "button, ornate purple plate with gold serif text and jeweled frame"
+        }
+      ],
+      "collections": null,
+      "text_strings_all": [
+        "EVERYONE WHO BROKE HER WATCHED HIM BOW",
+        "START READING"
+      ],
+      "edge_contacts": [
+        "scene bleeds all edges",
+        "CTA close to bottom edge"
+      ],
+      "resize_risk": "two-figure composition (kneeling man + standing woman) is the narrative — both must survive any crop; ornate CTA is art, not re-typesettable"
+    },
+    {
+      "file": "24.png",
+      "layout": "hero-center-with-cta",
+      "secondary_layout": null,
+      "language": "en",
+      "background_type": "photo",
+      "background_desc": "cosmic purple-gold starfield nebula",
+      "subjects": [
+        {
+          "desc": "spiral sketchbook with half-female/half-male pencil portrait",
+          "bbox": [
+            21,
+            17,
+            79,
+            82
+          ]
+        },
+        {
+          "desc": "photo of woman (top-left behind sketchbook)",
+          "bbox": [
+            3.9,
+            25.9,
+            30,
+            70.5
+          ]
+        },
+        {
+          "desc": "photo of man (top-right behind sketchbook)",
+          "bbox": [
+            72,
+            23.4,
+            92.3,
+            62
+          ]
+        },
+        {
+          "desc": "realistic hand holding pencil",
+          "bbox": [
+            55.3,
+            59.4,
+            99.5,
+            99.4
+          ]
+        }
+      ],
+      "elements": [
+        {
+          "role": "h1",
+          "text": "WANT A CUSTOM SOULMATE PORTRAIT?",
+          "bbox": [
+            10.2,
+            5,
+            89,
+            9.2
+          ],
+          "line_height_pct": 3.5,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "gold serif caps"
+        },
+        {
+          "role": "h2",
+          "text": "DISCOVER HOW THEY LOOK",
+          "bbox": [
+            28,
+            12.4,
+            69.7,
+            15
+          ],
+          "line_height_pct": 2.2,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "white caps on dark band with blue rules"
+        },
+        {
+          "role": "cta",
+          "text": "REQUEST A DRAWING",
+          "bbox": [
+            21.4,
+            82.9,
+            76.8,
+            91.8
+          ],
+          "line_height_pct": 3.5,
+          "line_count": 1,
+          "alignment": "center",
+          "style": "button, glossy teal/cyan pill"
+        }
+      ],
+      "collections": null,
+      "text_strings_all": [
+        "WANT A CUSTOM SOULMATE PORTRAIT?",
+        "DISCOVER HOW THEY LOOK",
+        "REQUEST A DRAWING",
+        "(sketchbook contains a drawn split-face portrait, no readable text)"
+      ],
+      "edge_contacts": [],
+      "resize_risk": "5-element collage (sketchbook + 2 photos + hand + starfield); hand+pencil overlaps CTA zone; depth stacking must survive recompose"
+    }
+  ]
+}

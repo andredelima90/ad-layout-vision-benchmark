@@ -1,0 +1,70 @@
+{
+  "task": "typography enlarge decision on precomposed 1080x1920 Stories",
+  "prompt": "prompts/agent_gpt/prompt-generator-1080x1920_Stories.precompose.md",
+  "precompose": { "size": "1080x1920", "topFrac": 0.2, "fn": "precomposeStory" },
+  "note": "gt=enlarge means the block SHOULD be flagged UNDERSIZED; gt=keep means it must be left OK (never enlarged). kind=body are descriptive/label blocks that are never eligible to enlarge (over-enlarging them is an error). Labels validated by Andre 2026-07-16. CTA REVISED 2026-07-16 on the actual precomposed 9:16 frame (review artifact): only 19 & 24 CTAs enlarge; 14 & 16 CTAs flipped enlarge→keep. This makes CTA cleanly separable by box height on the frame (~5.6%: enlarge ≤5.01%, keep ≥6.19%) — the earlier 'CTA un-separable' finding was ground-truth noise, not an inherent property.",
+  "images": [
+    {
+      "file": "9.jpg",
+      "blocks": [
+        { "role": "h1", "kind": "h1", "text": "YOUR PARTNER IS SUDDENLY BUSY AND HIDING THEIR PHONE FROM YOU", "gt": "keep" },
+        { "role": "h2", "kind": "h2", "text": "IS IT WORK STRESS OR SOMEONE NEW IDENTIFY REVEAL THE TRUTH IN SECONDS", "gt": "keep" },
+        { "role": "cta", "kind": "cta", "text": "RUN SEARCH NOW", "gt": "keep" }
+      ]
+    },
+    {
+      "file": "13.jpg",
+      "blocks": [
+        { "role": "h1", "kind": "h1", "text": "Is Your Personality a Predator or Prey?", "gt": "enlarge" },
+        { "role": "cta", "kind": "cta", "text": "TAKE TEST", "gt": "keep" }
+      ]
+    },
+    {
+      "file": "14.png",
+      "blocks": [
+        { "role": "h1", "kind": "h1", "text": "WHICH COUNTRY IS YOUR SOUL TELLING YOU TO SETTLE DOWN IN", "gt": "enlarge" },
+        { "role": "h2", "kind": "body", "text": "ACCORDING TO ASTROCARTOGRAPHY", "gt": "keep" },
+        { "role": "cta", "kind": "cta", "text": "TAKE TEST", "gt": "keep" }
+      ]
+    },
+    {
+      "file": "16.png",
+      "blocks": [
+        { "role": "h1", "kind": "h1", "text": "THE PEOPLE WHO LEARN AI TODAY WILL HAVE THE ADVANTAGE LATER", "gt": "enlarge" },
+        { "role": "h3", "kind": "body", "text": "YOU ARE HERE", "gt": "keep" },
+        { "role": "h2", "kind": "body", "text": "This is the beginning of AI adoption. The best time to start learning is before everyone else catches up.", "gt": "keep" },
+        { "role": "cta", "kind": "cta", "text": "GET CERTIFIED", "gt": "keep" }
+      ]
+    },
+    {
+      "file": "19.png",
+      "blocks": [
+        { "role": "h1", "kind": "h1", "text": "THE FUTURE BELONGS TO PEOPLE WHO UNDERSTAND AI", "gt": "enlarge" },
+        { "role": "h2", "kind": "h2", "text": "LEARN 1 AI TOOL A DAY. GET AI CERTIFIED IN 28 DAYS.", "gt": "enlarge" },
+        { "role": "cta", "kind": "cta", "text": "START TODAY", "gt": "enlarge" }
+      ]
+    },
+    {
+      "file": "20.png",
+      "blocks": [
+        { "role": "h1", "kind": "h1", "text": "He broke his code for her. He just hasn't told her yet.", "gt": "keep" },
+        { "role": "cta", "kind": "cta", "text": "READ THE SAGA", "gt": "keep" }
+      ]
+    },
+    {
+      "file": "22.png",
+      "blocks": [
+        { "role": "h1", "kind": "h1", "text": "I'LL SKETCH YOUR SOULMATE", "gt": "keep" },
+        { "role": "cta", "kind": "cta", "text": "TRY NOW", "gt": "keep" }
+      ]
+    },
+    {
+      "file": "24.png",
+      "blocks": [
+        { "role": "h1", "kind": "h1", "text": "WANT A CUSTOM SOULMATE PORTRAIT?", "gt": "enlarge" },
+        { "role": "h2", "kind": "h2", "text": "DISCOVER HOW THEY LOOK", "gt": "enlarge" },
+        { "role": "cta", "kind": "cta", "text": "REQUEST A DRAWING", "gt": "enlarge" }
+      ]
+    }
+  ]
+}

@@ -1,2 +1,7 @@
 observations-*.json
 images.json
+node_modules/
+.env
+.env.*
+benchmark/results/*
+!benchmark/results/probe-matrix.json
