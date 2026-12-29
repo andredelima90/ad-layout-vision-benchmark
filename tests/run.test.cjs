@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict');
-const {plan,report}=require('./run.cjs');
-const {decide}=require('./src/benchmark.js');
-const ads=require('./reference.json');
+const {plan,report}=require('../run.cjs');
+const {decide}=require('../src/benchmark.js');
+const ads=require('../reference.json');
 const models=['broken','exact'],repeats=3;
 const records=plan(models,repeats).map(task=>{
   const {text,box}=ads.find(x=>x.id===task.id);

@@ -1,6 +1,6 @@
 'use strict';
-const Art = require('./src/art.js');
-const B = require('./src/benchmark.js');
+const Art = require('../src/art.js');
+const B = require('../src/benchmark.js');
 const read = f=>require('node:fs').readFileSync(f,'utf8').replace(/\r\n/g,'\n');
 let checks=0;
 function check(condition, label) {

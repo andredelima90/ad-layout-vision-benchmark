@@ -1,8 +1,8 @@
 const assert=require('node:assert/strict'),fs=require('node:fs');
 const html=fs.readFileSync('index.html','utf8');
-const data=require('./july-2026.json');
-const actual=require('./benchmark/perception.json');
-const configs=require('./benchmark/results/probe-matrix.json').models;
+const data=require('../july-2026.json');
+const actual=require('../benchmark/perception.json');
+const configs=require('../benchmark/results/probe-matrix.json').models;
 assert.equal(Object.keys(configs).length,20);
 assert.equal(Object.values(configs).flatMap(x=>x.recommended_levels).length,34);
 for(const r of data){

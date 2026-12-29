@@ -38,7 +38,7 @@ const notes=[
   'Perception intervals use image-level bootstrap resampling. The paired differences between Gemini 3.6 Flash (none) and Opus 4.7, Fable 5 and Gemini 3.6 Flash (high) included zero at 95% confidence. The eight typography images also informed threshold selection. No independent holdout or final render was evaluated.'
 ];
 const markdown=['# Ad layout vision results · July 2026','## Full coverage',md(complete),...notes,'## Partial coverage',md(partial),
-  'Run `node ranking.cjs` to recompute scores from [published aggregates](july-2026.json). Raw source ads and responses are excluded. The [independent experiment](README.md#run-a-new-model-comparison) uses different inputs and metrics.'].join('\n\n');
+  'Run `node ranking.cjs` to recompute scores from [published aggregates](july-2026.json). The [24 source ads](inputs/) are included. Individual historical API responses are withheld. The [independent experiment](README.md#run-a-new-model-comparison) uses different inputs and metrics.'].join('\n\n');
 const html=table(complete)+'<details><summary>18 additional configurations · perception only ranking</summary>'+table(partial)+'</details><details><summary>Scoring and study limits</summary>'+notes.map(p=>'<p>'+p+'</p>').join('')+'</details>';
 if(require.main===module) console.log(markdown);
 module.exports={html,markdown};

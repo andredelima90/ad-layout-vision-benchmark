@@ -54,4 +54,4 @@ Perception intervals use image-level bootstrap resampling. The paired difference
 | gemini-3-flash-preview | none | — | 61.6 [52–70.8] | 86.5 | — | — | — | 7.7 | 0.0030 |
 | gemini-3-flash-preview | low | — | 58.7 [49.9–67.2] | 85.2 | — | — | — | 7.5 | 0.0031 |
 
-Run `node ranking.cjs` to recompute scores from [published aggregates](july-2026.json). Raw source ads and responses are excluded. The [independent experiment](README.md#run-a-new-model-comparison) uses different inputs and metrics.
+Run `node ranking.cjs` to recompute scores from [published aggregates](july-2026.json). The [24 source ads](inputs/) are included. Individual historical API responses are withheld. The [independent experiment](README.md#run-a-new-model-comparison) uses different inputs and metrics.

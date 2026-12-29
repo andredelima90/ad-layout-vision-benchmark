@@ -1,6 +1,6 @@
 # Ad Layout Vision Benchmark
 
-**July 2026 · 34 configurations · 24 ads · 5 repeats per ad**
+**Historical study · July 2026 · 34 configurations · 24 ads · 5 repeats per ad**
 
 **Claude Opus 4.7 led overall (86.8/100).** Gemini 3.6 Flash had the highest mean perception score (88.1) at 39% lower cost per valid analysis than Opus 4.7. Claude Opus 5 with high reasoning ranked seventh overall but led typography decisions (84.5%).
 
@@ -36,12 +36,15 @@ The July inputs are [original ads](inputs/), with [bounding boxes](benchmark/ove
 
 ### Offline verification
 
+The public entry points are `index.html` for the historical report and `demo.html` for the synthetic example. The historical inputs and analysis live in `inputs/`, `prompts/` and `benchmark/`. The site sources live in `src/`, fictional ads in `samples/`, and offline checks in `tests/`.
+
 Download the repository and open `index.html` alongside its folders. With Node.js 24, the following commands recompute aggregate scores and check the assembled site without API access.
 
 ```sh
 node ranking.cjs
 node build.cjs --check
-node site.test.cjs
+node tests/site.test.cjs
+node tests/test.cjs
 ```
 
 Scores weight perception at 36%, compliance at 22.5%, typography at 31.5% and speed at 10%. The original report shows zero contribution for missing typography. The model explorer displays N/A for those composites. The separate Kimi K2.6 pilot collected only 22 observations and is excluded from the 34-configuration ranking.
@@ -78,14 +81,14 @@ Use v2.1 only for the four Gemini configurations with v2.1 results. New reports 
 
 ## Run a new model comparison
 
-This independent test isolates one decision on 12 original ads. It cannot reconstruct July's broader layout scores. The offline explorer uses scripted responses. The [runner](run.cjs) sends clean pixels to a vision model and records its answers separately.
+This independent test isolates one decision on 12 fictional ads. The offline explorer uses scripted responses. The [runner](run.cjs) sends clean pixels to a vision model and records its answers separately.
 
 1. Open [demo.html](demo.html), go to **Method**, click **Download images.json** and place it beside the runner. Keep this same file for every comparison.
 2. Start a vision server that accepts Chat Completions with PNG data URLs at `http://127.0.0.1:1234/v1/chat/completions`. Replace the two example names below with exact model IDs. For another server, set `VISION_URL` to its full HTTPS endpoint and optionally set `VISION_KEY` in your environment. A remote run sends the ads and prompts to that provider and may incur charges.
 3. Use Node.js 24. The plan validates image dimensions and counts requests offline. Only **run** calls the endpoint.
 
 ```sh
-node run.test.cjs
+node tests/run.test.cjs
 node run.cjs plan images.json 3 model-a model-b
 node run.cjs run images.json 3 model-a model-b
 node run.cjs report observations-REPLACE_WITH_TIMESTAMP.json
