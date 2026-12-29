@@ -230,9 +230,9 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
 
 <main>
   <section class="hero" data-tab-panel="verdict">
-    <p class="mono eyebrow"><span class="en">Historical study</span> · Ad Image Pipeline · 2026-07-27</p>
+    <p class="mono eyebrow">Independent study · July 2026</p>
     <h1><span class="en">Which model <em>sees</em> an ad best?</span></h1>
-    <p class="en lede">Our resize pipeline uses a vision agent to read each 1:1 ad and write the editing prompt. If the agent sees the geometry wrong — where each text sits, how big each letter is, what touches the edge — it decides wrong. We measured <strong>20 vision models</strong>, at every reasoning level they support, against hand-validated ground truth.</p>
+    <p class="en lede">An ad-resizing agent reads each 1:1 ad and writes the editing prompt for every other format. If it misreads the geometry (where each text sits, how big each letter is, what touches the edge), every decision after that is wrong. I tested <strong>20 vision models</strong>, at every reasoning level they support, against hand-validated ground truth.</p>
     <div class="readouts">
       <div><span class="mono r-num">20</span><span class="mono r-lbl"><span class="en">models</span></span></div>
       <div><span class="mono r-num">34</span><span class="mono r-lbl">configs</span></div>
@@ -244,7 +244,8 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
 
   <section class="prose wide" data-tab-panel="verdict">
     <p class="mono eyebrow"><span class="en">Verdict · final result</span></p>
-    <p class="en lede-sm"><strong>claude-opus-4.7 closes the study at #1</strong> (87) — but the important read isn't the number one. On <strong>perception</strong> (who sees best), the top is a <strong>statistical tie</strong> between Anthropic and Google: the differences among <span class="mono">claude-opus-4.7 · gemini-3.6-flash · none · claude-fable-5 · gemini-3.6-flash · high</span> fall within the <span class="gl" tabindex="0" data-gl="ic95">95% CI</span>. And on the <strong>typography decision</strong>, the third way — the AI measures a number, a rule decides — beat <span class="gl" tabindex="0" data-gl="holistic">holistic judgment</span> on 11 of the 16 configs tested. <strong>The Jul-27 addendum moved the practical recommendation, not the podium:</strong> <span class="mono">gemini-3.6-flash</span> with <em>no</em> reasoning parameter landed at <strong>#3 (84.9)</strong> with the <strong>highest perception in the study (88.1)</strong> at <strong>about 36% of the total run cost</strong> of #1 — because this generation reasons by default, dropping pixel-format geometry from 49.5% to <strong>0%</strong> and making the old “<span class="mono">high</span> is mandatory” caveat obsolete. <span class="mono">opus-5</span> holds the <strong>best Prompt axis in the study (84.5)</strong> and still stops at #7: it is <strong>1.6× slower</strong> than <span class="mono">opus-4.7</span>, and the latency slice decides. Task B (render) was evaluated and deliberately dropped (see Method → “Why Task B doesn't run”).</p>
+    <p class="en lede-sm"><strong>claude-opus-4.7 finishes first (87)</strong>, but the podium is not the main finding. On perception, the top is a statistical tie between Anthropic and Google: claude-opus-4.7, gemini-3.6-flash (no reasoning parameter), claude-fable-5 and gemini-3.6-flash high all fall within the <span class="gl" tabindex="0" data-gl="ic95">95% CI</span>. On typography, a hybrid approach (the model measures a number, a rule decides) beat <span class="gl" tabindex="0" data-gl="holistic">holistic judgment</span> in 11 of the 16 configurations tested.</p>
+    <p class="en lede-sm">The July 27 addendum changed the practical recommendation, not the podium. gemini-3.6-flash with no reasoning parameter placed #3 (84.9) with the highest perception in the study (88.1) at about 36% of the run cost of #1. This generation reasons by default, so pixel-format geometry errors dropped from 49.5% to 0% and the old "high reasoning is mandatory" rule no longer applies. opus-5 has the best prompt score (84.5) but lands at #7: it is 1.6× slower than opus-4.7, and latency decides. Task B (rendering) was evaluated and dropped on purpose (see <a class="goto" href="#method" data-goto="method">Method</a>).</p>
     <div class="podium">
       <div class="pod pod-1">
         <span class="mono pod-rank">1º</span>
@@ -348,7 +349,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <text x="547.6878776785716" y="1147" class="c-val" dominant-baseline="middle" style="font-weight:600">44</text></g><rect x="0" y="8" width="1000" height="34" fill="transparent" class="dot-hit" data-name="claude-opus-4.7" data-final="87" data-qual="87" data-perc="84" data-comp="99" data-pra="82" data-latn="84" data-p50v="18s"/><rect x="0" y="42" width="1000" height="34" fill="transparent" class="dot-hit" data-name="claude-opus-4.8" data-final="85" data-qual="85" data-perc="79" data-comp="97" data-pra="84" data-latn="87" data-p50v="16s"/><rect x="0" y="76" width="1000" height="34" fill="transparent" class="dot-hit" data-name="gemini-3.6-flash · none" data-final="85" data-qual="85" data-perc="88" data-comp="90" data-pra="77" data-latn="85" data-p50v="18s"/><rect x="0" y="110" width="1000" height="34" fill="transparent" class="dot-hit" data-name="claude-sonnet-5" data-final="84" data-qual="83" data-perc="79" data-comp="91" data-pra="82" data-latn="94" data-p50v="13s"/><rect x="0" y="144" width="1000" height="34" fill="transparent" class="dot-hit" data-name="claude-fable-5" data-final="84" data-qual="85" data-perc="86" data-comp="94" data-pra="78" data-latn="71" data-p50v="24s"/><rect x="0" y="178" width="1000" height="34" fill="transparent" class="dot-hit" data-name="claude-opus-4.8 · high" data-final="84" data-qual="84" data-perc="81" data-comp="97" data-pra="77" data-latn="85" data-p50v="18s"/><rect x="0" y="212" width="1000" height="34" fill="transparent" class="dot-hit" data-name="claude-opus-5 · high" data-final="83" data-qual="87" data-perc="83" data-comp="95" data-pra="85" data-latn="53" data-p50v="34s"/><rect x="0" y="246" width="1000" height="34" fill="transparent" class="dot-hit" data-name="claude-opus-5" data-final="83" data-qual="85" data-perc="82" data-comp="95" data-pra="83" data-latn="61" data-p50v="30s"/><rect x="0" y="280" width="1000" height="34" fill="transparent" class="dot-hit" data-name="gpt-5.6-terra" data-final="83" data-qual="82" data-perc="76" data-comp="93" data-pra="81" data-latn="89" data-p50v="16s"/><rect x="0" y="314" width="1000" height="34" fill="transparent" class="dot-hit" data-name="gemini-3.6-flash · high" data-final="80" data-qual="80" data-perc="85" data-comp="88" data-pra="69" data-latn="80" data-p50v="20s"/><rect x="0" y="348" width="1000" height="34" fill="transparent" class="dot-hit" data-name="gemini-3.5-flash · high" data-final="80" data-qual="81" data-perc="85" data-comp="90" data-pra="70" data-latn="74" data-p50v="23s"/><rect x="0" y="382" width="1000" height="34" fill="transparent" class="dot-hit" data-name="grok-4.5 · high" data-final="80" data-qual="78" data-perc="77" data-comp="88" data-pra="73" data-latn="96" data-p50v="12s"/><rect x="0" y="416" width="1000" height="34" fill="transparent" class="dot-hit" data-name="gemini-3.5-flash · none" data-final="76" data-qual="73" data-perc="66" data-comp="88" data-pra="72" data-latn="100" data-p50v="8s"/><rect x="0" y="450" width="1000" height="34" fill="transparent" class="dot-hit" data-name="kimi-k3" data-final="75" data-qual="84" data-perc="82" data-comp="90" data-pra="81" data-latn="0" data-p50v="105s"/><rect x="0" y="484" width="1000" height="34" fill="transparent" class="dot-hit" data-name="minimax-m3 · medium" data-final="74" data-qual="75" data-perc="76" data-comp="90" data-pra="62" data-latn="64" data-p50v="28s"/><rect x="0" y="518" width="1000" height="34" fill="transparent" class="dot-hit" data-name="qwen3.7-plus" data-final="72" data-qual="79" data-perc="79" data-comp="89" data-pra="73" data-latn="3" data-p50v="59s"/><rect x="0" y="552" width="1000" height="34" fill="transparent" class="dot-hit" data-name="gemini-3.6-flash · low" data-final="60" data-qual="56" data-perc="84" data-comp="90" data-pra="0" data-latn="100" data-p50v="6s"/><rect x="0" y="586" width="1000" height="34" fill="transparent" class="dot-hit" data-name="grok-4.5 · minimal" data-final="57" data-qual="53" data-perc="76" data-comp="90" data-pra="0" data-latn="93" data-p50v="14s"/><rect x="0" y="620" width="1000" height="34" fill="transparent" class="dot-hit" data-name="gemini-3-flash-preview · high" data-final="56" data-qual="53" data-perc="80" data-comp="86" data-pra="0" data-latn="79" data-p50v="20s"/><rect x="0" y="654" width="1000" height="34" fill="transparent" class="dot-hit" data-name="grok-4.5 · none" data-final="56" data-qual="52" data-perc="75" data-comp="88" data-pra="0" data-latn="92" data-p50v="14s"/><rect x="0" y="688" width="1000" height="34" fill="transparent" class="dot-hit" data-name="gpt-5.6-sol" data-final="55" data-qual="57" data-perc="80" data-comp="99" data-pra="0" data-latn="40" data-p50v="40s"/><rect x="0" y="722" width="1000" height="34" fill="transparent" class="dot-hit" data-name="minimax-m3 · none" data-final="53" data-qual="50" data-perc="71" data-comp="86" data-pra="0" data-latn="84" data-p50v="18s"/><rect x="0" y="756" width="1000" height="34" fill="transparent" class="dot-hit" data-name="gemini-3.1-pro-preview" data-final="53" data-qual="52" data-perc="78" data-comp="84" data-pra="0" data-latn="65" data-p50v="28s"/><rect x="0" y="790" width="1000" height="34" fill="transparent" class="dot-hit" data-name="gpt-5.6-luna" data-final="53" data-qual="50" data-perc="67" data-comp="90" data-pra="0" data-latn="86" data-p50v="17s"/><rect x="0" y="824" width="1000" height="34" fill="transparent" class="dot-hit" data-name="minimax-m3 · high" data-final="53" data-qual="52" data-perc="75" data-comp="88" data-pra="0" data-latn="61" data-p50v="30s"/><rect x="0" y="858" width="1000" height="34" fill="transparent" class="dot-hit" data-name="gemini-3.5-flash · low" data-final="53" data-qual="48" data-perc="63" data-comp="89" data-pra="0" data-latn="100" data-p50v="8s"/><rect x="0" y="892" width="1000" height="34" fill="transparent" class="dot-hit" data-name="minimax-m3 · minimal" data-final="52" data-qual="51" data-perc="73" data-comp="88" data-pra="0" data-latn="59" data-p50v="30s"/><rect x="0" y="926" width="1000" height="34" fill="transparent" class="dot-hit" data-name="gemini-3-flash-preview · none" data-final="52" data-qual="46" data-perc="62" data-comp="86" data-pra="0" data-latn="100" data-p50v="8s"/><rect x="0" y="960" width="1000" height="34" fill="transparent" class="dot-hit" data-name="gpt-5.6-sol-pro" data-final="51" data-qual="57" data-perc="81" data-comp="99" data-pra="0" data-latn="0" data-p50v="86s"/><rect x="0" y="994" width="1000" height="34" fill="transparent" class="dot-hit" data-name="gemini-3-flash-preview · low" data-final="50" data-qual="45" data-perc="59" data-comp="85" data-pra="0" data-latn="100" data-p50v="8s"/><rect x="0" y="1028" width="1000" height="34" fill="transparent" class="dot-hit" data-name="gpt-5.5 · none" data-final="49" data-qual="55" data-perc="78" data-comp="94" data-pra="0" data-latn="2" data-p50v="59s"/><rect x="0" y="1062" width="1000" height="34" fill="transparent" class="dot-hit" data-name="gpt-5.6-terra-pro" data-final="49" data-qual="53" data-perc="75" data-comp="94" data-pra="0" data-latn="12" data-p50v="54s"/><rect x="0" y="1096" width="1000" height="34" fill="transparent" class="dot-hit" data-name="gpt-5.6-luna-pro" data-final="46" data-qual="47" data-perc="62" data-comp="89" data-pra="0" data-latn="39" data-p50v="41s"/><rect x="0" y="1130" width="1000" height="34" fill="transparent" class="dot-hit" data-name="gpt-5.5 · high" data-final="44" data-qual="49" data-perc="71" data-comp="82" data-pra="0" data-latn="0" data-p50v="102s"/></svg>
     <p class="mono cap"><span class="en">The slow tail (gpt-5.5·high ~101s, sol-pro ~86s) sinks on the latency slice. The grade is <strong>partial</strong> and now <strong>dominated by the Prompt axis</strong>: running the typography Decision test is the single biggest lever on ranking position today — bigger than perception or compliance.</span></p>
     <div class="tbl-wrap"><table class="tbl">
-    <thead><tr><th>#</th><th><span class="gl" tabindex="0" data-gl="config">Config</span></th><th>Final</th><th><span class="gl" tabindex="0" data-gl="quality">Qual</span></th><th><span class="en">Perception</span> <span class="gl" tabindex="0" data-gl="ic95">(IC95)</span></th><th>Compl</th><th><span class="gl" tabindex="0" data-gl="promptdec">Prompt</span></th><th><span class="gl" tabindex="0" data-gl="p50">P50</span></th><th><span class="gl" tabindex="0" data-gl="anal"><span class="en">$/anal.</span></span></th></tr></thead>
+    <thead><tr><th>#</th><th><span class="gl" tabindex="0" data-gl="config">Config</span></th><th>Final</th><th><span class="gl" tabindex="0" data-gl="quality">Qual</span></th><th><span class="en">Perception</span> <span class="gl" tabindex="0" data-gl="ic95">(IC95)</span></th><th>Compl</th><th><span class="gl" tabindex="0" data-gl="promptdec">Prompt</span></th><th><span class="gl" tabindex="0" data-gl="p50">P50</span></th><th scope="col">Cost vs #1</th></tr></thead>
     <tbody><tr>
       <td class="mono muted">1</td>
       <td><span class="lead-dot" title="perception leadership group">●</span><span class="fam-dot" style="background:var(--fam-a)"></span><code>claude-opus-4.7</code></td>
@@ -358,7 +359,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">99</td>
       <td class="mono num ">82</td>
       <td class="mono num">18s</td>
-      <td class="mono num">$0.042</td>
+      <td class="mono num">1.00×</td>
     </tr><tr>
       <td class="mono muted">2</td>
       <td><span class="fam-dot" style="background:var(--fam-a)"></span><code>claude-opus-4.8</code></td>
@@ -368,7 +369,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">97</td>
       <td class="mono num ">84</td>
       <td class="mono num">16s</td>
-      <td class="mono num">$0.043</td>
+      <td class="mono num">1.02×</td>
     </tr><tr>
       <td class="mono muted">3</td>
       <td><span class="lead-dot" title="perception leadership group">●</span><span class="fam-dot" style="background:var(--fam-g)"></span><code>gemini-3.6-flash · none</code></td>
@@ -378,7 +379,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">90</td>
       <td class="mono num ">77</td>
       <td class="mono num">18s</td>
-      <td class="mono num">$0.026</td>
+      <td class="mono num">0.62×</td>
     </tr><tr>
       <td class="mono muted">4</td>
       <td><span class="fam-dot" style="background:var(--fam-a)"></span><code>claude-sonnet-5</code></td>
@@ -388,7 +389,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">91</td>
       <td class="mono num ">82</td>
       <td class="mono num">13s</td>
-      <td class="mono num">$0.018</td>
+      <td class="mono num">0.43×</td>
     </tr><tr>
       <td class="mono muted">5</td>
       <td><span class="lead-dot" title="perception leadership group">●</span><span class="fam-dot" style="background:var(--fam-a)"></span><code>claude-fable-5</code></td>
@@ -398,7 +399,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">94</td>
       <td class="mono num ">78</td>
       <td class="mono num">24s</td>
-      <td class="mono num">$0.121</td>
+      <td class="mono num">2.88×</td>
     </tr><tr>
       <td class="mono muted">6</td>
       <td><span class="fam-dot" style="background:var(--fam-a)"></span><code>claude-opus-4.8 · high</code></td>
@@ -408,7 +409,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">97</td>
       <td class="mono num ">77</td>
       <td class="mono num">18s</td>
-      <td class="mono num">$0.044</td>
+      <td class="mono num">1.05×</td>
     </tr><tr>
       <td class="mono muted">7</td>
       <td><span class="fam-dot" style="background:var(--fam-a)"></span><code>claude-opus-5 · high</code></td>
@@ -418,7 +419,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">95</td>
       <td class="mono num ">85</td>
       <td class="mono num">34s</td>
-      <td class="mono num">$0.062</td>
+      <td class="mono num">1.48×</td>
     </tr><tr>
       <td class="mono muted">8</td>
       <td><span class="fam-dot" style="background:var(--fam-a)"></span><code>claude-opus-5</code></td>
@@ -428,7 +429,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">95</td>
       <td class="mono num ">83</td>
       <td class="mono num">30s</td>
-      <td class="mono num">$0.061</td>
+      <td class="mono num">1.45×</td>
     </tr><tr>
       <td class="mono muted">9</td>
       <td><span class="fam-dot" style="background:var(--fam-o)"></span><code>gpt-5.6-terra</code></td>
@@ -438,7 +439,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">93</td>
       <td class="mono num ">81</td>
       <td class="mono num">16s</td>
-      <td class="mono num">$0.029</td>
+      <td class="mono num">0.69×</td>
     </tr><tr>
       <td class="mono muted">10</td>
       <td><span class="lead-dot" title="perception leadership group">●</span><span class="fam-dot" style="background:var(--fam-g)"></span><code>gemini-3.6-flash · high</code></td>
@@ -448,7 +449,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">88</td>
       <td class="mono num ">69</td>
       <td class="mono num">20s</td>
-      <td class="mono num">$0.035</td>
+      <td class="mono num">0.83×</td>
     </tr><tr>
       <td class="mono muted">11</td>
       <td><span class="fam-dot" style="background:var(--fam-g)"></span><code>gemini-3.5-flash · high</code></td>
@@ -458,7 +459,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">90</td>
       <td class="mono num ">70</td>
       <td class="mono num">23s</td>
-      <td class="mono num">$0.035</td>
+      <td class="mono num">0.83×</td>
     </tr><tr>
       <td class="mono muted">12</td>
       <td><span class="fam-dot" style="background:var(--fam-x)"></span><code>grok-4.5 · high</code></td>
@@ -468,7 +469,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">88</td>
       <td class="mono num ">73</td>
       <td class="mono num">12s</td>
-      <td class="mono num">$0.014</td>
+      <td class="mono num">0.33×</td>
     </tr><tr>
       <td class="mono muted">13</td>
       <td><span class="fam-dot" style="background:var(--fam-g)"></span><code>gemini-3.5-flash · none</code></td>
@@ -478,7 +479,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">88</td>
       <td class="mono num ">72</td>
       <td class="mono num">8s</td>
-      <td class="mono num">$0.012</td>
+      <td class="mono num">0.29×</td>
     </tr><tr>
       <td class="mono muted">14</td>
       <td><span class="fam-dot" style="background:var(--fam-k)"></span><code>kimi-k3</code></td>
@@ -488,7 +489,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">90</td>
       <td class="mono num ">81</td>
       <td class="mono num">105s</td>
-      <td class="mono num">$0.063</td>
+      <td class="mono num">1.50×</td>
     </tr><tr>
       <td class="mono muted">15</td>
       <td><span class="fam-dot" style="background:var(--fam-m)"></span><code>minimax-m3 · medium</code></td>
@@ -498,7 +499,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">90</td>
       <td class="mono num ">62</td>
       <td class="mono num">28s</td>
-      <td class="mono num">$0.003</td>
+      <td class="mono num">0.07×</td>
     </tr><tr>
       <td class="mono muted">16</td>
       <td><span class="fam-dot" style="background:var(--fam-q)"></span><code>qwen3.7-plus</code></td>
@@ -508,7 +509,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">89</td>
       <td class="mono num ">73</td>
       <td class="mono num">59s</td>
-      <td class="mono num">$0.004</td>
+      <td class="mono num">0.10×</td>
     </tr><tr>
       <td class="mono muted">17</td>
       <td><span class="fam-dot" style="background:var(--fam-g)"></span><code>gemini-3.6-flash · low</code></td>
@@ -518,7 +519,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">90</td>
       <td class="mono num flag">0 †</td>
       <td class="mono num">6s</td>
-      <td class="mono num">$0.012</td>
+      <td class="mono num">0.29×</td>
     </tr><tr>
       <td class="mono muted">18</td>
       <td><span class="fam-dot" style="background:var(--fam-x)"></span><code>grok-4.5 · minimal</code></td>
@@ -528,7 +529,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">90</td>
       <td class="mono num flag">0 †</td>
       <td class="mono num">14s</td>
-      <td class="mono num">$0.011</td>
+      <td class="mono num">0.26×</td>
     </tr><tr>
       <td class="mono muted">19</td>
       <td><span class="fam-dot" style="background:var(--fam-g)"></span><code>gemini-3-flash-preview · high</code></td>
@@ -538,7 +539,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">86</td>
       <td class="mono num flag">0 †</td>
       <td class="mono num">20s</td>
-      <td class="mono num">$0.009</td>
+      <td class="mono num">0.21×</td>
     </tr><tr>
       <td class="mono muted">20</td>
       <td><span class="fam-dot" style="background:var(--fam-x)"></span><code>grok-4.5 · none</code></td>
@@ -548,7 +549,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">88</td>
       <td class="mono num flag">0 †</td>
       <td class="mono num">14s</td>
-      <td class="mono num">$0.012</td>
+      <td class="mono num">0.29×</td>
     </tr><tr>
       <td class="mono muted">21</td>
       <td><span class="fam-dot" style="background:var(--fam-o)"></span><code>gpt-5.6-sol</code></td>
@@ -558,7 +559,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">99</td>
       <td class="mono num flag">0 †</td>
       <td class="mono num">40s</td>
-      <td class="mono num">$0.083</td>
+      <td class="mono num">1.98×</td>
     </tr><tr>
       <td class="mono muted">22</td>
       <td><span class="fam-dot" style="background:var(--fam-m)"></span><code>minimax-m3 · none</code></td>
@@ -568,7 +569,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">86</td>
       <td class="mono num flag">0 †</td>
       <td class="mono num">18s</td>
-      <td class="mono num">$0.003</td>
+      <td class="mono num">0.07×</td>
     </tr><tr>
       <td class="mono muted">23</td>
       <td><span class="fam-dot" style="background:var(--fam-g)"></span><code>gemini-3.1-pro-preview</code></td>
@@ -578,7 +579,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">84</td>
       <td class="mono num flag">0 †</td>
       <td class="mono num">28s</td>
-      <td class="mono num">$0.049</td>
+      <td class="mono num">1.17×</td>
     </tr><tr>
       <td class="mono muted">24</td>
       <td><span class="fam-dot" style="background:var(--fam-o)"></span><code>gpt-5.6-luna</code></td>
@@ -588,7 +589,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">90</td>
       <td class="mono num flag">0 †</td>
       <td class="mono num">17s</td>
-      <td class="mono num">$0.014</td>
+      <td class="mono num">0.33×</td>
     </tr><tr>
       <td class="mono muted">25</td>
       <td><span class="fam-dot" style="background:var(--fam-m)"></span><code>minimax-m3 · high</code></td>
@@ -598,7 +599,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">88</td>
       <td class="mono num flag">0 †</td>
       <td class="mono num">30s</td>
-      <td class="mono num">$0.003</td>
+      <td class="mono num">0.07×</td>
     </tr><tr>
       <td class="mono muted">26</td>
       <td><span class="fam-dot" style="background:var(--fam-g)"></span><code>gemini-3.5-flash · low</code></td>
@@ -608,7 +609,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">89</td>
       <td class="mono num flag">0 †</td>
       <td class="mono num">8s</td>
-      <td class="mono num">$0.012</td>
+      <td class="mono num">0.29×</td>
     </tr><tr>
       <td class="mono muted">27</td>
       <td><span class="fam-dot" style="background:var(--fam-m)"></span><code>minimax-m3 · minimal</code></td>
@@ -618,7 +619,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">88</td>
       <td class="mono num flag">0 †</td>
       <td class="mono num">30s</td>
-      <td class="mono num">$0.003</td>
+      <td class="mono num">0.07×</td>
     </tr><tr>
       <td class="mono muted">28</td>
       <td><span class="fam-dot" style="background:var(--fam-g)"></span><code>gemini-3-flash-preview · none</code></td>
@@ -628,7 +629,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">86</td>
       <td class="mono num flag">0 †</td>
       <td class="mono num">8s</td>
-      <td class="mono num">$0.003</td>
+      <td class="mono num">0.07×</td>
     </tr><tr>
       <td class="mono muted">29</td>
       <td><span class="fam-dot" style="background:var(--fam-o)"></span><code>gpt-5.6-sol-pro</code></td>
@@ -638,7 +639,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">99</td>
       <td class="mono num flag">0 †</td>
       <td class="mono num">86s</td>
-      <td class="mono num">$0.320</td>
+      <td class="mono num">7.62×</td>
     </tr><tr>
       <td class="mono muted">30</td>
       <td><span class="fam-dot" style="background:var(--fam-g)"></span><code>gemini-3-flash-preview · low</code></td>
@@ -648,7 +649,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">85</td>
       <td class="mono num flag">0 †</td>
       <td class="mono num">8s</td>
-      <td class="mono num">$0.003</td>
+      <td class="mono num">0.07×</td>
     </tr><tr>
       <td class="mono muted">31</td>
       <td><span class="fam-dot" style="background:var(--fam-o)"></span><code>gpt-5.5 · none</code></td>
@@ -658,7 +659,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">94</td>
       <td class="mono num flag">0 †</td>
       <td class="mono num">59s</td>
-      <td class="mono num">$0.109</td>
+      <td class="mono num">2.60×</td>
     </tr><tr>
       <td class="mono muted">32</td>
       <td><span class="fam-dot" style="background:var(--fam-o)"></span><code>gpt-5.6-terra-pro</code></td>
@@ -668,7 +669,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">94</td>
       <td class="mono num flag">0 †</td>
       <td class="mono num">54s</td>
-      <td class="mono num">$0.125</td>
+      <td class="mono num">2.98×</td>
     </tr><tr>
       <td class="mono muted">33</td>
       <td><span class="fam-dot" style="background:var(--fam-o)"></span><code>gpt-5.6-luna-pro</code></td>
@@ -678,7 +679,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">89</td>
       <td class="mono num flag">0 †</td>
       <td class="mono num">41s</td>
-      <td class="mono num">$0.059</td>
+      <td class="mono num">1.40×</td>
     </tr><tr>
       <td class="mono muted">34</td>
       <td><span class="fam-dot" style="background:var(--fam-o)"></span><code>gpt-5.5 · high</code></td>
@@ -688,8 +689,9 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num">82</td>
       <td class="mono num flag">0 †</td>
       <td class="mono num">102s</td>
-      <td class="mono num">$0.195</td>
+      <td class="mono num">4.64×</td>
     </tr></tbody></table></div>
+    <p class="cap">Cost vs #1 compares the cost per call with claude-opus-4.7. The verdict compares total run costs.</p>
     <p class="mono cap"><span class="en">† = <span class="gl" tabindex="0" data-gl="promptdec">0 for not having run the typography Decision test yet</span>.</span></p>
     <details class="prompt-src"><summary class="mono"><span class="ps-ico">▸</span><span class="en">Full per-config diagnostics — σ, layout, OCR, geometry, MAE, format, calibration</span></summary>
     <div style="padding:14px 16px;border-top:1px solid var(--line)">
@@ -1112,7 +1114,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
     <div class="rec-grid">
       <div class="rec">
         <p class="mono rec-h">1 · <span class="en">Ad analysis (S1)</span></p>
-        <p class="en "><strong>Swap the incumbent for</strong> <span class="mono">gemini-3.6-flash</span> <strong>with no reasoning parameter</strong> (Jul-27 addendum). It has the <strong>highest perception in the study (88.1)</strong>, costs <strong>$5.71</strong> against $8.64 for the <span class="mono">gemini-3.5-flash · high</span> it replaces, and is faster (P50 17.5s vs 23.0s). The reason is a generational change: <strong>3.6 reasons by default</strong> — on 3.5, <span class="mono">none</span> emitted 0 reasoning tokens and <strong>49.5% of the geometry came out in pixels</strong>, which is what made <span class="mono">high</span> mandatory; on 3.6 that violation is <strong>0%</strong> with no flag at all. <strong>The “high is mandatory” caveat is obsolete</strong> — and here forcing <span class="mono">high</span> actually <em>hurts</em> perception (88.1 → 85.3). Two caveats: on the typography Decision it scores <strong>77.3</strong> — best of all gemini configs, but it needs the <span class="mono">v2.1</span> prompt (measure defined as the full line), not v2; and <span class="mono">claude-opus-4.7</span>'s final grade of <strong>87</strong> still leads by 1.9pt, at 2.8× the total run cost.</p>
+        <p class="en "><strong>Recommendation:</strong> move from gemini-3.5-flash high to gemini-3.6-flash with no reasoning parameter. It has the highest perception in the study (88.1), costs about 34% less per run and is faster (P50 17.5s vs 23.0s). Forcing high reasoning on 3.6 actually hurts perception (88.1 to 85.3). Two caveats: its typography score (77.3, best among Gemini configs) depends on the v2.1 prompt, and claude-opus-4.7 still leads the final grade by 1.9 points at 2.8× the run cost.</p>
       </div>
       <div class="rec">
         <p class="mono rec-h">2 · <span class="en">Typography decision (Stories)</span></p>
@@ -1120,7 +1122,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       </div>
       <div class="rec">
         <p class="mono rec-h">3 · <span class="en">Next tuning is prompt, not model</span></p>
-        <p class="en ">The two remaining decision failures are <strong>not vision failures</strong>: the incumbent measures <span class="gl" tabindex="0" data-gl="capheight">cap-height</span> in a <strong>different convention</strong> (literal capital, 0.70× the line — Jul-17 audit), so every one of its “keep” blocks falls below the <span class="gl" tabindex="0" data-gl="threshold">threshold</span>; and the headline eligibility clause (“≤6 words”) freezes opus/fable. Both are fixed by <strong>editing the prompt</strong> — an operational definition of the measure (v2.1) and a clause tweak — swapping models fixes neither.</p>
+        <p class="en ">The two remaining decision failures are <strong>not vision failures</strong>: the baseline model measures <span class="gl" tabindex="0" data-gl="capheight">cap-height</span> in a <strong>different convention</strong> (literal capital, 0.70× the line — Jul-17 audit), so every one of its “keep” blocks falls below the <span class="gl" tabindex="0" data-gl="threshold">threshold</span>; and the headline eligibility clause (“≤6 words”) freezes opus/fable. Both are fixed by <strong>editing the prompt</strong> — an operational definition of the measure (v2.1) and a clause tweak — swapping models fixes neither.</p>
       </div>
       <div class="rec">
         <p class="mono rec-h">4 · <span class="en">The ranking now requires running Decision</span></p>
@@ -1141,7 +1143,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
         <p class="mono learn-h"><span class="en">About the models</span> <a href="#perception" class="goto mono" data-goto="perception"><span class="en">→ Perception</span></a></p>
 
         <ul class="learn en">
-          <li><strong>You don't need the expensive model to see.</strong> The $1.50/M incumbent at <span class="mono">high</span> ties the $5–$10 leaders — within the <span class="gl" tabindex="0" data-gl="ic95">95% CI</span>.</li>
+          <li><strong>You don't need the expensive model to see.</strong> The cheaper baseline at high reasoning ties leaders that cost 3 to 7× more per token — within the <span class="gl" tabindex="0" data-gl="ic95">95% CI</span>.</li>
           <li><strong>Seeing ≠ classifying.</strong> <span class="mono">opus-4.8</span> measures near-perfect geometry (92) yet misses the layout archetype (55). Distinct skills.</li>
           <li><strong>Calibration separates reliable from risky.</strong> Anthropic's <span class="gl" tabindex="0" data-gl="calib">gap</span> is ~10; the weak GPT-5.6s, ~25 — they say “I'm sure” while wrong.</li>
         </ul>
@@ -1150,7 +1152,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
         <p class="mono learn-h"><span class="en">About reasoning</span> <a href="#perception" class="goto mono" data-goto="perception"><span class="en">→ Perception</span></a></p>
 
         <ul class="learn en">
-          <li><strong>The effect is model-specific.</strong> The incumbent <em>needs</em> <span class="mono">high</span> (else it emits pixels); on <span class="mono">gpt-5.5</span>, <span class="mono">high</span> worsens perception, compliance and consistency.</li>
+          <li><strong>The effect is model-specific.</strong> The baseline model <em>needs</em> <span class="mono">high</span> (else it emits pixels); on <span class="mono">gpt-5.5</span>, <span class="mono">high</span> worsens perception, compliance and consistency.</li>
           <li><strong><span class="gl" tabindex="0" data-gl="reasoning">Reasoning</span> that hurts also destabilises.</strong> The most inconsistent config is <span class="mono">gpt-5.5 · high</span> (<span class="gl" tabindex="0" data-gl="sigma">σ</span> 13.6 vs 1.8 for opus-4.8). <span class="gl" tabindex="0" data-gl="n5">N=5</span> revealed it; one call would have hidden it.</li>
           <li><strong>Thinking on opus-4.8 is marginally neutral.</strong> +1pp perception (noise), layout 55→62, but σ 1.8→4.3 and +8% cost.</li>
         </ul>
@@ -1162,7 +1164,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
           <li><strong>The difficulty is position, not letter size.</strong> Every model nails size (0.2–1.1<span class="gl" tabindex="0" data-gl="pp">pp</span>); it misses position — worst on small elements (h3) and dense ads.</li>
           <li><strong>Seeing well ≠ deciding well.</strong> The perception leaders were the most passive deciders. The fix wasn't a model swap: make the AI <em>measure</em> and a <em>rule</em> decide — the third way unstuck 11 of the 16 configs tested.</li>
           <li><strong>Every model commits a <span class="gl" tabindex="0" data-gl="gross">gross error</span></strong> on 17–50% of images — production breaks on the worst error, not the mean.</li>
-          <li><strong>Define the measure operationally.</strong> “<span class="gl" tabindex="0" data-gl="capheight">Cap-height</span>” was read two ways (literal capital 0.70× vs full line 1.0×) — the incumbent “erred” by convention, not by vision. One defining sentence in the prompt recovered +10pp.</li>
+          <li><strong>Define the measure operationally.</strong> “<span class="gl" tabindex="0" data-gl="capheight">Cap-height</span>” was read two ways (literal capital 0.70× vs full line 1.0×) — the baseline model “erred” by convention, not by vision. One defining sentence in the prompt recovered +10pp.</li>
         </ul>
       </div>
       <div class="learn-g">
@@ -1284,7 +1286,7 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <td class="mono num strong">1282</td>
       <td class="mono"><span style="color:var(--fam-g)">✓</span></td>
     </tr></tbody></table></div>
-    <p class="en note">Validation angle: the Arena measures <strong>general image-chat preference</strong>, not geometric perception for resizing — which is what our benchmark isolates. Anthropic leads <em>both</em>, which builds confidence. But the cheap incumbent <span class="mono">gemini-3.5-flash</span>, far from the Arena top, <strong>ties on geometric perception</strong> when run at <span class="mono">high</span>. General preference ≠ precision vision for our task. <strong>Addendum caveat (Jul 27):</strong> the two new models — <span class="mono">claude-opus-5</span> and <span class="mono">gemini-3.6-flash</span> — are <strong>absent from this table</strong>, having shipped after the Arena snapshot. So the cross-comparison covers 18 of 20 models; and it is precisely <span class="mono">gemini-3.6-flash</span>, missing here, that leads geometric perception in our test.</p>
+    <p class="en note">Validation angle: the Arena measures <strong>general image-chat preference</strong>, not geometric perception for resizing — which is what our benchmark isolates. Anthropic leads <em>both</em>, which builds confidence. But the cheap baseline model <span class="mono">gemini-3.5-flash</span>, far from the Arena top, <strong>ties on geometric perception</strong> when run at <span class="mono">high</span>. General preference ≠ precision vision for our task. <strong>Addendum caveat (Jul 27):</strong> the two new models — <span class="mono">claude-opus-5</span> and <span class="mono">gemini-3.6-flash</span> — are <strong>absent from this table</strong>, having shipped after the Arena snapshot. So the cross-comparison covers 18 of 20 models; and it is precisely <span class="mono">gemini-3.6-flash</span>, missing here, that leads geometric perception in our test.</p>
   </section>
 
   <figure class="fig gt-fig" data-tab-panel="method">
@@ -1376,13 +1378,13 @@ rect.dot-hit:hover{fill:color-mix(in srgb,var(--ink) 6%,transparent)}
       <div class="cat"><p class="mono cat-h"><span class="en">unstable signal — new Jul 27</span></p><p>opus-5 (<span class="en">3 probes, 3 answers</span>)</p></div>
     </div>
     <p class="en note"><strong>Correction (Jul 16):</strong> a previous version of this note claimed no Claude exposes thinking via OpenRouter — <strong>that was wrong</strong>, generalised from opus-4.7 alone. A live re-test showed <span class="mono">fable-5</span>, <span class="mono">opus-4.8</span> and <span class="mono">opus-4.6</span> do activate thinking through the <span class="mono">reasoning</span> parameter (same shape as the original probe — the provider's behaviour changed after Phase 0). <span class="mono">opus-4.7</span> is the only one that truly ignores it, across 9 shapes on both endpoints — <span class="mono">claude-opus-4-7-thinking</span> (Arena #2) remains unreachable. There are also no <span class="mono">-thinking</span> IDs on OpenRouter: the Arena names are base model + parameter. Pass 1 ran the Claudes in default; <span class="mono">opus-4.8 · high</span> (thinking) joined as an additional config.</p>
-    <p class="en note"><strong>Addendum (Jul 27) — one probe call per level isn't enough.</strong> The two new models broke the heuristic in opposite ways. <span class="mono">gemini-3.6-flash</span> <strong>inverted the "off" signal</strong>: at <span class="mono">none</span> (no <span class="mono">reasoning</span> field) it emits <strong>332 tokens</strong>, where 3.5 emitted <strong>0</strong> — it reasons by default, and the off switch is now <span class="mono">minimal</span>. The heuristic, written assuming <span class="mono">none</span> is the floor, picked the wrong level as representative. <span class="mono">opus-5</span> was worse: <strong>probed 3×, it gave 3 different recommendations</strong> (<span class="mono">low,high</span> → <span class="mono">minimal,medium</span> → <span class="mono">minimal,medium</span>). The only stable fact is <span class="mono">none</span> ≈ 44–56 tokens; every explicit level flips between 0 and ~55 with no order. That's a 4-token spread on a sample of 1 — <strong>noise classified as signal</strong>, and the probe reported <span class="mono">effort_respected=true</span> on top of it. We corrected it by hand to <span class="mono">false</span> (same case as opus-4.7) and latency confirmed it later, over 24 calls per config: <span class="mono">default</span> P50 29.6s / P95 55.0s against <span class="mono">high</span> 33.6s / 51.7s — the curves cross; it isn't an effort step. <strong>The lesson:</strong> when a model's reasoning signal is on the order of ~50 tokens, one call per level cannot separate 0 from 55. Repeating the probe is cheap ($0.02); trusting it unrepeated drove a $19 config choice.</p>
+    <p class="en note"><strong>Addendum (Jul 27) — one probe call per level isn't enough.</strong> The two new models broke the heuristic in opposite ways. <span class="mono">gemini-3.6-flash</span> <strong>inverted the "off" signal</strong>: at <span class="mono">none</span> (no <span class="mono">reasoning</span> field) it emits <strong>332 tokens</strong>, where 3.5 emitted <strong>0</strong> — it reasons by default, and the off switch is now <span class="mono">minimal</span>. The heuristic, written assuming <span class="mono">none</span> is the floor, picked the wrong level as representative. <span class="mono">opus-5</span> was worse: <strong>probed 3×, it gave 3 different recommendations</strong> (<span class="mono">low,high</span> → <span class="mono">minimal,medium</span> → <span class="mono">minimal,medium</span>). The only stable fact is <span class="mono">none</span> ≈ 44–56 tokens; every explicit level flips between 0 and ~55 with no order. That's a 4-token spread on a sample of 1 — <strong>noise classified as signal</strong>, and the probe reported <span class="mono">effort_respected=true</span> on top of it. We corrected it by hand to <span class="mono">false</span> (same case as opus-4.7) and latency confirmed it later, over 24 calls per config: <span class="mono">default</span> P50 29.6s / P95 55.0s against <span class="mono">high</span> 33.6s / 51.7s — the curves cross; it isn't an effort step. <strong>The lesson:</strong> when a model's reasoning signal is on the order of ~50 tokens, one call per level cannot separate 0 from 55. Repeating the probe costs almost nothing; skipping it drove a config choice that cost nearly 1,000× more.</p>
   </section>
 
   <section class="prose" data-tab-panel="compliance">
     <p class="mono eyebrow"><span class="en">Compliance · 25% of the grade</span></p>
     <h2><span class="en">How we know it skipped a step — without reading the reasoning</span></h2>
-    <p class="en ">We don't read the reasoning trace: half the models don't even expose it (Phase 0 proved that), and — as we've documented internally — a model can <em>rationalise</em> compliance in its trace without doing the actual work. So we measure obedience on the <strong>structured output, checked against the truth</strong>. The output can't lie the same way, because it is compared with what the image actually contains. Three mechanisms:</p>
+    <p class="en ">We don't read the reasoning trace: half the models don't even expose it (Phase 0 proved that), and — as I saw in earlier tests — a model can <em>rationalise</em> compliance in its trace without doing the actual work. So we measure obedience on the <strong>structured output, checked against the truth</strong>. The output can't lie the same way, because it is compared with what the image actually contains. Three mechanisms:</p>
 
     <ul class="limits en">
       <li><strong>Skipped step → empty field.</strong> Section 1 is a numbered checklist where each step forces a named JSON field. Missing (or empty) field = skipped step, detectable mechanically. That's the <span class="mono">step_completion_rate</span>.</li>
@@ -2317,7 +2319,7 @@ Use the source image information from Steps 1–4 to write the final prompt. It 
     <text x="560" y="826" class="c-tick en" text-anchor="middle">over-enlarge →</text></svg>
     <p class="en note"><span class="mono" style="color:var(--accent)">*</span> <span class="mono">gemini-3.5-flash · high *</span> is the same v2.1 causal re-test: the ratio moved from <strong>0.70×</strong> to <strong>0.89×</strong> (closer to center), and over-enlarge dropped from 68% to <strong>46%</strong> — the bar visibly shrinks toward balance, exactly as the law predicts.</p>
     <p class="en note">This shifts the lever from "fix gemini" to "calibrate the operational definition per sensor": <span class="mono">qwen3.7-plus</span> would need the <strong>opposite</strong> correction from gemini's — an instruction to measure <em>less</em> (excluding line-spacing/leading), not more. Each sensor has its own stable conversion factor; the production path is either (a) recalibrate the threshold per model, or (b) apply the same technique as the v2.1 addendum — a more explicit operational definition — to each off-center sensor. <strong>Caveat:</strong> the law predicts the <em>average</em> bias for sensors with a stable scale — <span class="mono">minimax-m3·medium</span> shares fable-5's ratio (1.13×) but has σ 22 (the highest of the 16), so its bias is noise, not scale offset; a definition fix won't help a sensor with no consistent scale to begin with.</p>
-    <p class="en note"><strong>Addendum (Jul 17) — the causal test of the hypothesis:</strong> we re-ran <em>only the incumbent</em> with the <strong>v2.1</strong> prompt, changing ONE variable — the operational definition of the measure (“the full line, top of the tallest letter to the bottom of the lowest; the bare capital is ~30% smaller, do not report that number”). Result (8×5, $0.87): the scale ratio rose from <strong>0.70× to 0.89×</strong>, measurement error fell from 0.8 to <strong>0.5pp</strong> and accuracy went from 60 to <strong>72</strong> (headline 69→84, CTA 45→57) — now <strong>above holistic</strong> (+7), rule-consistency still 100%. The convention hypothesis is <strong>causally confirmed</strong>. Convergence is partial (0.89, not 1.0): the residual misses are CTAs measured right at the 2.1% cutoff — the next lever is sharpening the definition for text inside a button, or the CTA threshold.</p>
+    <p class="en note"><strong>Addendum (Jul 17) — the causal test of the hypothesis:</strong> we re-ran <em>only the baseline model</em> with the <strong>v2.1</strong> prompt, changing ONE variable — the operational definition of the measure (“the full line, top of the tallest letter to the bottom of the lowest; the bare capital is ~30% smaller, do not report that number”). Result (8 ads × 5 runs): the scale ratio rose from <strong>0.70× to 0.89×</strong>, measurement error fell from 0.8 to <strong>0.5pp</strong> and accuracy went from 60 to <strong>72</strong> (headline 69→84, CTA 45→57) — now <strong>above holistic</strong> (+7), rule-consistency still 100%. The convention hypothesis is <strong>causally confirmed</strong>. Convergence is partial (0.89, not 1.0): the residual misses are CTAs measured right at the 2.1% cutoff — the next lever is sharpening the definition for text inside a button, or the CTA threshold.</p>
     <details class="prompt-src">
     <summary class="mono"><span class="ps-ico">▸</span><span class="en">Prompt used — third way v2 (JSON + gate + countable)</span> <span class="ps-file">prompts/agent_gpt/prompt-generator-1080x1920_Stories.precompose.measure-variant.v2.md · 11,310 ch</span></summary>
     <pre class="mono ps-body">You are a senior ad creative director and prompt engineer. You receive an image that is ALREADY a **1080x1920** TALL (9:16, stories) canvas: a finished square ad sits CENTERED in the middle (the live zone), and the TOP and BOTTOM bands are **DEAD ZONES** — rough, streaky edge-stretch placeholder pixels reserved for the platform UI. Produce a bespoke image-editing specification that fills those dead zones by SEAMLESSLY EXTENDING the scene, so the final reads as ONE native 9:16 image (never a square pasted on bands, no cutout).
@@ -2412,7 +2414,7 @@ Write the verdict into the `typo` object. It MUST be the direct consequence of t
 </pre>
   </details>
     <details class="prompt-src">
-    <summary class="mono"><span class="ps-ico">▸</span><span class="en">Prompt used — v2.1 (operational measure definition; incumbent-only re-run)</span> <span class="ps-file">prompts/agent_gpt/prompt-generator-1080x1920_Stories.precompose.measure-variant.v2.1.md · 11,665 ch</span></summary>
+    <summary class="mono"><span class="ps-ico">▸</span><span class="en">Prompt used — v2.1 (operational measure definition; baseline model-only re-run)</span> <span class="ps-file">prompts/agent_gpt/prompt-generator-1080x1920_Stories.precompose.measure-variant.v2.1.md · 11,665 ch</span></summary>
     <pre class="mono ps-body">You are a senior ad creative director and prompt engineer. You receive an image that is ALREADY a **1080x1920** TALL (9:16, stories) canvas: a finished square ad sits CENTERED in the middle (the live zone), and the TOP and BOTTOM bands are **DEAD ZONES** — rough, streaky edge-stretch placeholder pixels reserved for the platform UI. Produce a bespoke image-editing specification that fills those dead zones by SEAMLESSLY EXTENDING the scene, so the final reads as ONE native 9:16 image (never a square pasted on bands, no cutout).
 
 **Your entire output is a SINGLE JSON object and nothing else** — no preamble, no explanation, no markdown fence. Every value must be REAL, computed for THIS image; never echo the field descriptions or the examples.
@@ -2559,7 +2561,7 @@ Write the verdict into the `typo` object. It MUST be the direct consequence of t
       <rect x="250" y="656" width="249.54545454545453" height="22" rx="3" fill="var(--fam-a)"/>
       <text x="507.5454545454545" y="668" class="c-val" dominant-baseline="middle">55 <tspan class="c-tick2">· H1/H2 53 · CTA 55 · σ10</tspan></text></svg>
     <p class="en note"><strong>Honest metric read:</strong> the human truth is more aggressive than the deployed prompt rule, so part of “under-enlarge” measures <em>“the model obeys the conservative prompt”</em> more than <em>“the model erred”</em>. What's robust is the <strong>behaviour profile</strong> — conservative↔aggressive, disciplined↔sloppy, consistent↔erratic.</p>
-    <p class="en note"><strong>2 · The “2+ lines” rule test.</strong> We removed the “headline wrapping 2+ lines = OK” rule and re-ran the 7 configs. <strong>Mixed</strong> result: it unstuck the ultra-conservatives (<span class="mono">opus-4.7</span> jumped +11pp, under-enlarge 95→75) but worsened the incumbent and the aggressive ones — average essentially flat. The rule <strong>helps and was kept</strong>. The right headline signal is <strong>line count</strong>: in the truth, every “enlarge” block has 1–2 lines and every “keep” has 3 — the right cutoff is 3, not 2.</p>
+    <p class="en note"><strong>2 · The “2+ lines” rule test.</strong> We removed the “headline wrapping 2+ lines = OK” rule and re-ran the 7 configs. <strong>Mixed</strong> result: it unstuck the ultra-conservatives (<span class="mono">opus-4.7</span> jumped +11pp, under-enlarge 95→75) but worsened the baseline model and the aggressive ones — average essentially flat. The rule <strong>helps and was kept</strong>. The right headline signal is <strong>line count</strong>: in the truth, every “enlarge” block has 1–2 lines and every “keep” has 3 — the right cutoff is 3, not 2.</p>
     <p class="en note"><strong>3 · CTA separable after a truth review.</strong> Re-reviewing the 8 CTAs on the real frame, only the two genuinely small buttons (19 and 24) mark “enlarge”. With that, <strong>button-box height separates cleanly</strong> — enlarge ≤5.0% of the frame, keep ≥6.2% (threshold ~5.6%). The earlier “CTA is un-separable by measurement” was <strong>labeling noise</strong>: both headline and CTA have a separating number — which underwrote the “measure, don't judge” bet.</p>
     <p class="en "><strong>4 · Measure v1 — the first variant (7 configs).</strong> The prompt forces the model to measure each block's cap-height, emit <span class="mono">MEASURE: H1=2.3% …</span> and apply the threshold (H1/H2 &lt; 3.0%, CTA &lt; 2.1%) — all entangled in one text. Each row below: <span class="mono">○</span> = holistic, <span class="mono">●</span> = measure+threshold. Three proofs: models <strong>measure excellently</strong> (0.3–1.0pp error), <strong>obey their own number</strong> (87–100% consistency), and the structure <strong>unsticks the paralysed</strong> — biggest jump: <span class="mono">claude-opus-4.7</span> +30pp. V2 (the verdict above) isolated the measurement in JSON with a gate and took consistency to 100%.</p>
     <div class="legend mono"><span><i style="background:var(--fam-a)"></i>Anthropic</span><span><i style="background:var(--fam-o)"></i>OpenAI</span><span><i style="background:var(--fam-g)"></i>Google</span><span><i style="background:var(--fam-x)"></i>xAI</span><span><i style="background:var(--fam-m)"></i>MiniMax</span><span><i style="background:var(--fam-k)"></i>Moonshot</span><span><i style="background:var(--fam-q)"></i>Qwen</span></div>
@@ -3128,7 +3130,7 @@ OUTPUT: a SINGLE valid JSON object and NOTHING else (no markdown fences, no pros
 
   <section class="prose" data-tab-panel="perception">
     <h2><span class="en">Reasoning helps — or hurts</span></h2>
-    <p class="en ">For the three models where <span class="mono">effort</span> actually controls reasoning, the effect is <strong>opposite depending on the model</strong>. On the incumbent <span class="mono">gemini-3.5-flash</span>, only <span class="mono">high</span> makes it follow the geometry format — at <span class="mono">none</span>/<span class="mono">low</span> it spits pixels instead of percentages on ~50% of elements. On <span class="mono">gpt-5.5</span>, high reasoning <em>worsens</em> perception and drops compliance.</p>
+    <p class="en ">For the three models where <span class="mono">effort</span> actually controls reasoning, the effect is <strong>opposite depending on the model</strong>. On the baseline model <span class="mono">gemini-3.5-flash</span>, only <span class="mono">high</span> makes it follow the geometry format — at <span class="mono">none</span>/<span class="mono">low</span> it spits pixels instead of percentages on ~50% of elements. On <span class="mono">gpt-5.5</span>, high reasoning <em>worsens</em> perception and drops compliance.</p>
     <p class="en ">The fourth panel compares <span class="mono">opus-4.8</span> in default against <span class="mono">high</span> — thinking on, a config added Jul 16 after the Phase 0 correction.</p>
   </section>
   <section class="prose wide" data-tab-panel="perception"><div class="rz-grid"><figure class="rz-panel">
@@ -3424,7 +3426,7 @@ OUTPUT: a SINGLE valid JSON object and NOTHING else (no markdown fences, no pros
 
   <section class="prose wide" data-tab-panel="method">
     <h2><span class="en">Cost × quality — the sweet spot</span></h2>
-    <p class="en ">Perception against the model's input price (log scale). The <strong>solid</strong> dots form the <em>efficiency frontier</em>: the best perception available at each price. The production read is direct — the incumbent <span class="mono">gemini-3.5-flash</span> at <span class="mono">high</span>, at <strong>$1.50/M</strong>, ties with <span class="mono">fable-5</span> ($10/M) and <span class="mono">opus-4.7</span> ($5/M) on perception. You don't pay for the expensive model to see; you pay for consistency and calibration.</p>
+    <p class="en ">Perception against the model's input price (log scale). The <strong>solid</strong> dots form the <em>efficiency frontier</em>: the best perception available at each price. The production read is direct — the baseline model <span class="mono">gemini-3.5-flash</span> at <span class="mono">high</span>, at <strong>$1.50/M</strong>, ties with <span class="mono">fable-5</span> ($10/M) and <span class="mono">opus-4.7</span> ($5/M) on perception. You don't pay for the expensive model to see; you pay for consistency and calibration.</p>
     <div class="legend mono"><span><i style="background:var(--fam-a)"></i>Anthropic</span><span><i style="background:var(--fam-o)"></i>OpenAI</span><span><i style="background:var(--fam-g)"></i>Google</span><span><i style="background:var(--fam-x)"></i>xAI</span><span><i style="background:var(--fam-m)"></i>MiniMax</span><span><i style="background:var(--fam-k)"></i>Moonshot</span><span><i style="background:var(--fam-q)"></i>Qwen</span></div>
     <p class="hint mono"><span class="en">hover a dot to see the config</span></p>
     <svg viewBox="0 0 1000 520" class="chart" role="img" aria-label="Cost and perception"><line x1="86.6427221811945" y1="22" x2="86.6427221811945" y2="468" class="c-grid"/><text x="86.6427221811945" y="486" class="c-tick" text-anchor="middle">$0.3</text><line x1="327.62703555543" y1="22" x2="327.62703555543" y2="468" class="c-grid"/><text x="327.62703555543" y="486" class="c-tick" text-anchor="middle">$1</text><line x1="466.365715344833" y1="22" x2="466.365715344833" y2="468" class="c-grid"/><text x="466.365715344833" y="486" class="c-tick" text-anchor="middle">$2</text><line x1="649.7682740060264" y1="22" x2="649.7682740060264" y2="468" class="c-grid"/><text x="649.7682740060264" y="486" class="c-tick" text-anchor="middle">$5</text><line x1="788.5069537954295" y1="22" x2="788.5069537954295" y2="468" class="c-grid"/><text x="788.5069537954295" y="486" class="c-tick" text-anchor="middle">$10</text><line x1="58" y1="404.2857142857143" x2="825" y2="404.2857142857143" class="c-grid"/><text x="50" y="404.2857142857143" class="c-tick" text-anchor="end" dominant-baseline="middle">60</text><line x1="58" y1="276.8571428571429" x2="825" y2="276.8571428571429" class="c-grid"/><text x="50" y="276.8571428571429" class="c-tick" text-anchor="end" dominant-baseline="middle">70</text><line x1="58" y1="149.42857142857144" x2="825" y2="149.42857142857144" class="c-grid"/><text x="50" y="149.42857142857144" class="c-tick" text-anchor="end" dominant-baseline="middle">80</text><line x1="58" y1="22" x2="825" y2="22" class="c-grid"/><text x="50" y="22" class="c-tick" text-anchor="end" dominant-baseline="middle">90</text><circle cx="649.7682740060264" cy="92.34681022993976" r="5" fill="var(--fam-a)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="649.7682740060264" cy="158.32492748201344" r="5" fill="var(--fam-a)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="408.7839606317909" cy="46.17557794057723" r="6.5" fill="var(--fam-g)" fill-opacity="0.95" stroke="var(--surface)" stroke-width="1.5"/><text x="418.7839606317909" y="46.17557794057723" class="c-tick2" dominant-baseline="middle">gemini-3.6-flash · none</text><circle cx="466.365715344833" cy="162.22417577827298" r="5" fill="var(--fam-a)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="788.5069537954295" cy="71.18088242775718" r="5" fill="var(--fam-a)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="649.7682740060264" cy="137.35020361304657" r="5" fill="var(--fam-a)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="649.7682740060264" cy="108.53613085101324" r="5" fill="var(--fam-a)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="649.7682740060264" cy="122.85850863039792" r="5" fill="var(--fam-a)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="511.0295942166233" cy="201.87353736610692" r="5" fill="var(--fam-o)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="408.7839606317909" cy="81.48962436042711" r="5" fill="var(--fam-g)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="408.7839606317909" cy="89.47120799556802" r="5" fill="var(--fam-g)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="466.365715344833" cy="186.65326164350108" r="5" fill="var(--fam-x)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="408.7839606317909" cy="328.58821318214586" r="5" fill="var(--fam-g)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="547.522640421194" cy="120.33947166259566" r="5" fill="var(--fam-k)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="86.6427221811945" cy="199.01074606279963" r="5" fill="var(--fam-m)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="99.56059802244631" cy="165.37958191609965" r="5" fill="var(--fam-q)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="408.7839606317909" cy="97.16430955096763" r="5" fill="var(--fam-g)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="466.365715344833" cy="206.3962845778209" r="5" fill="var(--fam-x)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="86.6427221811945" cy="153.8849827828106" r="6.5" fill="var(--fam-g)" fill-opacity="0.95" stroke="var(--surface)" stroke-width="1.5"/><text x="96.6427221811945" y="153.8849827828106" class="c-tick2" dominant-baseline="middle">gemini-3-flash-preview · high</text><circle cx="466.365715344833" cy="210.82150448427188" r="5" fill="var(--fam-x)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="649.7682740060264" cy="153.37710837112542" r="5" fill="var(--fam-o)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="86.6427221811945" cy="259.95688849510304" r="5" fill="var(--fam-m)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="466.365715344833" cy="179.1219753102635" r="5" fill="var(--fam-g)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="327.62703555543" cy="309.82641511562053" r="5" fill="var(--fam-o)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="86.6427221811945" cy="212.780433815523" r="5" fill="var(--fam-m)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="408.7839606317909" cy="360.93466835778395" r="5" fill="var(--fam-g)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="86.6427221811945" cy="237.25977134533488" r="5" fill="var(--fam-m)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="86.6427221811945" cy="384.3258307761922" r="5" fill="var(--fam-g)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="649.7682740060264" cy="135.73115882464037" r="5" fill="var(--fam-o)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="86.6427221811945" cy="421.4320218950155" r="5" fill="var(--fam-g)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="649.7682740060264" cy="172.29322568861062" r="5" fill="var(--fam-o)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="511.0295942166233" cy="215.01865384371837" r="5" fill="var(--fam-o)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="327.62703555543" cy="372.90625975145645" r="5" fill="var(--fam-o)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="649.7682740060264" cy="268.38782029478415" r="5" fill="var(--fam-o)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="649.7682740060264" cy="92.34681022993976" r="17" fill="transparent" class="dot-hit" data-name="claude-opus-4.7" data-perc="84" data-price="$5/M" data-cost="$15.78"/><circle cx="649.7682740060264" cy="158.32492748201344" r="17" fill="transparent" class="dot-hit" data-name="claude-opus-4.8" data-perc="79" data-price="$5/M" data-cost="$15.31"/><circle cx="408.7839606317909" cy="46.17557794057723" r="17" fill="transparent" class="dot-hit" data-name="gemini-3.6-flash · none" data-perc="88" data-price="$1.5/M" data-cost="$5.71"/><circle cx="466.365715344833" cy="162.22417577827298" r="17" fill="transparent" class="dot-hit" data-name="claude-sonnet-5" data-perc="79" data-price="$2/M" data-cost="$2.14"/><circle cx="788.5069537954295" cy="71.18088242775718" r="17" fill="transparent" class="dot-hit" data-name="claude-fable-5" data-perc="86" data-price="$10/M" data-cost="$37.35"/><circle cx="649.7682740060264" cy="137.35020361304657" r="17" fill="transparent" class="dot-hit" data-name="claude-opus-4.8 · high" data-perc="81" data-price="$5/M" data-cost="$16.40"/><circle cx="649.7682740060264" cy="108.53613085101324" r="17" fill="transparent" class="dot-hit" data-name="claude-opus-5 · high" data-perc="83" data-price="$5/M" data-cost="$19.14"/><circle cx="649.7682740060264" cy="122.85850863039792" r="17" fill="transparent" class="dot-hit" data-name="claude-opus-5" data-perc="82" data-price="$5/M" data-cost="$18.98"/><circle cx="511.0295942166233" cy="201.87353736610692" r="17" fill="transparent" class="dot-hit" data-name="gpt-5.6-terra" data-perc="76" data-price="$2.5/M" data-cost="$7.53"/><circle cx="408.7839606317909" cy="81.48962436042711" r="17" fill="transparent" class="dot-hit" data-name="gemini-3.6-flash · high" data-perc="85" data-price="$1.5/M" data-cost="$6.99"/><circle cx="408.7839606317909" cy="89.47120799556802" r="17" fill="transparent" class="dot-hit" data-name="gemini-3.5-flash · high" data-perc="85" data-price="$1.5/M" data-cost="$8.64"/><circle cx="466.365715344833" cy="186.65326164350108" r="17" fill="transparent" class="dot-hit" data-name="grok-4.5 · high" data-perc="77" data-price="$2/M" data-cost="$5.07"/><circle cx="408.7839606317909" cy="328.58821318214586" r="17" fill="transparent" class="dot-hit" data-name="gemini-3.5-flash · none" data-perc="66" data-price="$1.5/M" data-cost="$3.54"/><circle cx="547.522640421194" cy="120.33947166259566" r="17" fill="transparent" class="dot-hit" data-name="kimi-k3" data-perc="82" data-price="$3/M" data-cost="$7.54"/><circle cx="86.6427221811945" cy="199.01074606279963" r="17" fill="transparent" class="dot-hit" data-name="minimax-m3 · medium" data-perc="76" data-price="$0.3/M" data-cost="$0.92"/><circle cx="99.56059802244631" cy="165.37958191609965" r="17" fill="transparent" class="dot-hit" data-name="qwen3.7-plus" data-perc="79" data-price="$0.32/M" data-cost="$1.09"/><circle cx="408.7839606317909" cy="97.16430955096763" r="17" fill="transparent" class="dot-hit" data-name="gemini-3.6-flash · low" data-perc="84" data-price="$1.5/M" data-cost="$3.53"/><circle cx="466.365715344833" cy="206.3962845778209" r="17" fill="transparent" class="dot-hit" data-name="grok-4.5 · minimal" data-perc="76" data-price="$2/M" data-cost="$3.73"/><circle cx="86.6427221811945" cy="153.8849827828106" r="17" fill="transparent" class="dot-hit" data-name="gemini-3-flash-preview · high" data-perc="80" data-price="$0.3/M" data-cost="$1.82"/><circle cx="466.365715344833" cy="210.82150448427188" r="17" fill="transparent" class="dot-hit" data-name="grok-4.5 · none" data-perc="75" data-price="$2/M" data-cost="$4.75"/><circle cx="649.7682740060264" cy="153.37710837112542" r="17" fill="transparent" class="dot-hit" data-name="gpt-5.6-sol" data-perc="80" data-price="$5/M" data-cost="$20.14"/><circle cx="86.6427221811945" cy="259.95688849510304" r="17" fill="transparent" class="dot-hit" data-name="minimax-m3 · none" data-perc="71" data-price="$0.3/M" data-cost="$0.91"/><circle cx="466.365715344833" cy="179.1219753102635" r="17" fill="transparent" class="dot-hit" data-name="gemini-3.1-pro-preview" data-perc="78" data-price="$2/M" data-cost="$11.84"/><circle cx="327.62703555543" cy="309.82641511562053" r="17" fill="transparent" class="dot-hit" data-name="gpt-5.6-luna" data-perc="67" data-price="$1/M" data-cost="$3.42"/><circle cx="86.6427221811945" cy="212.780433815523" r="17" fill="transparent" class="dot-hit" data-name="minimax-m3 · high" data-perc="75" data-price="$0.3/M" data-cost="$0.94"/><circle cx="408.7839606317909" cy="360.93466835778395" r="17" fill="transparent" class="dot-hit" data-name="gemini-3.5-flash · low" data-perc="63" data-price="$1.5/M" data-cost="$4.38"/><circle cx="86.6427221811945" cy="237.25977134533488" r="17" fill="transparent" class="dot-hit" data-name="minimax-m3 · minimal" data-perc="73" data-price="$0.3/M" data-cost="$0.92"/><circle cx="86.6427221811945" cy="384.3258307761922" r="17" fill="transparent" class="dot-hit" data-name="gemini-3-flash-preview · none" data-perc="62" data-price="$0.3/M" data-cost="$0.81"/><circle cx="649.7682740060264" cy="135.73115882464037" r="17" fill="transparent" class="dot-hit" data-name="gpt-5.6-sol-pro" data-perc="81" data-price="$5/M" data-cost="$79.27"/><circle cx="86.6427221811945" cy="421.4320218950155" r="17" fill="transparent" class="dot-hit" data-name="gemini-3-flash-preview · low" data-perc="59" data-price="$0.3/M" data-cost="$0.80"/><circle cx="649.7682740060264" cy="172.29322568861062" r="17" fill="transparent" class="dot-hit" data-name="gpt-5.5 · none" data-perc="78" data-price="$5/M" data-cost="$23.01"/><circle cx="511.0295942166233" cy="215.01865384371837" r="17" fill="transparent" class="dot-hit" data-name="gpt-5.6-terra-pro" data-perc="75" data-price="$2.5/M" data-cost="$31.04"/><circle cx="327.62703555543" cy="372.90625975145645" r="17" fill="transparent" class="dot-hit" data-name="gpt-5.6-luna-pro" data-perc="62" data-price="$1/M" data-cost="$14.36"/><circle cx="649.7682740060264" cy="268.38782029478415" r="17" fill="transparent" class="dot-hit" data-name="gpt-5.5 · high" data-perc="71" data-price="$5/M" data-cost="$34.66"/>
@@ -3432,14 +3434,14 @@ OUTPUT: a SINGLE valid JSON object and NOTHING else (no markdown fences, no pros
     <text x="441.5" y="512" class="c-axis en" text-anchor="middle">input price $/M tokens (log) →</text>
 
     <text x="16" y="245" class="c-axis en" text-anchor="middle" transform="rotate(-90 16 245)">perception →</text></svg>
-    <p class="en note"><strong>Cost note:</strong> the axis uses the input <em>list price</em> ($/M) — useful to compare tiers, but not the real operating cost. The <strong>measured cost per valid analysis</strong> (S1, real input+output tokens, only calls that produced JSON) is in the full table under <span class="mono">$/anal.</span> and in each dot's tooltip: it ranges from <span class="mono">~$0.004</span> (qwen3.7) and <span class="mono">~$0.009</span> (gemini-3-flash-preview) to <span class="mono">~$0.035</span> (the incumbent gemini-3.5-flash·high) and <span class="mono">~$0.12</span> (fable-5). At ~$0.035/analysis, the incumbent costs <strong>~$35 per 1,000 ads</strong> analysed.</p>
+    <p class="en note"><strong>Cost note:</strong> the axis uses the input <em>list price</em> ($/M) — useful to compare tiers, but not the real operating cost. The <strong>measured cost per valid analysis</strong> (S1, real input+output tokens, only calls that produced JSON) is in the full table under <span class="mono">$/anal.</span> and in each dot's tooltip: it ranges from <span class="mono">~$0.004</span> (qwen3.7) and <span class="mono">~$0.009</span> (gemini-3-flash-preview) to <span class="mono">~$0.035</span> (the baseline model gemini-3.5-flash·high) and <span class="mono">~$0.12</span> (fable-5). At ~$0.035/analysis, the baseline model costs <strong>~$35 per 1,000 ads</strong> analysed.</p>
   </section>
 
   <section class="prose wide" data-tab-panel="method">
     <h2><span class="en">Quality × speed — who sees fast</span></h2>
     <p class="en ">Perception against the <strong>real response time</strong> of one S1 call — from sending the request to the last byte of the body. In production the agent runs once per image × format, so "good but slow" compounds up to 23× per master — which is why latency (P50) now <strong>weighs 10% in the final grade</strong>, no longer just a diagnostic. The <strong>solid</strong> dots are the frontier: the best perception available at each speed. Among configs with perception ≥ 80, the fastest is <span class="mono">gemini-3.6-flash · low</span> (~6.7s) and the slowest is <span class="mono">kimi-k3</span> (~122.2s) — same quality band, 18.3× the wall-clock.</p>
     <p class="en note"><strong>Measurement note:</strong> the first version of this chart used pass-1 latencies — which, we discovered, were <strong>time-to-headers</strong> (OpenRouter sends headers early and streams the body while the provider generates), understating real time 4–6×. This chart uses a <strong>dedicated re-measurement</strong> (6 images × 4 samples × 34 configs, S1, clock stopped at full body).</p>
-    <p class="en note"><strong>The tail matters more than the mean:</strong> the incumbent <span class="mono">gemini-3.6-flash · none</span> has P50 ~17.5s, but P90 ~22.9s and <strong>P95 ~23.4s</strong> — and since the agent runs up to 23× per master, it's P95, not the mean, that sets a batch's wall-clock.</p>
+    <p class="en note"><strong>The tail matters more than the mean:</strong> the baseline model <span class="mono">gemini-3.6-flash · none</span> has P50 ~17.5s, but P90 ~22.9s and <strong>P95 ~23.4s</strong> — and since the agent runs up to 23× per master, it's P95, not the mean, that sets a batch's wall-clock.</p>
     <div class="legend mono"><span><i style="background:var(--fam-a)"></i>Anthropic</span><span><i style="background:var(--fam-o)"></i>OpenAI</span><span><i style="background:var(--fam-g)"></i>Google</span><span><i style="background:var(--fam-x)"></i>xAI</span><span><i style="background:var(--fam-m)"></i>MiniMax</span><span><i style="background:var(--fam-k)"></i>Moonshot</span><span><i style="background:var(--fam-q)"></i>Qwen</span></div>
     <p class="hint mono"><span class="en">hover a dot to see the config</span></p>
     <svg viewBox="0 0 1000 520" class="chart" role="img" aria-label="Speed and perception"><line x1="58" y1="22" x2="58" y2="468" class="c-grid"/><text x="58" y="486" class="c-tick" text-anchor="middle">0s</text><line x1="119.85483870967741" y1="22" x2="119.85483870967741" y2="468" class="c-grid"/><text x="119.85483870967741" y="486" class="c-tick" text-anchor="middle">10s</text><line x1="181.70967741935482" y1="22" x2="181.70967741935482" y2="468" class="c-grid"/><text x="181.70967741935482" y="486" class="c-tick" text-anchor="middle">20s</text><line x1="243.56451612903226" y1="22" x2="243.56451612903226" y2="468" class="c-grid"/><text x="243.56451612903226" y="486" class="c-tick" text-anchor="middle">30s</text><line x1="305.41935483870964" y1="22" x2="305.41935483870964" y2="468" class="c-grid"/><text x="305.41935483870964" y="486" class="c-tick" text-anchor="middle">40s</text><line x1="367.2741935483871" y1="22" x2="367.2741935483871" y2="468" class="c-grid"/><text x="367.2741935483871" y="486" class="c-tick" text-anchor="middle">50s</text><line x1="429.1290322580645" y1="22" x2="429.1290322580645" y2="468" class="c-grid"/><text x="429.1290322580645" y="486" class="c-tick" text-anchor="middle">60s</text><line x1="490.98387096774195" y1="22" x2="490.98387096774195" y2="468" class="c-grid"/><text x="490.98387096774195" y="486" class="c-tick" text-anchor="middle">70s</text><line x1="552.8387096774193" y1="22" x2="552.8387096774193" y2="468" class="c-grid"/><text x="552.8387096774193" y="486" class="c-tick" text-anchor="middle">80s</text><line x1="614.6935483870968" y1="22" x2="614.6935483870968" y2="468" class="c-grid"/><text x="614.6935483870968" y="486" class="c-tick" text-anchor="middle">90s</text><line x1="676.5483870967741" y1="22" x2="676.5483870967741" y2="468" class="c-grid"/><text x="676.5483870967741" y="486" class="c-tick" text-anchor="middle">100s</text><line x1="738.4032258064516" y1="22" x2="738.4032258064516" y2="468" class="c-grid"/><text x="738.4032258064516" y="486" class="c-tick" text-anchor="middle">110s</text><line x1="800.258064516129" y1="22" x2="800.258064516129" y2="468" class="c-grid"/><text x="800.258064516129" y="486" class="c-tick" text-anchor="middle">120s</text><line x1="58" y1="404.2857142857143" x2="825" y2="404.2857142857143" class="c-grid"/><text x="50" y="404.2857142857143" class="c-tick" text-anchor="end" dominant-baseline="middle">60</text><line x1="58" y1="276.8571428571429" x2="825" y2="276.8571428571429" class="c-grid"/><text x="50" y="276.8571428571429" class="c-tick" text-anchor="end" dominant-baseline="middle">70</text><line x1="58" y1="149.42857142857144" x2="825" y2="149.42857142857144" class="c-grid"/><text x="50" y="149.42857142857144" class="c-tick" text-anchor="end" dominant-baseline="middle">80</text><line x1="58" y1="22" x2="825" y2="22" class="c-grid"/><text x="50" y="22" class="c-tick" text-anchor="end" dominant-baseline="middle">90</text><circle cx="176.16774159946237" cy="92.34681022993976" r="5" fill="var(--fam-a)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="164.56428931451612" cy="158.32492748201344" r="5" fill="var(--fam-a)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="165.50680241935487" cy="46.17557794057723" r="6.5" fill="var(--fam-g)" fill-opacity="0.95" stroke="var(--surface)" stroke-width="1.5"/><text x="175.50680241935487" y="46.17557794057723" class="c-tick2" dominant-baseline="middle">gemini-3.6-flash · none</text><circle cx="144.8985742607527" cy="162.22417577827298" r="5" fill="var(--fam-a)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="231.4234422043011" cy="71.18088242775718" r="5" fill="var(--fam-a)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="168.04078897849462" cy="137.35020361304657" r="5" fill="var(--fam-a)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="254.96204334677418" cy="108.53613085101324" r="5" fill="var(--fam-a)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="256.1648622311828" cy="122.85850863039792" r="5" fill="var(--fam-a)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="153.9711327284946" cy="201.87353736610692" r="5" fill="var(--fam-o)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="181.23545698924733" cy="81.48962436042711" r="5" fill="var(--fam-g)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="194.50357762096775" cy="89.47120799556802" r="5" fill="var(--fam-g)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="182.31250436827955" cy="186.65326164350108" r="5" fill="var(--fam-x)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="104.9743686155914" cy="328.58821318214586" r="5" fill="var(--fam-g)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="813.8098705837174" cy="120.33947166259566" r="5" fill="var(--fam-k)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="257.85916935483874" cy="199.01074606279963" r="5" fill="var(--fam-m)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="420.0129176747312" cy="165.37958191609965" r="5" fill="var(--fam-q)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="99.34532056451613" cy="97.16430955096763" r="6.5" fill="var(--fam-g)" fill-opacity="0.95" stroke="var(--surface)" stroke-width="1.5"/><text x="109.34532056451613" y="97.16430955096763" class="c-tick2" dominant-baseline="middle">gemini-3.6-flash · low</text><circle cx="148.2235295698925" cy="206.3962845778209" r="5" fill="var(--fam-x)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="183.1019267473118" cy="153.8849827828106" r="5" fill="var(--fam-g)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="156.2205870295699" cy="210.82150448427188" r="5" fill="var(--fam-x)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="295.0560920698925" cy="153.37710837112542" r="5" fill="var(--fam-o)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="175.19017741935485" cy="259.95688849510304" r="5" fill="var(--fam-m)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="237.69320329301075" cy="179.1219753102635" r="5" fill="var(--fam-g)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="155.7693044354839" cy="309.82641511562053" r="5" fill="var(--fam-o)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="252.24043044354838" cy="212.780433815523" r="5" fill="var(--fam-m)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="106.77563306451614" cy="360.93466835778395" r="5" fill="var(--fam-g)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="271.46027520161294" cy="237.25977134533488" r="5" fill="var(--fam-m)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="106.71635551075269" cy="384.3258307761922" r="5" fill="var(--fam-g)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="611.6943618951613" cy="135.73115882464037" r="5" fill="var(--fam-o)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="105.68647244623656" cy="421.4320218950155" r="5" fill="var(--fam-g)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="411.3122614247312" cy="172.29322568861062" r="5" fill="var(--fam-o)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="411.1024704301075" cy="215.01865384371837" r="5" fill="var(--fam-o)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="327.6865813172043" cy="372.90625975145645" r="5" fill="var(--fam-o)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="635.6424936155914" cy="268.38782029478415" r="5" fill="var(--fam-o)" fill-opacity="0.45" stroke="var(--surface)" stroke-width="1.5"/><circle cx="176.16774159946237" cy="92.34681022993976" r="17" fill="transparent" class="dot-hit" data-name="claude-opus-4.7" data-perc="84" data-lat="19.1s"/><circle cx="164.56428931451612" cy="158.32492748201344" r="17" fill="transparent" class="dot-hit" data-name="claude-opus-4.8" data-perc="79" data-lat="17.2s"/><circle cx="165.50680241935487" cy="46.17557794057723" r="17" fill="transparent" class="dot-hit" data-name="gemini-3.6-flash · none" data-perc="88" data-lat="17.4s"/><circle cx="144.8985742607527" cy="162.22417577827298" r="17" fill="transparent" class="dot-hit" data-name="claude-sonnet-5" data-perc="79" data-lat="14.0s"/><circle cx="231.4234422043011" cy="71.18088242775718" r="17" fill="transparent" class="dot-hit" data-name="claude-fable-5" data-perc="86" data-lat="28.0s"/><circle cx="168.04078897849462" cy="137.35020361304657" r="17" fill="transparent" class="dot-hit" data-name="claude-opus-4.8 · high" data-perc="81" data-lat="17.8s"/><circle cx="254.96204334677418" cy="108.53613085101324" r="17" fill="transparent" class="dot-hit" data-name="claude-opus-5 · high" data-perc="83" data-lat="31.8s"/><circle cx="256.1648622311828" cy="122.85850863039792" r="17" fill="transparent" class="dot-hit" data-name="claude-opus-5" data-perc="82" data-lat="32.0s"/><circle cx="153.9711327284946" cy="201.87353736610692" r="17" fill="transparent" class="dot-hit" data-name="gpt-5.6-terra" data-perc="76" data-lat="15.5s"/><circle cx="181.23545698924733" cy="81.48962436042711" r="17" fill="transparent" class="dot-hit" data-name="gemini-3.6-flash · high" data-perc="85" data-lat="19.9s"/><circle cx="194.50357762096775" cy="89.47120799556802" r="17" fill="transparent" class="dot-hit" data-name="gemini-3.5-flash · high" data-perc="85" data-lat="22.1s"/><circle cx="182.31250436827955" cy="186.65326164350108" r="17" fill="transparent" class="dot-hit" data-name="grok-4.5 · high" data-perc="77" data-lat="20.1s"/><circle cx="104.9743686155914" cy="328.58821318214586" r="17" fill="transparent" class="dot-hit" data-name="gemini-3.5-flash · none" data-perc="66" data-lat="7.6s"/><circle cx="813.8098705837174" cy="120.33947166259566" r="17" fill="transparent" class="dot-hit" data-name="kimi-k3" data-perc="82" data-lat="122.2s"/><circle cx="257.85916935483874" cy="199.01074606279963" r="17" fill="transparent" class="dot-hit" data-name="minimax-m3 · medium" data-perc="76" data-lat="32.3s"/><circle cx="420.0129176747312" cy="165.37958191609965" r="17" fill="transparent" class="dot-hit" data-name="qwen3.7-plus" data-perc="79" data-lat="58.5s"/><circle cx="99.34532056451613" cy="97.16430955096763" r="17" fill="transparent" class="dot-hit" data-name="gemini-3.6-flash · low" data-perc="84" data-lat="6.7s"/><circle cx="148.2235295698925" cy="206.3962845778209" r="17" fill="transparent" class="dot-hit" data-name="grok-4.5 · minimal" data-perc="76" data-lat="14.6s"/><circle cx="183.1019267473118" cy="153.8849827828106" r="17" fill="transparent" class="dot-hit" data-name="gemini-3-flash-preview · high" data-perc="80" data-lat="20.2s"/><circle cx="156.2205870295699" cy="210.82150448427188" r="17" fill="transparent" class="dot-hit" data-name="grok-4.5 · none" data-perc="75" data-lat="15.9s"/><circle cx="295.0560920698925" cy="153.37710837112542" r="17" fill="transparent" class="dot-hit" data-name="gpt-5.6-sol" data-perc="80" data-lat="38.3s"/><circle cx="175.19017741935485" cy="259.95688849510304" r="17" fill="transparent" class="dot-hit" data-name="minimax-m3 · none" data-perc="71" data-lat="18.9s"/><circle cx="237.69320329301075" cy="179.1219753102635" r="17" fill="transparent" class="dot-hit" data-name="gemini-3.1-pro-preview" data-perc="78" data-lat="29.1s"/><circle cx="155.7693044354839" cy="309.82641511562053" r="17" fill="transparent" class="dot-hit" data-name="gpt-5.6-luna" data-perc="67" data-lat="15.8s"/><circle cx="252.24043044354838" cy="212.780433815523" r="17" fill="transparent" class="dot-hit" data-name="minimax-m3 · high" data-perc="75" data-lat="31.4s"/><circle cx="106.77563306451614" cy="360.93466835778395" r="17" fill="transparent" class="dot-hit" data-name="gemini-3.5-flash · low" data-perc="63" data-lat="7.9s"/><circle cx="271.46027520161294" cy="237.25977134533488" r="17" fill="transparent" class="dot-hit" data-name="minimax-m3 · minimal" data-perc="73" data-lat="34.5s"/><circle cx="106.71635551075269" cy="384.3258307761922" r="17" fill="transparent" class="dot-hit" data-name="gemini-3-flash-preview · none" data-perc="62" data-lat="7.9s"/><circle cx="611.6943618951613" cy="135.73115882464037" r="17" fill="transparent" class="dot-hit" data-name="gpt-5.6-sol-pro" data-perc="81" data-lat="89.5s"/><circle cx="105.68647244623656" cy="421.4320218950155" r="17" fill="transparent" class="dot-hit" data-name="gemini-3-flash-preview · low" data-perc="59" data-lat="7.7s"/><circle cx="411.3122614247312" cy="172.29322568861062" r="17" fill="transparent" class="dot-hit" data-name="gpt-5.5 · none" data-perc="78" data-lat="57.1s"/><circle cx="411.1024704301075" cy="215.01865384371837" r="17" fill="transparent" class="dot-hit" data-name="gpt-5.6-terra-pro" data-perc="75" data-lat="57.1s"/><circle cx="327.6865813172043" cy="372.90625975145645" r="17" fill="transparent" class="dot-hit" data-name="gpt-5.6-luna-pro" data-perc="62" data-lat="43.6s"/><circle cx="635.6424936155914" cy="268.38782029478415" r="17" fill="transparent" class="dot-hit" data-name="gpt-5.5 · high" data-perc="71" data-lat="93.4s"/>
