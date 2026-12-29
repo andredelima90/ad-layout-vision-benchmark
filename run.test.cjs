@@ -1,0 +1,21 @@
+const assert=require('node:assert/strict');
+const {plan,report}=require('./run.cjs');
+const {decide}=require('./src/benchmark.js');
+const ads=require('./reference.json');
+const models=['broken','exact'],repeats=3;
+const records=plan(models,repeats).map(task=>{
+  const {text,box}=ads.find(x=>x.id===task.id);
+  const data=task.route==='direct'?{direct:decide(box[3])}:{text,box};
+  return {...task,raw:task.model==='broken'&&task.route==='measure'?'bad':JSON.stringify(data),ms:25};
+});
+assert.equal(records.length,144);
+const result=report({models,repeats,records});
+assert.deepEqual(result[0],{model:'exact',n:36,paired:36,directHits:36,ruleHits:36,exactReads:36,boxes:36,maePx:0,iou:1,p50PairMs:50});
+assert.equal(result[1].paired,0);
+assert.equal(result[1].ruleHits,0);
+assert.equal(result[1].directHits,36);
+assert.equal(result[1].maePx,null);
+assert.throws(()=>report({models,repeats,records:records.slice(1)}));
+assert.throws(()=>plan(['x','x'],1));
+assert.throws(()=>plan(models,0));
+console.log('Runner checks passed');

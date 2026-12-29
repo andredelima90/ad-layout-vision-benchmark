@@ -1,0 +1,614 @@
+[
+  {
+    "model": "anthropic/claude-opus-4.7",
+    "setting": "default",
+    "score": 86.76067,
+    "perception": 84.47951,
+    "ci95": [
+      79.1,
+      89.6
+    ],
+    "leadingGroup": true,
+    "compliance": 98.58896,
+    "direct": 57.27273,
+    "v2": 81.81818,
+    "v21": null,
+    "p50ms": 18036,
+    "latencyScore": 83.928,
+    "usdPerValidAnalysis": 0.0424379
+  },
+  {
+    "model": "anthropic/claude-opus-4.8",
+    "setting": "default",
+    "score": 85.40369,
+    "perception": 79.30186,
+    "ci95": [
+      72.5,
+      85.7
+    ],
+    "leadingGroup": false,
+    "compliance": 96.77853,
+    "direct": 62.72727,
+    "v2": 83.63636,
+    "v21": null,
+    "p50ms": 16328,
+    "latencyScore": 87.344,
+    "usdPerValidAnalysis": 0.042771
+  },
+  {
+    "model": "google/gemini-3.6-flash",
+    "setting": "none",
+    "score": 84.91458,
+    "perception": 88.10281,
+    "ci95": [
+      84.3,
+      91.5
+    ],
+    "leadingGroup": true,
+    "compliance": 90.48827,
+    "direct": 70.0,
+    "v2": 60.0,
+    "v21": 77.27273,
+    "p50ms": 17516,
+    "latencyScore": 84.968,
+    "usdPerValidAnalysis": 0.0257004
+  },
+  {
+    "model": "anthropic/claude-sonnet-5",
+    "setting": "default",
+    "score": 83.98589,
+    "perception": 78.99586,
+    "ci95": [
+      73.1,
+      84.5
+    ],
+    "leadingGroup": false,
+    "compliance": 90.5638,
+    "direct": 62.72727,
+    "v2": 81.81818,
+    "v21": null,
+    "p50ms": 13011,
+    "latencyScore": 93.978,
+    "usdPerValidAnalysis": 0.0178645
+  },
+  {
+    "model": "anthropic/claude-fable-5",
+    "setting": "default",
+    "score": 83.97234,
+    "perception": 86.14051,
+    "ci95": [
+      81.4,
+      90.6
+    ],
+    "leadingGroup": true,
+    "compliance": 94.29457,
+    "direct": 66.36364,
+    "v2": 78.18182,
+    "v21": null,
+    "p50ms": 24409,
+    "latencyScore": 71.182,
+    "usdPerValidAnalysis": 0.1211208
+  },
+  {
+    "model": "anthropic/claude-opus-4.8",
+    "setting": "high",
+    "score": 83.81852,
+    "perception": 80.94785,
+    "ci95": [
+      75.1,
+      86.5
+    ],
+    "leadingGroup": false,
+    "compliance": 97.09236,
+    "direct": 61.81818,
+    "v2": 77.27273,
+    "v21": null,
+    "p50ms": 17547,
+    "latencyScore": 84.906,
+    "usdPerValidAnalysis": 0.0442552
+  },
+  {
+    "model": "anthropic/claude-opus-5",
+    "setting": "high",
+    "score": 83.23484,
+    "perception": 83.20905,
+    "ci95": [
+      78.3,
+      87.7
+    ],
+    "leadingGroup": false,
+    "compliance": 94.9305,
+    "direct": 55.45455,
+    "v2": 84.54545,
+    "v21": null,
+    "p50ms": 33558,
+    "latencyScore": 52.884,
+    "usdPerValidAnalysis": 0.0620802
+  },
+  {
+    "model": "anthropic/claude-opus-5",
+    "setting": "default",
+    "score": 83.02425,
+    "perception": 82.08509,
+    "ci95": [
+      76.9,
+      87.0
+    ],
+    "leadingGroup": false,
+    "compliance": 94.81833,
+    "direct": 60.90909,
+    "v2": 82.72727,
+    "v21": null,
+    "p50ms": 29598,
+    "latencyScore": 60.804,
+    "usdPerValidAnalysis": 0.0611052
+  },
+  {
+    "model": "openai/gpt-5.6-terra",
+    "setting": "default",
+    "score": 82.69355,
+    "perception": 75.88436,
+    "ci95": [
+      70.6,
+      80.7
+    ],
+    "leadingGroup": false,
+    "compliance": 93.47295,
+    "direct": 64.54545,
+    "v2": 80.90909,
+    "v21": null,
+    "p50ms": 15713,
+    "latencyScore": 88.574,
+    "usdPerValidAnalysis": 0.029298
+  },
+  {
+    "model": "google/gemini-3.6-flash",
+    "setting": "high",
+    "score": 80.43442,
+    "perception": 85.33153,
+    "ci95": [
+      78.0,
+      91.1
+    ],
+    "leadingGroup": true,
+    "compliance": 88.45438,
+    "direct": 70.90909,
+    "v2": 57.27273,
+    "v21": 69.09091,
+    "p50ms": 19754,
+    "latencyScore": 80.492,
+    "usdPerValidAnalysis": 0.035246
+  },
+  {
+    "model": "google/gemini-3.5-flash",
+    "setting": "high",
+    "score": 80.16116,
+    "perception": 84.70517,
+    "ci95": [
+      80.5,
+      88.4
+    ],
+    "leadingGroup": false,
+    "compliance": 89.89555,
+    "direct": 68.18182,
+    "v2": 60.0,
+    "v21": 70.0,
+    "p50ms": 23046,
+    "latencyScore": 73.908,
+    "usdPerValidAnalysis": 0.035059
+  },
+  {
+    "model": "x-ai/grok-4.5",
+    "setting": "high",
+    "score": 80.07893,
+    "perception": 77.07878,
+    "ci95": [
+      70.7,
+      82.8
+    ],
+    "leadingGroup": false,
+    "compliance": 88.20747,
+    "direct": 66.36364,
+    "v2": 72.72727,
+    "v21": null,
+    "p50ms": 12126,
+    "latencyScore": 95.748,
+    "usdPerValidAnalysis": 0.0138459
+  },
+  {
+    "model": "google/gemini-3.5-flash",
+    "setting": "none",
+    "score": 76.06735,
+    "perception": 65.94039,
+    "ci95": [
+      58.3,
+      73.7
+    ],
+    "leadingGroup": false,
+    "compliance": 87.58258,
+    "direct": 64.54545,
+    "v2": 60.0,
+    "v21": 71.81818,
+    "p50ms": 7608,
+    "latencyScore": 100.0,
+    "usdPerValidAnalysis": 0.0117429
+  },
+  {
+    "model": "moonshotai/kimi-k3",
+    "setting": "default",
+    "score": 75.30205,
+    "perception": 82.28278,
+    "ci95": [
+      77.6,
+      86.5
+    ],
+    "leadingGroup": false,
+    "compliance": 89.75062,
+    "direct": 62.72727,
+    "v2": 80.90909,
+    "v21": null,
+    "p50ms": 105225,
+    "latencyScore": 0.0,
+    "usdPerValidAnalysis": 0.0628128
+  },
+  {
+    "model": "minimax/minimax-m3",
+    "setting": "medium",
+    "score": 73.52778,
+    "perception": 76.10902,
+    "ci95": [
+      71.0,
+      80.9
+    ],
+    "leadingGroup": false,
+    "compliance": 89.88089,
+    "direct": 70.90909,
+    "v2": 61.81818,
+    "v21": null,
+    "p50ms": 27837,
+    "latencyScore": 64.326,
+    "usdPerValidAnalysis": 0.0027955
+  },
+  {
+    "model": "qwen/qwen3.7-plus",
+    "setting": "default",
+    "score": 71.66415,
+    "perception": 78.74824,
+    "ci95": [
+      73.1,
+      84.1
+    ],
+    "leadingGroup": false,
+    "compliance": 89.35863,
+    "direct": 64.54545,
+    "v2": 72.72727,
+    "v21": null,
+    "p50ms": 58500,
+    "latencyScore": 3.0,
+    "usdPerValidAnalysis": 0.0039085
+  },
+  {
+    "model": "google/gemini-3.6-flash",
+    "setting": "low",
+    "score": 60.49525,
+    "perception": 84.10146,
+    "ci95": [
+      79.1,
+      88.6
+    ],
+    "leadingGroup": false,
+    "compliance": 89.86101,
+    "direct": null,
+    "v2": null,
+    "v21": null,
+    "p50ms": 6197,
+    "latencyScore": 100.0,
+    "usdPerValidAnalysis": 0.011626
+  },
+  {
+    "model": "x-ai/grok-4.5",
+    "setting": "minimal",
+    "score": 56.73791,
+    "perception": 75.52944,
+    "ci95": [
+      68.7,
+      81.9
+    ],
+    "leadingGroup": false,
+    "compliance": 90.15605,
+    "direct": null,
+    "v2": null,
+    "v21": null,
+    "p50ms": 13689,
+    "latencyScore": 92.622,
+    "usdPerValidAnalysis": 0.0105095
+  },
+  {
+    "model": "google/gemini-3-flash-preview",
+    "setting": "high",
+    "score": 56.05339,
+    "perception": 79.65028,
+    "ci95": [
+      73.2,
+      85.5
+    ],
+    "leadingGroup": false,
+    "compliance": 86.41818,
+    "direct": null,
+    "v2": null,
+    "v21": null,
+    "p50ms": 20324,
+    "latencyScore": 79.352,
+    "usdPerValidAnalysis": 0.0090708
+  },
+  {
+    "model": "x-ai/grok-4.5",
+    "setting": "none",
+    "score": 56.0191,
+    "perception": 75.18217,
+    "ci95": [
+      68.7,
+      81.4
+    ],
+    "leadingGroup": false,
+    "compliance": 87.98274,
+    "direct": null,
+    "v2": null,
+    "v21": null,
+    "p50ms": 14213,
+    "latencyScore": 91.574,
+    "usdPerValidAnalysis": 0.0116729
+  },
+  {
+    "model": "openai/gpt-5.6-sol",
+    "setting": "default",
+    "score": 54.93178,
+    "perception": 79.69014,
+    "ci95": [
+      74.6,
+      84.5
+    ],
+    "leadingGroup": false,
+    "compliance": 98.69034,
+    "direct": null,
+    "v2": null,
+    "v21": null,
+    "p50ms": 39810,
+    "latencyScore": 40.38,
+    "usdPerValidAnalysis": 0.0831835
+  },
+  {
+    "model": "minimax/minimax-m3",
+    "setting": "none",
+    "score": 53.48422,
+    "perception": 71.32625,
+    "ci95": [
+      64.2,
+      77.8
+    ],
+    "leadingGroup": false,
+    "compliance": 86.15806,
+    "direct": null,
+    "v2": null,
+    "v21": null,
+    "p50ms": 17894,
+    "latencyScore": 84.212,
+    "usdPerValidAnalysis": 0.0030597
+  },
+  {
+    "model": "google/gemini-3.1-pro-preview",
+    "setting": "default",
+    "score": 53.37782,
+    "perception": 77.6698,
+    "ci95": [
+      71.3,
+      83.5
+    ],
+    "leadingGroup": false,
+    "compliance": 84.27063,
+    "direct": null,
+    "v2": null,
+    "v21": null,
+    "p50ms": 27721,
+    "latencyScore": 64.558,
+    "usdPerValidAnalysis": 0.0492652
+  },
+  {
+    "model": "openai/gpt-5.6-luna",
+    "setting": "default",
+    "score": 53.21351,
+    "perception": 67.41273,
+    "ci95": [
+      60.8,
+      73.9
+    ],
+    "leadingGroup": false,
+    "compliance": 90.49747,
+    "direct": null,
+    "v2": null,
+    "v21": null,
+    "p50ms": 17085,
+    "latencyScore": 85.83,
+    "usdPerValidAnalysis": 0.0136863
+  },
+  {
+    "model": "minimax/minimax-m3",
+    "setting": "high",
+    "score": 52.92468,
+    "perception": 75.02844,
+    "ci95": [
+      68.8,
+      80.8
+    ],
+    "leadingGroup": false,
+    "compliance": 88.2864,
+    "direct": null,
+    "v2": null,
+    "v21": null,
+    "p50ms": 29750,
+    "latencyScore": 60.5,
+    "usdPerValidAnalysis": 0.0030514
+  },
+  {
+    "model": "google/gemini-3.5-flash",
+    "setting": "low",
+    "score": 52.86487,
+    "perception": 63.40199,
+    "ci95": [
+      56.0,
+      70.9
+    ],
+    "leadingGroup": false,
+    "compliance": 89.06737,
+    "direct": null,
+    "v2": null,
+    "v21": null,
+    "p50ms": 7742,
+    "latencyScore": 100.0,
+    "usdPerValidAnalysis": 0.012443
+  },
+  {
+    "model": "minimax/minimax-m3",
+    "setting": "minimal",
+    "score": 52.09729,
+    "perception": 73.10742,
+    "ci95": [
+      67.5,
+      78.4
+    ],
+    "leadingGroup": false,
+    "compliance": 88.26319,
+    "direct": null,
+    "v2": null,
+    "v21": null,
+    "p50ms": 30403,
+    "latencyScore": 59.194,
+    "usdPerValidAnalysis": 0.0029233
+  },
+  {
+    "model": "google/gemini-3-flash-preview",
+    "setting": "none",
+    "score": 51.62541,
+    "perception": 61.56636,
+    "ci95": [
+      52.0,
+      70.8
+    ],
+    "leadingGroup": false,
+    "compliance": 86.49564,
+    "direct": null,
+    "v2": null,
+    "v21": null,
+    "p50ms": 7672,
+    "latencyScore": 100.0,
+    "usdPerValidAnalysis": 0.0030025
+  },
+  {
+    "model": "openai/gpt-5.6-sol-pro",
+    "setting": "default",
+    "score": 51.36591,
+    "perception": 81.07491,
+    "ci95": [
+      75.5,
+      86.3
+    ],
+    "leadingGroup": false,
+    "compliance": 98.57308,
+    "direct": null,
+    "v2": null,
+    "v21": null,
+    "p50ms": 86089,
+    "latencyScore": 0.0,
+    "usdPerValidAnalysis": 0.3195676
+  },
+  {
+    "model": "google/gemini-3-flash-preview",
+    "setting": "low",
+    "score": 50.29346,
+    "perception": 58.65444,
+    "ci95": [
+      49.9,
+      67.2
+    ],
+    "leadingGroup": false,
+    "compliance": 85.23495,
+    "direct": null,
+    "v2": null,
+    "v21": null,
+    "p50ms": 7507,
+    "latencyScore": 100.0,
+    "usdPerValidAnalysis": 0.0030564
+  },
+  {
+    "model": "openai/gpt-5.5",
+    "setting": "none",
+    "score": 49.47594,
+    "perception": 78.20569,
+    "ci95": [
+      74.1,
+      82.3
+    ],
+    "leadingGroup": false,
+    "compliance": 93.89376,
+    "direct": null,
+    "v2": null,
+    "v21": null,
+    "p50ms": 59021,
+    "latencyScore": 1.958,
+    "usdPerValidAnalysis": 0.1088751
+  },
+  {
+    "model": "openai/gpt-5.6-terra-pro",
+    "setting": "default",
+    "score": 49.27665,
+    "perception": 74.8528,
+    "ci95": [
+      70.1,
+      79.5
+    ],
+    "leadingGroup": false,
+    "compliance": 93.87398,
+    "direct": null,
+    "v2": null,
+    "v21": null,
+    "p50ms": 53960,
+    "latencyScore": 12.08,
+    "usdPerValidAnalysis": 0.1245737
+  },
+  {
+    "model": "openai/gpt-5.6-luna-pro",
+    "setting": "default",
+    "score": 46.34681,
+    "perception": 62.46251,
+    "ci95": [
+      57.1,
+      67.9
+    ],
+    "leadingGroup": false,
+    "compliance": 88.83782,
+    "direct": null,
+    "v2": null,
+    "v21": null,
+    "p50ms": 40641,
+    "latencyScore": 38.718,
+    "usdPerValidAnalysis": 0.059355
+  },
+  {
+    "model": "openai/gpt-5.5",
+    "setting": "high",
+    "score": 43.8921,
+    "perception": 70.66463,
+    "ci95": [
+      61.8,
+      78.1
+    ],
+    "leadingGroup": false,
+    "compliance": 82.0126,
+    "direct": null,
+    "v2": null,
+    "v21": null,
+    "p50ms": 101513,
+    "latencyScore": 0.0,
+    "usdPerValidAnalysis": 0.1954567
+  }
+]

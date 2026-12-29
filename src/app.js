@@ -80,20 +80,39 @@
   $('prev').onclick=()=>{position=(position+cases.length-1)%cases.length;render();};
   $('next').onclick=()=>{position=(position+1)%cases.length;render();};
   $('export').onclick=()=>save(new Blob([Bench.csv(rows)],{type:'text/csv;charset=utf-8'}),'synthetic-trials-v1.csv');
-  $('png').onclick=async()=>{
-    const c=cases[position], button=$('png');
+  $('bundle').onclick=async()=>{
+    const button=$('bundle'), images={};
     button.disabled=true;
+    try {
+      for(const c of cases){
+        const canvas=await raster(c);
+        images[c.id]=canvas.toDataURL('image/png');
+      }
+      save(new Blob([JSON.stringify(images)],{type:'application/json'}),'images.json');
+      button.textContent='Download images.json';
+    } catch {button.textContent='Retry export';}
+    finally {button.disabled=false;}
+  };
+  async function raster(c){
     const url=URL.createObjectURL(new Blob([c.svg],{type:'image/svg+xml'}));
     try {
       const img=new Image(); img.src=url; await img.decode();
       const canvas=document.createElement('canvas');
       canvas.width=canvas.height=1000;
       canvas.getContext('2d').drawImage(img,0,0);
+      return canvas;
+    } finally {URL.revokeObjectURL(url);}
+  }
+  $('png').onclick=async()=>{
+    const c=cases[position], button=$('png');
+    button.disabled=true;
+    try {
+      const canvas=await raster(c);
       const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
       if(!blob) throw Error('Empty export');
       save(blob,'synthetic-'+c.id+'.png'); button.textContent='Save PNG ↓';
     } catch {button.textContent='Retry PNG ↓';}
-    finally {URL.revokeObjectURL(url);button.disabled=false;}
+    finally {button.disabled=false;}
   };
   render(); table();
 })();

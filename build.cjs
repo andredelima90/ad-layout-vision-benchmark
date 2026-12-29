@@ -14,7 +14,9 @@ function write(file, content) {
 }
 const script=['art','benchmark','app'].map(name=>read('src/'+name+'.js')).join('\n');
 const html=read('src/page.html').replace('/* STYLE */',()=>read('src/style.css')).replace('/* SCRIPT */',()=>script);
-write('index.html',html);
+const ranking=require('./ranking.cjs');
+write('results.md',ranking.markdown);
+write('index.html',html.replace('<!-- RANKING -->',()=>ranking.html));
 if(!process.argv.includes('--check')) fs.mkdirSync('samples',{recursive:true});
 for(const c of Art.cases) write('samples/'+c.id+'.svg',c.svg);
 write('reference.json', JSON.stringify(Art.cases.map(({id,family,layout,truth})=>({id,family,layout,...truth})),null,2));

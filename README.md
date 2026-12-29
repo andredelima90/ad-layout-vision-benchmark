@@ -1,12 +1,36 @@
 # Ad Layout Vision Benchmark
 
-**Historical benchmark · July 2026**
+**July 2026 · 34 configurations · 24 ads · 5 repeats per ad**
 
-The original study examined how vision models interpreted ad layouts and made typography decisions. The findings apply only to the model versions, settings and prices tested in July 2026. They do not establish how current models compare.
+**Claude Opus 4.7 led overall (86.8/100).** Gemini 3.6 Flash had the highest mean perception score (88.1) at 39% lower cost per valid analysis than Opus 4.7. Claude Opus 5 with high reasoning ranked seventh overall but led typography decisions (84.5%).
+
+| Rank | Model | Score | Perception | Typography | P50 | USD / valid analysis |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: |
+| 1 | Claude Opus 4.7 | **86.8** | 84.5 | 81.8% | 18.0 s | $0.0424 |
+| 2 | Claude Opus 4.8 | 85.4 | 79.3 | 83.6% | 16.3 s | $0.0428 |
+| 3 | Gemini 3.6 Flash · no reasoning flag | 84.9 | **88.1** | 77.3% | 17.5 s | $0.0257 |
+| 4 | Claude Sonnet 5 | 84.0 | 79.0 | 81.8% | 13.0 s | $0.0179 |
+| 5 | Claude Fable 5 | 84.0 | 86.1 | 78.2% | 24.4 s | $0.1211 |
+
+[Full ranking and confidence intervals](results.md) · [Aggregate data](july-2026.json) · [Run a new experiment](#run-a-new-model-comparison)
+
+## What changed the decision?
+
+Asking for a measurement before applying a typography rule improved accuracy over direct judgment in **11 of 16** configurations with the same v2 protocol. Opus 5 (high) went from 55.5% to 84.5%. Gemini 3.6 Flash without a reasoning flag went from 70.0% to 60.0%, then reached 77.3% when the measurement instruction specified the whole line. The ranking uses that revised instruction for four Gemini configurations.
+
+Only 16 configurations completed the eight-ad typography test. The other 18 appear separately. Thresholds were developed on those eight ads. A held-out sample would be needed to estimate performance on new campaigns.
+
+Perception had no clear single winner. At 95% confidence, the image-level bootstrap could not distinguish Gemini 3.6 Flash without a reasoning flag from Opus 4.7, Fable 5 or Gemini 3.6 Flash with high reasoning. The study closed July 18 with an addendum July 27. Results and costs apply to those runs only.
+
+## Recompute the July ranking
+
+With Node.js 24, run `node ranking.cjs` offline. It recomputes the weighted score from each aggregate row and checks the published totals. The weights are 36% perception, 22.5% compliance, 31.5% typography and 10% speed. The original images, prompts and individual responses are excluded, so the raw July calls and bootstrap cannot be reproduced here.
+
+## Independent experiment · 12 original ads
 
 ![Three original synthetic ads with reference heights and actions for a fictional 36 px minimum](preview.svg)
 
-**Independent demo v1 · Synthetic data.** The ads, fictional profiles, responses, timings and costs in this repository were created for this exercise. The historical study's assets, scores and rankings remain private.
+The interactive explorer uses fictional Atlas and Lumen responses to show how the evaluator works. The runner below accepts real vision endpoints. Its task and scores are separate from July's ranking.
 
 ## Try the example
 
@@ -85,10 +109,21 @@ const response = '{"text":"25%","box":[88,360,300,103],"direct":"Keep"}';
 console.log(score(ad.truth, response));
 ```
 
-### Proposed future study
+## Run a new model comparison
 
-Export only the clean PNGs with **Save PNG**. Exclude SVG markup, references and overlays from model inputs. A new independently written task for that study follows.
+This independent test isolates one decision on 12 original ads. It cannot reconstruct July's broader layout scores. The offline explorer uses scripted responses. The [runner](run.cjs) sends clean pixels to a vision model and records its answers separately.
 
-> Using only the supplied square image, read the large percentage offer, excluding the word OFF. Return its tight box as [left, top, width, height] in a 1000 × 1000 frame. At 360 px wide the digits must be at least 36 px tall. Recommend Keep or Enlarge. Respond with a JSON object containing text, box and direct.
+1. Open [index.html](index.html), go to **Method**, click **Download images.json** and place it beside the runner. Keep this same file for every comparison.
+2. Start a vision server that accepts Chat Completions with PNG data URLs at `http://127.0.0.1:1234/v1/chat/completions`. Replace the two example names below with exact model IDs. For another server, set `VISION_URL` to its full HTTPS endpoint and optionally set `VISION_KEY` in your environment. A remote run sends the ads and prompts to that provider and may incur charges.
+3. Use Node.js 24. The plan validates image dimensions and counts requests offline. Only **run** calls the endpoint.
 
-Record the date, model ID and version, provider, reasoning settings, prompt revision, retries, actual charges, elapsed time and failures. Use matched images and repeat counts. Keep new observations in a separate dataset. The small scripted sample cannot estimate real model performance, confidence calibration or the effect of reasoning effort.
+```sh
+node run.test.cjs
+node run.cjs plan images.json 3 model-a model-b
+node run.cjs run images.json 3 model-a model-b
+node run.cjs report observations-REPLACE_WITH_TIMESTAMP.json
+```
+
+Each model receives 12 ads × 3 repeats × 2 independent requests, or 72 calls. The direct request asks for an action. The measurement request receives no threshold and returns text and a box. Code applies the 36 px rule. Requests are sequential, rotate model order and use server defaults with a 120 s timeout and no retries. Record the server version, model revision, decoding and reasoning settings separately.
+
+The table sorts by correct rule decisions out of all scheduled pairs. Compare direct hits on the same denominator. Invalid fields earn no hit. Paired counts require both decisions. MAE and IoU use valid boxes only. P50 measures the combined elapsed time of both requests. Inspect the local log for transport errors before interpreting rankings. It contains prompt text, PNG hashes, model identifiers, raw answers and usage when supplied. Check provider billing separately. Partial logs cannot be ranked. Replaying a log uses the current reference and evaluator, so keep the same repository revision. Repeated calls on one ad do not add independent images.
